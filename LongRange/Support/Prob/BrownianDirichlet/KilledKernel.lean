@@ -1,7 +1,7 @@
 import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
-import LatticeProb.Prob.BrownianWeakMarkovPath
-import LatticeProb.Prob.BrownianFiniteStopping
-import LatticeProb.Prob.BrownianPathHarmonicExit
+import LatticeProb.Prob.BrownianPathLaws.BrownianWeakMarkovPath
+import LatticeProb.Prob.BrownianPathLaws.BrownianFiniteStopping
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
 import Mathlib.MeasureTheory.Integral.Prod
 
 /-!

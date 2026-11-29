@@ -1,7 +1,7 @@
 import LongRange.Support.Prob.BrownianDirichlet.KilledKernel
 import LongRange.Support.Prob.BrownianDirichlet.KilledLp
 import LongRange.Support.Prob.BrownianDirichlet.KilledStrongContinuity
-import LatticeProb.Prob.BrownianWeakMarkovPath
+import LatticeProb.Prob.BrownianPathLaws.BrownianWeakMarkovPath
 
 /-!
 # Products of killed Brownian observations

@@ -1,4 +1,4 @@
-import LatticeProb.Euclidean.Asymptotic
+import LatticeProb.Lattice.Euclidean.Asymptotic
 
 /-!
 # Critical sums on expanding Euclidean annuli

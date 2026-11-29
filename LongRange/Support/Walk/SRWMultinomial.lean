@@ -1,5 +1,5 @@
-import LatticeProb.Walk.SRW
-import LatticeProb.Walk.SRWOneDim
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWOneDim
 import LongRange.Support.Walk.BinomialLower
 
 /-!

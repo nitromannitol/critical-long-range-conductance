@@ -1,4 +1,4 @@
-import LatticeProb.Prob.BrownianPathSpace
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
 import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
 import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
 

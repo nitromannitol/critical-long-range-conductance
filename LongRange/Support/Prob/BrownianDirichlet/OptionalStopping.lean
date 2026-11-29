@@ -1,5 +1,5 @@
 import LongRange.Support.Prob.BrownianDirichlet.Discounted
-import LatticeProb.Prob.BrownianStoppedLimit
+import LatticeProb.Prob.BrownianExitEstimates.BrownianStoppedLimit
 
 /-!
 # Bounded stopping for discounted Brownian compensation

@@ -1,5 +1,5 @@
 import LongRange.Support.Prob.BrownianDirichlet.Trace
-import LatticeProb.Analysis.HessianTaylorRemainder
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianTaylorRemainder
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!

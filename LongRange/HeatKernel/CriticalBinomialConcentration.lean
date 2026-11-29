@@ -1,5 +1,5 @@
 import LongRange.HeatKernel.CriticalBinomialWindow
-import LatticeProb.Walk.BinomWindow
+import LatticeProb.Walk.LocalLimitTheorem.BinomWindow
 
 /-!
 # Concentration of the binomial weights

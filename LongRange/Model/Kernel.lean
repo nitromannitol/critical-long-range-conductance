@@ -1,4 +1,4 @@
-import LatticeProb.Euclidean.Lattice
+import LatticeProb.Lattice.Euclidean.Lattice
 
 /-!
 # The critical jump kernel and its logarithmic normalization

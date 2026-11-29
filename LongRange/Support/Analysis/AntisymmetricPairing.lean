@@ -1,4 +1,4 @@
-import LatticeProb.Site
+import LatticeProb.Lattice.Site
 
 /-!
 # Antisymmetric pairing on the integer lattice

@@ -1,4 +1,4 @@
-import LatticeProb.Analysis.HarmonicBridge
+import LatticeProb.Analysis.HarmonicFunctions.HarmonicBridge
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Analysis.SpecificLimits.Basic
 

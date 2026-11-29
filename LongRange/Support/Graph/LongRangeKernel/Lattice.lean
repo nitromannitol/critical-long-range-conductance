@@ -1,7 +1,7 @@
 import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
 import LongRange.Support.Graph.LongRangeKernel.Scale
 import LatticeProb.Graph.Zd
-import LatticeProb.Walk.SRWDiag
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
 
 /-!
 # Lattice reference walk normalization

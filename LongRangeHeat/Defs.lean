@@ -1,6 +1,6 @@
 import LongRange.Model.Operator
 import LongRange.Model.Energy
-import LatticeProb.Analysis.HeatKernel
+import LatticeProb.Analysis.HeatEquation.HeatKernel
 import Mathlib.Probability.Independence.Basic
 
 /-!

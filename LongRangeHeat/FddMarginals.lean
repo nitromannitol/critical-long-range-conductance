@@ -1,6 +1,6 @@
 import LongRangeHeat.FddTight
 import LongRangeHeat.FddWeak
-import LatticeProb.Prob.BrownianPathSpace
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
 
 /-!
 # Weak convergence of the finite-dimensional marginals

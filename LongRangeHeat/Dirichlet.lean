@@ -1,5 +1,5 @@
 import LongRangeHeat.Defs
-import LatticeProb.Euclidean.Summability
+import LatticeProb.Lattice.Euclidean.Summability
 
 /-!
 # The Dirichlet form on `L²(εℤ^d)`

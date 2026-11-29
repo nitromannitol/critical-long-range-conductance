@@ -1,7 +1,7 @@
 import LongRangeHeat.Aldous
 import LongRange.Support.Prob.Cadlag.HalfLine.FddAssembly
 import LongRange.Support.Prob.Cadlag.HalfLine.AldousHalfLine
-import LatticeProb.Prob.BrownianPathSpace
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
 
 /-!
 # The annealed invariance principle: assembly

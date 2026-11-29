@@ -1,5 +1,5 @@
 import LongRange.Model.Kernel
-import LatticeProb.Euclidean.Estimates
+import LatticeProb.Lattice.Euclidean.Estimates
 
 /-!
 # Radial upper bounds for Proposition A.1

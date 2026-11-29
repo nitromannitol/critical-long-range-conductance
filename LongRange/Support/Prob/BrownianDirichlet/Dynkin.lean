@@ -1,5 +1,5 @@
 import LongRange.Support.Prob.BrownianDirichlet.TaylorError
-import LatticeProb.Prob.BrownianPathHarmonicExit
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!

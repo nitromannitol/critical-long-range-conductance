@@ -1,4 +1,4 @@
-import LatticeProb.Euclidean.Lattice
+import LatticeProb.Lattice.Euclidean.Lattice
 
 /-!
 # Coordinate paths on `ℤ^d` and `εℤ^d`

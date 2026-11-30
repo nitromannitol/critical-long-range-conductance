@@ -63,6 +63,7 @@ import LongRangeHeat.Statements.AldousUnconditional
 import LongRangeHeat.Statements.FddUnconditional
 import LongRangeHeat.Statements.InvariancePrincipleUnconditional
 import LongRangeHeat.Statements.UnscaledInvarianceUnconditional
+import LongRangeHeat.KallenbergDenseFdd
 import LongRangeHeat.KallenbergPartitionCollection
 import LongRangeHeat.Statements.HeatEquations
 import LongRangeHeat.Statements.Measurability

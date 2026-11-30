@@ -166,9 +166,12 @@ from the paper's argument.
   criterion of Ethier–Kurtz (Chapter 3, Theorem 8.6(c) ⇒ (a), Remark 8.7(b)), with compact
   containment from Proposition 4.1(ii), and convergence from Ethier–Kurtz, Theorem 7.8(b). The
   forms ending in `_kallenberg` and `_of_davies` follow the paper: conditions (i) and (ii) of the
-  Kallenberg–Aldous criterion, from Propositions 4.3 and 4.2. The criterion is proved for proper
-  separable metric state spaces, with convergence of the finite-dimensional laws at all times
-  and only its sufficiency direction, which is what the theorem uses.
+  Kallenberg–Aldous criterion, from Propositions 4.3 and 4.2. The annealed proof uses the
+  sufficient criterion for proper separable metric state spaces with convergence of
+  finite-dimensional laws at all times. The sufficient form in
+  `LongRangeHeat/KallenbergDenseFdd.lean` also takes convergence on a dense set of times.
+  The optional increment condition controls the errors at nearby deterministic times,
+  and right continuity gives the corresponding limits under the target law.
 * **D3. Proposition 4.2.** The paper applies the strong Markov property at the stopping times
   `τ_n`. The formalization proves the increment bound conditionally on events of the canonical
   σ-algebra at fixed times (`Aldous.lean`), applies it at the dyadic approximations

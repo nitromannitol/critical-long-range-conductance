@@ -15,8 +15,10 @@ the rescaled heat equation of the walk are within order `|ln ε|^(−1/2)` of th
 constant-coefficient heat equation, and an annealed invariance principle. Every labelled result of
 the second arXiv version is proved in Lean, with no `sorry`, only the standard axioms and no
 hypothesis beyond the setting of the paper. The first arXiv version, whose main theorems differ, is
-formalized too; its theorems take results from the literature as hypotheses, listed under
-[What is assumed](#what-is-assumed-first-version).
+formalized too. Its Theorem 1.1 takes seven results of Gilbarg–Trudinger as hypotheses, and its
+Theorem 1.2 takes eleven results of Gilbarg–Trudinger, Murugan–Saloff-Coste,
+Chen–Kim–Kumagai–Wang and Ethier–Kurtz; [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its Lean
+statement.
 
 ## The paper
 
@@ -116,56 +118,6 @@ The scaling obstruction stated after Theorem 1.1 is `scaling_obstruction`. The h
 [`CORRESPONDENCE.md`](CORRESPONDENCE.md#heat-kernel-version) lists them. For the first version,
 [`CORRESPONDENCE.md`](CORRESPONDENCE.md) maps each labelled statement to its Lean declaration, 23
 theorem exports and three definitions in all.
-
-## What is assumed (first version)
-
-This section concerns the first version only; the second version assumes nothing. The exports of
-the first version take 16 cited propositions as explicit hypotheses, each a `Prop` in the namespace
-`LatticeProb.External`. [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its exact Lean
-statement. Each bullet says which of the two main theorems of the first version take it.
-
-- Existence of a classical solution of the Dirichlet problem; GT, Theorem 6.14.
-  `GilbargTrudingerExistence`. Theorems 1.1 and 1.2.
-- Regularity up to the boundary of solutions of the Dirichlet problem; GT, Theorem 6.19.
-  `GilbargTrudingerBoundaryRegularity`. Theorems 1.1 and 1.2.
-- The global Schauder estimate; GT, Theorem 6.6. `GilbargTrudingerSchauderEstimate`. Theorems 1.1
-  and 1.2.
-- The supremum estimate of the maximum principle; GT, Theorem 3.7. `GilbargTrudingerSupEstimate`.
-  Theorems 1.1 and 1.2. Proved in Lattice-Probability.
-- Extension of Hölder functions from a domain; GT, Lemma 6.37. `GilbargTrudingerHolderExtension`.
-  Theorems 1.1 and 1.2. Proved in Lattice-Probability.
-- Approximation in the Sobolev space with zero boundary values; GT, Section 7.5.
-  `GilbargTrudingerZeroBoundaryApproximation`. Theorem 1.1.
-- Uniqueness of weak solutions of the homogeneous problem; GT, Corollary 8.2.
-  `GilbargTrudingerWeakHomogeneousUniqueness`. Theorem 1.1. Proved in Lattice-Probability.
-- The discrete on-diagonal heat-kernel bound; MSC, Theorem 1.1, estimate (10). `MuruganSaloffCoste`.
-  Theorem 1.2.
-- The same bound with the dependence of the constant traced through the proof; MSC, Theorem 1.1.
-  `MuruganSaloffCosteUniform`. Other exports only.
-- Ultracontractivity implies a Nash inequality; CKKW, Proposition 3.1(ii).
-  `ChenKimKumagaiWangNash`. Theorem 1.2. Proved in this repository.
-- The Davies upper bound for the heat kernel; CKKW, Theorem 4.4 with Example 4.3.
-  `ChenKimKumagaiWangDavies`. Theorem 1.2. Proved in this repository.
-- Convergence of semigroups from convergence of generators; EK, Chapter 1, Theorem 6.1,
-  (c) implies (a). `EthierKurtzTrotterKato`. Theorem 1.2.
-- A criterion for relative compactness in Skorokhod space; EK, Chapter 3, Theorem 8.6, (b) implies
-  (a). `EthierKurtzRelativeCompactness`. Theorem 1.2.
-- The stopping-time criterion for relative compactness; EK, Chapter 3, Theorem 8.6, (c) implies (a),
-  and Remark 8.7(b). `EthierKurtzRelativeCompactnessStopping`. Other exports only.
-- Convergence in law from relative compactness and convergence of finite-dimensional laws; EK,
-  Chapter 3, Theorem 7.8(b). `EthierKurtzConvergenceFromFdd`. Theorem 1.2.
-- The Skorokhod space on a finite horizon is Polish; Billingsley, Theorems 12.1 and 12.2.
-  `BillingsleySkorokhodPolish`. Other exports only.
-
-GT is Gilbarg–Trudinger, *Elliptic Partial Differential Equations of Second Order* (Springer, 2001
-reprint). MSC is Murugan–Saloff-Coste, *Anomalous threshold behavior of long range random walks*,
-Electron. J. Probab. 20 (2015), no. 74. CKKW is Chen–Kim–Kumagai–Wang, *Heat kernel upper bounds for
-symmetric Markov semigroups*, J. Funct. Anal. 281 (2021), 109074. EK is Ethier–Kurtz, *Markov
-Processes: Characterization and Convergence* (Wiley, 1986). Billingsley is *Convergence of
-Probability Measures*, second edition (Wiley, 1999).
-
-So Theorem 1.1 of the first version takes seven inputs and Theorem 1.2 takes eleven. Five of the
-sixteen are proved, as marked, but the first-version exports take them as hypotheses, as released.
 
 ## Corrections
 

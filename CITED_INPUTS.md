@@ -2,7 +2,7 @@
 
 These 16 proposition definitions live in the namespace `LatticeProb.External`. Six
 Gilbarg–Trudinger formulations are supplied by the pinned Lattice-Probability revision
-`721505023bc12a20241c73449ec33339fcf4555f`; the other ten are defined in this repository under
+`4813e841be22ce80bb1ad2d24ba606a63eb98b8a`; the other ten are defined in this repository under
 `LongRange/Support/External`. They are explicit hypotheses wherever used. The paper's
 applications are proved. The exports of the April version take them exactly as released. The
 cited inputs of the heat-kernel version and their status are listed under
@@ -17,12 +17,12 @@ Murugan–Saloff-Coste formulation implies the other formulation.
 | Proposition in `LatticeProb.External` | Cited result | Exact Lean statement |
 | --- | --- | --- |
 | `GilbargTrudingerExistence` | GT, Theorem 6.14: classical Dirichlet existence | [source](LongRange/Support/External/GilbargTrudingerExistence.lean) |
-| `GilbargTrudingerBoundaryRegularity` | GT, Theorem 6.19: boundary regularity | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudinger.lean) |
-| `GilbargTrudingerSchauderEstimate` | GT, Theorem 6.6: Schauder estimate | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudinger.lean) |
-| `GilbargTrudingerSupEstimate` | GT, Theorem 3.7: supremum estimate | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudinger.lean) |
-| `GilbargTrudingerHolderExtension` | GT, Lemma 6.37: Hölder extension | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudinger.lean) |
-| `GilbargTrudingerZeroBoundaryApproximation` | GT, §7.5: approximation in the Sobolev space with zero boundary values | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudingerSobolev.lean) |
-| `GilbargTrudingerWeakHomogeneousUniqueness` | GT, Corollary 8.2: uniqueness of homogeneous weak solutions | [source](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/External/GilbargTrudingerSobolev.lean) |
+| `GilbargTrudingerBoundaryRegularity` | GT, Theorem 6.19: boundary regularity | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudinger.lean) |
+| `GilbargTrudingerSchauderEstimate` | GT, Theorem 6.6: Schauder estimate | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudinger.lean) |
+| `GilbargTrudingerSupEstimate` | GT, Theorem 3.7: supremum estimate | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudinger.lean) |
+| `GilbargTrudingerHolderExtension` | GT, Lemma 6.37: Hölder extension | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudinger.lean) |
+| `GilbargTrudingerZeroBoundaryApproximation` | GT, §7.5: approximation in the Sobolev space with zero boundary values | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudingerSobolev.lean) |
+| `GilbargTrudingerWeakHomogeneousUniqueness` | GT, Corollary 8.2: uniqueness of homogeneous weak solutions | [source](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/External/GilbargTrudingerSobolev.lean) |
 | `MuruganSaloffCoste` | MSC, Theorem 1.1, estimate (10): discrete on-diagonal bound | [source](LongRange/Support/External/MuruganSaloffCoste.lean) |
 | `MuruganSaloffCosteUniform` | MSC, the same theorem with constant dependence traced through its proof | [source](LongRange/Support/External/MuruganSaloffCosteUniform.lean) |
 | `ChenKimKumagaiWangNash` | CKKW, Proposition 3.1(ii): ultracontractivity implies a Nash inequality | [source](LongRange/Support/External/ChenKimKumagaiWang.lean) |
@@ -48,12 +48,13 @@ heat-kernel version uses the same two results.
 The applications to the lattice kernel, truncation, normalization, uniform constants,
 stopping times and finite-horizon laws are proved in the library.
 
-Three of the Gilbarg–Trudinger formulations are proved at the pinned Lattice-Probability
+Four of the Gilbarg–Trudinger formulations are proved at the pinned Lattice-Probability
 revision:
-[`GilbargTrudingerSupEstimate`](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/Analysis/Elliptic/SupEstimateProved.lean),
-[`GilbargTrudingerHolderExtension`](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/Analysis/Elliptic/HolderExtensionProved.lean)
+[`GilbargTrudingerSupEstimate`](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/Analysis/Elliptic/SupEstimateProved.lean),
+[`GilbargTrudingerHolderExtension`](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/Analysis/Elliptic/HolderExtensionProved.lean),
+[`GilbargTrudingerZeroBoundaryApproximation`](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/Analysis/Elliptic/ZeroBoundaryApproximationProved.lean)
 and
-[`GilbargTrudingerWeakHomogeneousUniqueness`](https://github.com/nitromannitol/Lattice-Probability/blob/721505023bc12a20241c73449ec33339fcf4555f/LatticeProb/Analysis/Elliptic/WeakHomogeneousUniquenessProved.lean).
+[`GilbargTrudingerWeakHomogeneousUniqueness`](https://github.com/nitromannitol/Lattice-Probability/blob/4813e841be22ce80bb1ad2d24ba606a63eb98b8a/LatticeProb/Analysis/Elliptic/WeakHomogeneousUniquenessProved.lean).
 `ChenKimKumagaiWangNash` and `ChenKimKumagaiWangDavies` are proved in this repository
 ([`chenKimKumagaiWangNash_holds`](LongRange/Support/External/ChenKimKumagaiWangNashProof.lean),
 [`chenKimKumagaiWangDavies_holds`](LongRange/Support/External/ChenKimKumagaiWangDaviesProof.lean)).

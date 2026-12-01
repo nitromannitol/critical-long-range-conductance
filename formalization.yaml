@@ -168,11 +168,14 @@ heat_cited_inputs:
   - Kallenberg Theorems 16.10 and 16.11 and Aldous, the sufficiency direction (LatticeProb.Cadlag.HalfLine.tendsto_of_ordered_fdd_of_optional_increment)
 cited_inputs:
   namespace: LatticeProb.External
-  status: Explicit hypotheses of the exports of the April version, as released. Five are proved
-    (listed under proved); the other eleven are not.
+  status: Explicit hypotheses of the exports of the April version, as released. Eight are proved
+    (listed under proved); the other eight are not.
   proved:
+  - GilbargTrudingerBoundaryRegularity
+  - GilbargTrudingerSchauderEstimate
   - GilbargTrudingerSupEstimate
   - GilbargTrudingerHolderExtension
+  - GilbargTrudingerZeroBoundaryApproximation
   - GilbargTrudingerWeakHomogeneousUniqueness
   - ChenKimKumagaiWangNash
   - ChenKimKumagaiWangDavies

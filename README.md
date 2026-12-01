@@ -15,10 +15,11 @@ the rescaled heat equation of the walk are within order `|ln ε|^(−1/2)` of th
 constant-coefficient heat equation, and an annealed invariance principle. Every labelled result of
 the second arXiv version is proved in Lean, with no `sorry`, only the standard axioms and no
 hypothesis beyond the setting of the paper. The first arXiv version, whose main theorems differ, is
-formalized too. Its Theorem 1.1 takes seven results of Gilbarg–Trudinger as hypotheses, and its
-Theorem 1.2 takes eleven results of Gilbarg–Trudinger, Murugan–Saloff-Coste,
-Chen–Kim–Kumagai–Wang and Ethier–Kurtz; [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its Lean
-statement.
+formalized too. Its Theorem 1.1 takes seven results of Gilbarg–Trudinger as hypotheses; six of
+them are proved in Lattice-Probability. Its Theorem 1.2 takes eleven results of Gilbarg–Trudinger,
+Murugan–Saloff-Coste, Chen–Kim–Kumagai–Wang and Ethier–Kurtz; six of them are proved, four in
+Lattice-Probability and two in this repository. [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its
+Lean statement.
 
 ## The paper
 

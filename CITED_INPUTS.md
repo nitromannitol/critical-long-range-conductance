@@ -48,8 +48,10 @@ heat-kernel version uses the same two results.
 The applications to the lattice kernel, truncation, normalization, uniform constants,
 stopping times and finite-horizon laws are proved in the library.
 
-Four of the Gilbarg–Trudinger formulations are proved at the pinned Lattice-Probability
+Six of the Gilbarg–Trudinger formulations are proved at the pinned Lattice-Probability
 revision:
+[`GilbargTrudingerBoundaryRegularity`](https://github.com/nitromannitol/Lattice-Probability/blob/c6c44103442a75fd44f3e40f4695c0391bf953c6/LatticeProb/Analysis/Elliptic/GilbargTrudingerBoundaryRegularityProved.lean),
+[`GilbargTrudingerSchauderEstimate`](https://github.com/nitromannitol/Lattice-Probability/blob/c6c44103442a75fd44f3e40f4695c0391bf953c6/LatticeProb/Analysis/Elliptic/GilbargTrudingerSchauderEstimateProved.lean),
 [`GilbargTrudingerSupEstimate`](https://github.com/nitromannitol/Lattice-Probability/blob/c6c44103442a75fd44f3e40f4695c0391bf953c6/LatticeProb/Analysis/Elliptic/SupEstimateProved.lean),
 [`GilbargTrudingerHolderExtension`](https://github.com/nitromannitol/Lattice-Probability/blob/c6c44103442a75fd44f3e40f4695c0391bf953c6/LatticeProb/Analysis/Elliptic/HolderExtensionProved.lean),
 [`GilbargTrudingerZeroBoundaryApproximation`](https://github.com/nitromannitol/Lattice-Probability/blob/c6c44103442a75fd44f3e40f4695c0391bf953c6/LatticeProb/Analysis/Elliptic/ZeroBoundaryApproximationProved.lean)
@@ -58,7 +60,7 @@ and
 `ChenKimKumagaiWangNash` and `ChenKimKumagaiWangDavies` are proved in this repository
 ([`chenKimKumagaiWangNash_holds`](LongRange/Support/External/ChenKimKumagaiWangNashProof.lean),
 [`chenKimKumagaiWangDavies_holds`](LongRange/Support/External/ChenKimKumagaiWangDaviesProof.lean)).
-The April exports still list these as hypotheses, as released.
+The April exports still list all eight of these proved formulations as hypotheses, as released.
 
 ## Heat-kernel version
 

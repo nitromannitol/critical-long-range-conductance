@@ -9,17 +9,10 @@ A Lean 4 formalization of the paper
 > [*Quantitative homogenization for the critical long-range random conductance model*](https://arxiv.org/abs/2604.21143),
 > arXiv:2604.21143.
 
-The paper studies a random walk on `ℤᵈ` with random conductances and long jumps, at the critical
-jump exponent where the walk is superdiffusive by a logarithmic factor. It proves that solutions of
-the rescaled heat equation of the walk are within order `|ln ε|^(−1/2)` of those of a
-constant-coefficient heat equation, and an annealed invariance principle. Every labelled result of
-the second arXiv version is proved in Lean, with no `sorry`, only the standard axioms and no
-hypothesis beyond the setting of the paper. The first arXiv version, whose main theorems differ, is
-formalized too. Its Theorem 1.1 takes seven results of Gilbarg–Trudinger as hypotheses; six of
-them are proved in Lattice-Probability. Its Theorem 1.2 takes eleven results of Gilbarg–Trudinger,
-Murugan–Saloff-Coste, Chen–Kim–Kumagai–Wang and Ethier–Kurtz; six of them are proved, four in
-Lattice-Probability and two in this repository. [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its
-Lean statement.
+The jump rate of the walk from $x$ to $y$ is a random conductance times $|x-y|^{-(d+2)}$.
+At this exponent the walk spreads on the scale $\sqrt{t\log t}$.
+The second arXiv version bounds the difference between the rescaled and constant-coefficient heat equations by order $|\log\varepsilon|^{-1/2}$ and proves an annealed invariance principle.
+Every labelled result of that version is proved in Lean.
 
 ## The paper
 
@@ -89,6 +82,12 @@ How to read the statements:
   the paper, with Assumption (U) as `AssumptionU P lam a`. `LongRange.Statements.main_theorem` also
   produces the weak solution in `H10 U`, proves its uniqueness and identifies its continuous
   classical representative.
+
+The first version takes literature hypotheses in Lean. Theorem 1.1 takes seven results of Gilbarg–Trudinger as hypotheses; six of
+them are proved in Lattice-Probability. Its Theorem 1.2 takes eleven results of Gilbarg–Trudinger,
+Murugan–Saloff-Coste, Chen–Kim–Kumagai–Wang and Ethier–Kurtz; six of them are proved, four in
+Lattice-Probability and two in this repository. [`CITED_INPUTS.md`](CITED_INPUTS.md) links each to its
+Lean statement.
 
 ## All numbered results
 

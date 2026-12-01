@@ -193,7 +193,7 @@ python3 scripts/check_axioms.py
 
 The pins are Lean `v4.35.0-rc2`, mathlib at `065356127b1dc0016f66b7283ce0ce2c4055aa55` and
 [Lattice-Probability](https://github.com/nitromannitol/Lattice-Probability) at
-`4813e841be22ce80bb1ad2d24ba606a63eb98b8a`. `import LongRangeHeat` loads the second version and
+`c6c44103442a75fd44f3e40f4695c0391bf953c6`. `import LongRangeHeat` loads the second version and
 `import LongRange` the first. To run the comparators locally, follow
 [`LongRangeAudit/README.md`](LongRangeAudit/README.md), which uses
 [`scripts/run_comparators.py`](scripts/run_comparators.py).

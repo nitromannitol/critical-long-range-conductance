@@ -6,7 +6,7 @@ package «longRange» where
 
 require «lattice-probability» from git
   "https://github.com/nitromannitol/Lattice-Probability.git" @
-    "4813e841be22ce80bb1ad2d24ba606a63eb98b8a"
+    "c6c44103442a75fd44f3e40f4695c0391bf953c6"
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "065356127b1dc0016f66b7283ce0ce2c4055aa55"

@@ -1,5 +1,9 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary
-import LongRangeHeat.QuenchedMeasurable
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary
+public import LongRangeHeat.QuenchedMeasurable
+
+@[expose] public section
 
 /-! # Vocabulary for the annealed invariance principle -/
 

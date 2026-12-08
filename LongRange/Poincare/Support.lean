@@ -1,5 +1,9 @@
-import LongRange.Corrector.Support
-import Mathlib.Analysis.Normed.Group.Bounded
+module
+
+public import LongRange.Corrector.Support
+public import Mathlib.Analysis.Normed.Group.Bounded
+
+@[expose] public section
 
 /-!
 # Finite support on a bounded physical domain

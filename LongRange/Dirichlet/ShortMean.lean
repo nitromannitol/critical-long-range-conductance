@@ -1,6 +1,10 @@
-import LongRange.Dirichlet.Energies
-import LongRange.Dirichlet.CoefficientBounds
-import LongRange.Dirichlet.Hoeffding
+module
+
+public import LongRange.Dirichlet.Energies
+public import LongRange.Dirichlet.CoefficientBounds
+public import LongRange.Dirichlet.Hoeffding
+
+@[expose] public section
 
 /-!
 # Mean short-range energy

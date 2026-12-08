@@ -1,9 +1,13 @@
-import LongRange.Support.Prob.JumpChain.Semigroup
-import LongRange.Support.Prob.JumpChain.OperatorExponential
-import Mathlib.Analysis.Normed.Lp.lpSpace
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.NormNum
+module
+
+public import LongRange.Support.Prob.JumpChain.Semigroup
+public import LongRange.Support.Prob.JumpChain.OperatorExponential
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # Uniformization as an operator exponential

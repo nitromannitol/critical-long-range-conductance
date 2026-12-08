@@ -1,6 +1,10 @@
-import Mathlib.Probability.Distributions.Poisson.Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Tactic
+module
+
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Poisson averaging of a logarithmic profile

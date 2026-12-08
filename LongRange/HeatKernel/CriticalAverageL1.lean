@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalBallAverage
+module
+
+public import LongRange.HeatKernel.CriticalBallAverage
+
+@[expose] public section
 
 /-!
 # Bounds for finite translate averages

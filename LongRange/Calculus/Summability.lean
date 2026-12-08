@@ -1,5 +1,9 @@
-import LongRange.Model.Operator
-import LatticeProb.Lattice.Euclidean.Summability
+module
+
+public import LongRange.Model.Operator
+public import LatticeProb.Lattice.Euclidean.Summability
+
+@[expose] public section
 
 /-!
 # Absolute convergence for the critical operator

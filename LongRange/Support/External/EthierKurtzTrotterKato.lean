@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.ContractionSemigroup
+module
+
+public import LongRange.Support.Analysis.ContractionSemigroup
+
+@[expose] public section
 
 /-!
 # Ethier–Kurtz: convergence of semigroups on varying spaces

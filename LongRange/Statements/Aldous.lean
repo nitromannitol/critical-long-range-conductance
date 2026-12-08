@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.AldousFinite
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.AldousFinite
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Finite-horizon Aldous criterion

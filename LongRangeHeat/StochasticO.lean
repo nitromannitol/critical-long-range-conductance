@@ -1,4 +1,8 @@
-import LongRangeHeat.Defs
+module
+
+public import LongRangeHeat.Defs
+
+@[expose] public section
 
 /-!
 # The calculus of the stochastic order `𝒪_q`

@@ -1,6 +1,10 @@
-import LongRange.Dirichlet.Energies
-import LongRange.Dirichlet.CoefficientBounds
-import LongRange.Dirichlet.BoundedDifference
+module
+
+public import LongRange.Dirichlet.Energies
+public import LongRange.Dirichlet.CoefficientBounds
+public import LongRange.Dirichlet.BoundedDifference
+
+@[expose] public section
 
 /-!
 # Finite conductance dependence of the short-range energy

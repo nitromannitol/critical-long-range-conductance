@@ -1,8 +1,12 @@
-import LatticeProb.Analysis.Elliptic.Holder
-import Mathlib.Analysis.Analytic.Uniqueness
-import Mathlib.Analysis.Calculus.ContDiff.RCLike
-import Mathlib.Analysis.Normed.Lp.SmoothApprox
-import Mathlib.MeasureTheory.Measure.SeparableMeasure
+module
+
+public import LatticeProb.Analysis.Elliptic.Holder
+public import Mathlib.Analysis.Analytic.Uniqueness
+public import Mathlib.Analysis.Calculus.ContDiff.RCLike
+public import Mathlib.Analysis.Normed.Lp.SmoothApprox
+public import Mathlib.MeasureTheory.Measure.SeparableMeasure
+
+@[expose] public section
 
 /-!
 # Smooth compactly supported approximation on open sets

@@ -1,7 +1,11 @@
-import LongRange.Support.External.MuruganSaloffCoste
-import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
-import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
-import LongRange.Support.Graph.LongRangeKernel.CriticalAsymptotics
+module
+
+public import LongRange.Support.External.MuruganSaloffCoste
+public import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
+public import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
+public import LongRange.Support.Graph.LongRangeKernel.CriticalAsymptotics
+
+@[expose] public section
 
 /-!
 # Uniform constants in the Murugan–Saloff-Coste estimate

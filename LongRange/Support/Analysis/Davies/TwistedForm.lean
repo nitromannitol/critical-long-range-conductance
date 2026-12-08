@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.Perturbation
+module
+
+public import LongRange.Support.Analysis.Davies.Perturbation
+
+@[expose] public section
 
 /-!
 # The one-power twisted form estimate

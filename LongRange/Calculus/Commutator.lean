@@ -1,4 +1,8 @@
-import LongRange.Calculus.BilinForm
+module
+
+public import LongRange.Calculus.BilinForm
+
+@[expose] public section
 
 /-!
 # The coefficient-variation identity

@@ -1,7 +1,11 @@
-import LongRange.TwoScale.ResidualTaylor
-import LongRange.TwoScale.Approximate
-import LongRange.Calculus.Linearity
-import LongRange.Calculus.Generator
+module
+
+public import LongRange.TwoScale.ResidualTaylor
+public import LongRange.TwoScale.Approximate
+public import LongRange.Calculus.Linearity
+public import LongRange.Calculus.Generator
+
+@[expose] public section
 
 /-!
 # Residual decomposition of the two-scale expansion

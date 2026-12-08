@@ -1,4 +1,8 @@
-import LongRange.Corrector.Energy
+module
+
+public import LongRange.Corrector.Energy
+
+@[expose] public section
 
 /-!
 # Monotonicity of the corrector energy

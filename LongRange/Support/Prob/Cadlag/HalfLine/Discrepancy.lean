@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Defs
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Defs
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+
+@[expose] public section
 
 /-!
 # Measurability of stopped discrepancies

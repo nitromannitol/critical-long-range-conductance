@@ -1,6 +1,10 @@
-import LongRangeHeat.ScalingNonvanishing
-import LongRangeHeat.FddStep
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
+module
+
+public import LongRangeHeat.ScalingNonvanishing
+public import LongRangeHeat.FddStep
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+
+@[expose] public section
 
 /-!
 # A space-time lower bound for the heat derivative

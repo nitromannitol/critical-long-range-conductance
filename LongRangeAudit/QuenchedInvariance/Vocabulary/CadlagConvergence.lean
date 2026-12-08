@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagMetric
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagMetric
+
+@[expose] public section
 
 /-! # Independent CadlagConvergence vocabulary. -/
 

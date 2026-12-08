@@ -1,4 +1,8 @@
-import LongRangeHeat.StochasticO
+module
+
+public import LongRangeHeat.StochasticO
+
+@[expose] public section
 
 /-!
 # Lemma 2.3: properties of the notation `𝒪_q`

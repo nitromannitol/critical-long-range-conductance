@@ -1,6 +1,10 @@
-import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
-import LongRange.Support.Graph.LongRangeKernel.CriticalScale
-import Mathlib.Analysis.PSeries
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
+public import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+public import Mathlib.Analysis.PSeries
+
+@[expose] public section
 
 /-!
 # Mixtures of Markov densities

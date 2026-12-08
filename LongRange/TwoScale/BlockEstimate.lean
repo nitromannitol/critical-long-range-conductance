@@ -1,6 +1,10 @@
-import LongRange.TwoScale.Closing
-import LongRange.TwoScale.Blocks
-import LongRange.Corrector.Definition
+module
+
+public import LongRange.TwoScale.Closing
+public import LongRange.TwoScale.Blocks
+public import LongRange.Corrector.Definition
+
+@[expose] public section
 
 /-!
 # The deterministic estimate on one logarithmic block

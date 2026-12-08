@@ -1,4 +1,8 @@
-import LongRangeHeat.Sampling
+module
+
+public import LongRangeHeat.Sampling
+
+@[expose] public section
 
 /-!
 # Lemma 2.2 and the bounds (2.6), (2.7)

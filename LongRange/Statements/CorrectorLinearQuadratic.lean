@@ -1,4 +1,8 @@
-import LongRange.Corrector.EnergyQuadraticMap
+module
+
+public import LongRange.Corrector.EnergyQuadraticMap
+
+@[expose] public section
 
 /-!
 # The supported corrector and its negative-infimum energy share linear and quadratic maps.

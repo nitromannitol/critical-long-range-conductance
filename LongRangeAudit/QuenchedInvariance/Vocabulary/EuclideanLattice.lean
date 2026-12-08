@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.Site
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.Site
+
+@[expose] public section
 
 /-! # Independent EuclideanLattice vocabulary. -/
 

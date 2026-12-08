@@ -1,7 +1,11 @@
-import LongRangeHeat.KallenbergStopping
-import LongRangeHeat.Statements.Aldous
-import LongRangeHeat.KallenbergWeakStopping
-import LongRangeHeat.KallenbergFixedLaw
+module
+
+public import LongRangeHeat.KallenbergStopping
+public import LongRangeHeat.Statements.Aldous
+public import LongRangeHeat.KallenbergWeakStopping
+public import LongRangeHeat.KallenbergFixedLaw
+
+@[expose] public section
 
 /-!
 # Stopping increments of the annealed walks

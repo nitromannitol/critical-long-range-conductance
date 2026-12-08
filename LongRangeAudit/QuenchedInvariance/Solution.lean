@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.SolutionBridge
+module
+
+public import LongRangeAudit.QuenchedInvariance.SolutionBridge
+
+@[expose] public section
 
 namespace LongRangeAudit.QuenchedInvariance
 noncomputable section

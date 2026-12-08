@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.PositionFdd
-import Mathlib.Analysis.Normed.Group.Tannery
+module
+
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+public import Mathlib.Analysis.Normed.Group.Tannery
+
+@[expose] public section
 
 /-!
 # Exhaustion of killed jump kernels

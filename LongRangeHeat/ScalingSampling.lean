@@ -1,5 +1,9 @@
-import LongRangeHeat.Defs
-import LatticeProb.Walk.RiemannLattice
+module
+
+public import LongRangeHeat.Defs
+public import LatticeProb.Walk.RiemannLattice
+
+@[expose] public section
 
 /-!
 # Sampling compactly supported functions

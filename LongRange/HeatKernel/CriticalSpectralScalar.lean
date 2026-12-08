@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Order.Ring.Abs
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.Order.Ring.Abs
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Scalar estimate for powers of a symmetric contraction

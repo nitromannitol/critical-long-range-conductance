@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
-import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+public import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+
+@[expose] public section
 
 /-!
 # Continuity of path evaluations

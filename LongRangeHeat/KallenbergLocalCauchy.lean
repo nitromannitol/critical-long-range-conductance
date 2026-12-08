@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergUniformConvergence
+module
+
+public import LongRangeHeat.KallenbergUniformConvergence
+
+@[expose] public section
 
 /-!
 # Locally uniform Cauchy sequences

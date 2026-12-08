@@ -1,5 +1,9 @@
-import LongRange.TwoScale.Scaling
-import LongRange.Calculus.Linearity
+module
+
+public import LongRange.TwoScale.Scaling
+public import LongRange.Calculus.Linearity
+
+@[expose] public section
 
 /-!
 # Generator scaling under halving of physical coordinates

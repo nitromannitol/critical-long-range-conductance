@@ -1,6 +1,10 @@
-import LongRange.Walk.Compactness
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
-import LongRange.Support.External.BillingsleySkorokhod
+module
+
+public import LongRange.Walk.Compactness
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+public import LongRange.Support.External.BillingsleySkorokhod
+
+@[expose] public section
 
 /-!
 # Tightness of the rescaled walks on a finite horizon

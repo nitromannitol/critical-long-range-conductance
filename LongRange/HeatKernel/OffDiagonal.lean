@@ -1,8 +1,12 @@
-import LongRange.HeatKernel.Truncated
-import LongRange.HeatKernel.PropositionA
-import LongRange.Support.Analysis.NashProfile
-import LongRange.Support.Analysis.CriticalProfile
-import LongRange.Support.External.ChenKimKumagaiWang
+module
+
+public import LongRange.HeatKernel.Truncated
+public import LongRange.HeatKernel.PropositionA
+public import LongRange.Support.Analysis.NashProfile
+public import LongRange.Support.Analysis.CriticalProfile
+public import LongRange.Support.External.ChenKimKumagaiWang
+
+@[expose] public section
 
 /-!
 # Davies bounds for the truncated walk

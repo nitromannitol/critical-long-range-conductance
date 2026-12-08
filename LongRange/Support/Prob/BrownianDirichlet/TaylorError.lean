@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.Trace
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianTaylorRemainder
-import Mathlib.Analysis.InnerProductSpace.Laplacian
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.Trace
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianTaylorRemainder
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+
+@[expose] public section
 
 /-!
 # Compensated predictable Taylor errors

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.WalkRates
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.WalkRates
+
+@[expose] public section
 
 /-! # Independent CellAverage vocabulary. -/
 

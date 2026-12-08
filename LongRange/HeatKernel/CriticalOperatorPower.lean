@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalOperatorSpectral
-import LongRange.HeatKernel.CriticalSubordination
+module
+
+public import LongRange.HeatKernel.CriticalOperatorSpectral
+public import LongRange.HeatKernel.CriticalSubordination
+
+@[expose] public section
 
 /-!
 # Kernel powers and Markov operators

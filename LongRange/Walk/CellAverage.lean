@@ -1,7 +1,11 @@
-import LongRange.Model.Lattice
-import LongRange.Appendix.LatticeCount
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import LongRange.Model.Lattice
+public import LongRange.Appendix.LatticeCount
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-!
 # Full-cell averages

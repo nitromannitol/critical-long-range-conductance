@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.HoeffdingSeries.OsForm
+module
+
+public import LongRange.Support.Prob.HoeffdingSeries.OsForm
+
+@[expose] public section
 
 /-!
 # Hoeffding inequality for infinite sums

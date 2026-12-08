@@ -1,5 +1,9 @@
-import LatticeProb.External.GilbargTrudinger
-import LongRange.Support.Analysis.Elliptic.GTCheck
+module
+
+public import LatticeProb.External.GilbargTrudinger
+public import LongRange.Support.Analysis.Elliptic.GTCheck
+
+@[expose] public section
 
 /-!
 # Classical Dirichlet existence from Gilbarg–Trudinger

@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.PowerPerturbation
-import LongRange.Support.Analysis.Davies.TwistedForm
+module
+
+public import LongRange.Support.Analysis.Davies.PowerPerturbation
+public import LongRange.Support.Analysis.Davies.TwistedForm
+
+@[expose] public section
 
 /-!
 # The power twisted form estimate

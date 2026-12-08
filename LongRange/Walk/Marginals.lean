@@ -1,5 +1,9 @@
-import LongRange.Walk.DisplacementTail
-import LongRange.Support.Prob.JumpChain.PositionLaw
+module
+
+public import LongRange.Walk.DisplacementTail
+public import LongRange.Support.Prob.JumpChain.PositionLaw
+
+@[expose] public section
 
 /-!
 # Marginal tails of the rescaled walk

@@ -1,4 +1,8 @@
-import LongRange.Preliminaries.PathCounting.Translation
+module
+
+public import LongRange.Preliminaries.PathCounting.Translation
+
+@[expose] public section
 
 /-!
 # Counting integer translates of a coordinate path

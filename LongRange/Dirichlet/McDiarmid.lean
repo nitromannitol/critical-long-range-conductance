@@ -1,5 +1,9 @@
-import LongRange.Model.Conductance
-import LongRange.Support.Prob.McDiarmidIndep
+module
+
+public import LongRange.Model.Conductance
+public import LongRange.Support.Prob.McDiarmidIndep
+
+@[expose] public section
 
 /-!
 # McDiarmid bounds for finite families of conductances

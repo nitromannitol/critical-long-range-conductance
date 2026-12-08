@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.PositionFdd
-import Mathlib.MeasureTheory.Function.ConditionalLExpectation
+module
+
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+public import Mathlib.MeasureTheory.Function.ConditionalLExpectation
+
+@[expose] public section
 
 /-!
 # Markov property of jump-chain positions

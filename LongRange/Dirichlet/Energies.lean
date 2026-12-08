@@ -1,4 +1,8 @@
-import LongRange.Dirichlet.RandomDefect
+module
+
+public import LongRange.Dirichlet.RandomDefect
+
+@[expose] public section
 
 /-!
 # The nearest-neighbour defect energies of Proposition 3.3

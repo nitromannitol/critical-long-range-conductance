@@ -1,4 +1,8 @@
-import LongRange.Poincare.Averaging
+module
+
+public import LongRange.Poincare.Averaging
+
+@[expose] public section
 
 /-!
 # Physical-diameter exit for a fixed lattice translation

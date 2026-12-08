@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalPowerEnergy
+module
+
+public import LongRange.HeatKernel.CriticalPowerEnergy
+
+@[expose] public section
 
 /-!
 # Contraction of iterated Markov operators

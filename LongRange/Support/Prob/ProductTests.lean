@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.LevyConvergence
-import Mathlib.Topology.Separation.CompletelyRegular
+module
+
+public import Mathlib.MeasureTheory.Measure.LevyConvergence
+public import Mathlib.Topology.Separation.CompletelyRegular
+
+@[expose] public section
 
 /-!
 # Product tests for joint laws

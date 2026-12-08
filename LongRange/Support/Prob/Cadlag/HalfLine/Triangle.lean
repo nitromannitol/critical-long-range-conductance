@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
-import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
+public import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
+
+@[expose] public section
 
 /-!
 # Symmetry and triangle inequality of the half-line distance

@@ -1,4 +1,8 @@
-import LongRange.Dirichlet.SolenoidalEquivalence
+module
+
+public import LongRange.Dirichlet.SolenoidalEquivalence
+
+@[expose] public section
 
 /-!
 # Solenoidality and supported tests

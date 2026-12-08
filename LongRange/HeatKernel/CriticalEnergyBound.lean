@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalSubordination
+module
+
+public import LongRange.HeatKernel.CriticalSubordination
+
+@[expose] public section
 
 /-!
 # Finite energy of symmetric Markov kernels

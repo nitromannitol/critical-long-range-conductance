@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.Rescaled
-import LongRange.Support.Prob.JumpChain.InitialKilling
+module
+
+public import LongRange.HeatKernel.Rescaled
+public import LongRange.Support.Prob.JumpChain.InitialKilling
+
+@[expose] public section
 
 /-!
 # The killed rescaled heat kernel

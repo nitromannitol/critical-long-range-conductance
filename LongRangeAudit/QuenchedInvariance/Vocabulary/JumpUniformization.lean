@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EthierKurtzSkorokhod
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EthierKurtzSkorokhod
+
+@[expose] public section
 
 /-! # Independent JumpUniformization vocabulary. -/
 

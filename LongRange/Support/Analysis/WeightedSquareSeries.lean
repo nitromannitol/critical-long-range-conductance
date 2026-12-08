@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Weighted square series

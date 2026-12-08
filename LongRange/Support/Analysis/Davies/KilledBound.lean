@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.KilledConvergence
-import LongRange.Support.Analysis.Davies.KilledEnergy
+module
+
+public import LongRange.Support.Analysis.Davies.KilledConvergence
+public import LongRange.Support.Analysis.Davies.KilledEnergy
+
+@[expose] public section
 
 /-!
 # Passing finite killed bounds to the full kernel

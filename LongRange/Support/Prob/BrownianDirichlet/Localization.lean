@@ -1,6 +1,10 @@
-import LatticeProb.Analysis.HarmonicFunctions.HarmonicBridge
-import Mathlib.Analysis.InnerProductSpace.Laplacian
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import LatticeProb.Analysis.HarmonicFunctions.HarmonicBridge
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # Interior localization on Euclidean balls

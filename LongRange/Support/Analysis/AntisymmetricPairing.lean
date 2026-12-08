@@ -1,4 +1,8 @@
-import LatticeProb.Lattice.Site
+module
+
+public import LatticeProb.Lattice.Site
+
+@[expose] public section
 
 /-!
 # Antisymmetric pairing on the integer lattice

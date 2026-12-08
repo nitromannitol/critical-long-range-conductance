@@ -1,5 +1,9 @@
-import LongRangeHeat.UnscaledLimit
-import LongRangeHeat.Statements.InvariancePrincipleOfDavies
+module
+
+public import LongRangeHeat.UnscaledLimit
+public import LongRangeHeat.Statements.InvariancePrincipleOfDavies
+
+@[expose] public section
 
 /-!
 # The unscaled annealed invariance principle with the Davies estimate as the only cited input

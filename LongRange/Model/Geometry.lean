@@ -1,4 +1,8 @@
-import LatticeProb.Lattice.Euclidean.Lattice
+module
+
+public import LatticeProb.Lattice.Euclidean.Lattice
+
+@[expose] public section
 
 /-!
 # Euclidean diameter of a subset of `ℝ^d`

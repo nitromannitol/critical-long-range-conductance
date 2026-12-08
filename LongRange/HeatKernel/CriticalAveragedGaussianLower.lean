@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalBinomialConcentration
-import LongRange.HeatKernel.CriticalGaussianLower
+module
+
+public import LongRange.HeatKernel.CriticalBinomialConcentration
+public import LongRange.HeatKernel.CriticalGaussianLower
+
+@[expose] public section
 
 /-!
 # Gaussian lower bound for the averaged lattice walk

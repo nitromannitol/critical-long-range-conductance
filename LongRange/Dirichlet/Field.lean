@@ -1,4 +1,8 @@
-import LongRange.Dirichlet.FieldSummable
+module
+
+public import LongRange.Dirichlet.FieldSummable
+
+@[expose] public section
 
 /-!
 # The solenoidal comparison field

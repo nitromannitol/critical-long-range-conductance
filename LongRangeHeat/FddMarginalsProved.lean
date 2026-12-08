@@ -1,6 +1,10 @@
-import LongRangeHeat.FddMarginals
-import LongRangeHeat.FddTightProved
-import LongRangeHeat.FddLimitProved
+module
+
+public import LongRangeHeat.FddMarginals
+public import LongRangeHeat.FddTightProved
+public import LongRangeHeat.FddLimitProved
+
+@[expose] public section
 
 /-!
 # Convergence of finite-dimensional distributions

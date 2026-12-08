@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalSubordinationSmallScale
+module
+
+public import LongRange.HeatKernel.CriticalSubordinationSmallScale
+
+@[expose] public section
 
 /-!
 # Gaussian sum for quadratic subordination

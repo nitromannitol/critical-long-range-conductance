@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.BrownianDirichlet.Extensions
-import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.Extensions
+public import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+@[expose] public section
 
 /-!
 # Discounted payoff limits

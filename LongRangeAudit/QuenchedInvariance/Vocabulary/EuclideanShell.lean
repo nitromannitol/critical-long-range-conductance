@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanCube
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanCube
+
+@[expose] public section
 
 /-! # Independent EuclideanShell vocabulary. -/
 

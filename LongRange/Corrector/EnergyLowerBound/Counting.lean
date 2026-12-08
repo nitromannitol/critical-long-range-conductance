@@ -1,5 +1,9 @@
-import LongRange.Appendix.LatticeCount
-import LongRange.Support.Euclidean.LatticeCountLower
+module
+
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Support.Euclidean.LatticeCountLower
+
+@[expose] public section
 
 /-!
 # A lower lattice count in a nonempty open set

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagPaths
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagPaths
+
+@[expose] public section
 
 /-! # Independent CadlagTimeChange vocabulary. -/
 

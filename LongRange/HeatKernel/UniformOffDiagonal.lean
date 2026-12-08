@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.UniformPropositionA
-import LongRange.HeatKernel.UniformDavies
+module
+
+public import LongRange.HeatKernel.UniformPropositionA
+public import LongRange.HeatKernel.UniformDavies
+
+@[expose] public section
 
 /-!
 # A field-uniform off-diagonal heat-kernel bound

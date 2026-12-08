@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalSubordinateLower
+module
+
+public import LongRange.HeatKernel.CriticalSubordinateLower
+
+@[expose] public section
 
 /-!
 # Polynomial profile for quadratic subordination

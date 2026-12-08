@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.BrownianPathSpace
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.BrownianPathSpace
+
+@[expose] public section
 
 /-! # Independent LongRangeKernel vocabulary. -/
 

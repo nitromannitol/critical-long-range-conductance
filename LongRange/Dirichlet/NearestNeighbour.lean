@@ -1,5 +1,9 @@
-import LongRange.Dirichlet.Young
-import LongRange.Dirichlet.Field
+module
+
+public import LongRange.Dirichlet.Young
+public import LongRange.Dirichlet.Field
+
+@[expose] public section
 
 /-!
 # Nearest-neighbour reduction of the corrector energy

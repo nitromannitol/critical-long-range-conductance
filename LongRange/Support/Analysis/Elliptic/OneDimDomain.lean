@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Elliptic.OneDimExistence
+module
+
+public import LongRange.Support.Analysis.Elliptic.OneDimExistence
+
+@[expose] public section
 
 /-!
 # One-dimensional domains and nonnegative-mass Dirichlet existence

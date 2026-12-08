@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergAnnealedFinal
+module
+
+public import LongRangeHeat.KallenbergAnnealedFinal
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 through the Kallenberg–Aldous criterion

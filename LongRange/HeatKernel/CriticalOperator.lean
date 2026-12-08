@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalEnergyReal
+module
+
+public import LongRange.HeatKernel.CriticalEnergyReal
+
+@[expose] public section
 
 /-!
 # Counting-space symmetric Markov kernels

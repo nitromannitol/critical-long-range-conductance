@@ -1,9 +1,13 @@
-import LongRange.Model.Conductance
-import LongRange.Support.Prob.BrownianDirichlet.KilledStrongContinuity
-import LongRange.Support.Prob.BrownianDirichlet.ResolventIdentification
-import LongRange.Support.Analysis.ContractionSemigroupResolvent
-import LongRange.Support.Analysis.Elliptic.EuclideanTransport
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import LongRange.Model.Conductance
+public import LongRange.Support.Prob.BrownianDirichlet.KilledStrongContinuity
+public import LongRange.Support.Prob.BrownianDirichlet.ResolventIdentification
+public import LongRange.Support.Analysis.ContractionSemigroupResolvent
+public import LongRange.Support.Analysis.Elliptic.EuclideanTransport
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+
+@[expose] public section
 
 /-!
 # Brownian evolution in coordinates

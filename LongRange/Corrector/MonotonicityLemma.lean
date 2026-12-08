@@ -1,6 +1,10 @@
-import LongRange.Corrector.Monotonicity
-import LongRange.Corrector.Definition
-import LongRange.Poincare.Inequality
+module
+
+public import LongRange.Corrector.Monotonicity
+public import LongRange.Corrector.Definition
+public import LongRange.Poincare.Inequality
+
+@[expose] public section
 
 /-!
 # Lemma 5.2: monotonicity of the corrector energy

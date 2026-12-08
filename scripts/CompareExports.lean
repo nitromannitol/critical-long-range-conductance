@@ -1,4 +1,8 @@
-import Main
+module
+
+public import Main
+
+@[expose] public section
 
 /-! Replay fresh exports with the pinned comparator's unchanged verification API. -/
 

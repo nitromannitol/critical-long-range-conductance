@@ -1,7 +1,11 @@
-import LongRange.Dirichlet.Energies
-import LongRange.Dirichlet.CoefficientBounds
-import LongRange.Dirichlet.Hoeffding
-import LongRange.Support.Prob.StochasticO.Sums
+module
+
+public import LongRange.Dirichlet.Energies
+public import LongRange.Dirichlet.CoefficientBounds
+public import LongRange.Dirichlet.Hoeffding
+public import LongRange.Support.Prob.StochasticO.Sums
+
+@[expose] public section
 
 /-!
 # Long-range defect energy

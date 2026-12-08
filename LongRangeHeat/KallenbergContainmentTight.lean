@@ -1,7 +1,11 @@
-import LongRangeHeat.KallenbergBoundedCollection
-import LongRangeHeat.KallenbergCompleteness
-import Mathlib.MeasureTheory.Measure.Tight
-import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+module
+
+public import LongRangeHeat.KallenbergBoundedCollection
+public import LongRangeHeat.KallenbergCompleteness
+public import Mathlib.MeasureTheory.Measure.Tight
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+
+@[expose] public section
 
 /-!
 # Tightness from compact containment

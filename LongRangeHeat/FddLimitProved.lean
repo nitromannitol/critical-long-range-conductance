@@ -1,5 +1,9 @@
-import LongRangeHeat.FddLimit
-import LongRangeHeat.Statements.HeatKernelBoundsProved
+module
+
+public import LongRangeHeat.FddLimit
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+
+@[expose] public section
 
 /-!
 # Finite-dimensional expectation limits

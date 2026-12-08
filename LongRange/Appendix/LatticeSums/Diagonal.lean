@@ -1,6 +1,10 @@
-import LongRange.Appendix.LatticeSums.Symmetry
-import LatticeProb.Lattice.Euclidean.Estimates
-import LatticeProb.Lattice.Euclidean.Asymptotic
+module
+
+public import LongRange.Appendix.LatticeSums.Symmetry
+public import LatticeProb.Lattice.Euclidean.Estimates
+public import LatticeProb.Lattice.Euclidean.Asymptotic
+
+@[expose] public section
 
 /-!
 # The critical diagonal asymptotic

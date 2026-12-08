@@ -1,5 +1,9 @@
-import LongRange.Walk.ResolventConvergence
-import LongRange.Support.External.EthierKurtzTrotterKato
+module
+
+public import LongRange.Walk.ResolventConvergence
+public import LongRange.Support.External.EthierKurtzTrotterKato
+
+@[expose] public section
 
 /-!
 # Convergence of killed semigroups

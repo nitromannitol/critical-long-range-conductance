@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.WeightedSquareSeries
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import LongRange.Support.Analysis.WeightedSquareSeries
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Second moments of orthogonal series

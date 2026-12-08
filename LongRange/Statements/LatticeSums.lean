@@ -1,4 +1,8 @@
-import LongRange.Appendix.LatticeSums
+module
+
+public import LongRange.Appendix.LatticeSums
+
+@[expose] public section
 
 /-!
 # Euclidean lattice sums

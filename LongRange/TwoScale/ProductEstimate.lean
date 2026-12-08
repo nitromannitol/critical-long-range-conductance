@@ -1,6 +1,10 @@
-import LongRange.TwoScale.KernelSums
-import LongRange.Calculus.BilinForm
-import LongRange.Corrector.Support
+module
+
+public import LongRange.TwoScale.KernelSums
+public import LongRange.Calculus.BilinForm
+public import LongRange.Corrector.Support
+
+@[expose] public section
 
 /-!
 # Multiplication in the critical discrete seminorm

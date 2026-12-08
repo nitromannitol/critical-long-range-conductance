@@ -1,7 +1,11 @@
-import LongRange.HeatKernel.UnitWalk
-import LongRange.Support.Prob.JumpChain.TimeScale
-import LongRange.Support.Prob.JumpChain.PositionLaw
-import LongRange.Appendix.Kappa
+module
+
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.Support.Prob.JumpChain.TimeScale
+public import LongRange.Support.Prob.JumpChain.PositionLaw
+public import LongRange.Appendix.Kappa
+
+@[expose] public section
 
 /-!
 # Displacement tails from the off-diagonal heat kernel

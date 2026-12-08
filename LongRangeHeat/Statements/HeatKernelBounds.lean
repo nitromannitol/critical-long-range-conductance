@@ -1,4 +1,8 @@
-import LongRangeHeat.HeatKernelBounds
+module
+
+public import LongRangeHeat.HeatKernelBounds
+
+@[expose] public section
 
 /-!
 # Proposition 4.1: heat-kernel bounds

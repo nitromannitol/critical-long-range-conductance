@@ -1,7 +1,11 @@
-import LongRange.TwoScale.ProductEstimate
-import LongRange.TwoScale.ResidualDefs
-import LongRange.Calculus.Green
-import LongRange.Calculus.Commutator
+module
+
+public import LongRange.TwoScale.ProductEstimate
+public import LongRange.TwoScale.ResidualDefs
+public import LongRange.Calculus.Green
+public import LongRange.Calculus.Commutator
+
+@[expose] public section
 
 /-!
 # Dual estimate for the corrector error

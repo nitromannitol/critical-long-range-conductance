@@ -1,5 +1,9 @@
-import LongRangeHeat.Statements.HeatKernelBoundsProved
-import LongRange.Support.External.ChenKimKumagaiWangNashProof
+module
+
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+public import LongRange.Support.External.ChenKimKumagaiWangNashProof
+
+@[expose] public section
 
 /-!
 # Proposition 4.1 with the Davies estimate as the only cited input

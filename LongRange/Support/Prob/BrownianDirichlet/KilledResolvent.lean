@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.ContractionSemigroupResolvent
-import LongRange.Support.Prob.BrownianDirichlet.KilledStrongContinuity
+module
+
+public import LongRange.Support.Analysis.ContractionSemigroupResolvent
+public import LongRange.Support.Prob.BrownianDirichlet.KilledStrongContinuity
+
+@[expose] public section
 
 /-!
 # The killed Brownian Laplace resolvent

@@ -1,11 +1,15 @@
-import LongRange.Calculus.BilinForm
-import LongRange.Appendix.LatticeCount
-import LongRange.Appendix.Kappa
-import LongRange.Model.CorrectorEnergy
-import LongRange.Corrector.Support
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import Mathlib.Topology.Order.IsLUB
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import LongRange.Calculus.BilinForm
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Appendix.Kappa
+public import LongRange.Model.CorrectorEnergy
+public import LongRange.Corrector.Support
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.Topology.Order.IsLUB
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-!
 # Measurability of the corrector functional and energy

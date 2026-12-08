@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.Elliptic
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.Elliptic
+
+@[expose] public section
 
 /-! # Independent GilbargTrudinger vocabulary. -/
 

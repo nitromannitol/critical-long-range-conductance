@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergChangeSequence
+module
+
+public import LongRangeHeat.KallenbergChangeSequence
+
+@[expose] public section
 
 /-!
 # Limits of time changes

@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalBinomial
+module
+
+public import LongRange.HeatKernel.CriticalBinomial
+
+@[expose] public section
 
 /-!
 # Binomial weights in the central window

@@ -1,6 +1,10 @@
-import LatticeProb.Analysis.Elliptic.Dirichlet
-import LongRange.Support.Analysis.Elliptic.Examples
-import Mathlib.Analysis.InnerProductSpace.Laplacian
+module
+
+public import LatticeProb.Analysis.Elliptic.Dirichlet
+public import LongRange.Support.Analysis.Elliptic.Examples
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+
+@[expose] public section
 
 /-!
 # Euclidean coordinate transport

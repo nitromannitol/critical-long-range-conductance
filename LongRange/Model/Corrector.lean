@@ -1,5 +1,9 @@
-import LongRange.Model.Operator
-import LongRange.Model.CorrectorEnergy
+module
+
+public import LongRange.Model.Operator
+public import LongRange.Model.CorrectorEnergy
+
+@[expose] public section
 
 /-!
 # The first-order corrector (Definition 3.1, (eq:elleqdefnu))

@@ -1,8 +1,12 @@
-import LongRange.TwoScale.BlockEstimate
-import LongRange.TwoScale.FluctuationEvent
-import LongRange.TwoScale.BlockEvent
-import LongRange.TwoScale.MinimalScale
-import LongRange.Continuum.Package
+module
+
+public import LongRange.TwoScale.BlockEstimate
+public import LongRange.TwoScale.FluctuationEvent
+public import LongRange.TwoScale.BlockEvent
+public import LongRange.TwoScale.MinimalScale
+public import LongRange.Continuum.Package
+
+@[expose] public section
 
 /-!
 # Quantitative homogenization

@@ -1,4 +1,8 @@
-import LongRangeHeat.UnitAnnealed
+module
+
+public import LongRangeHeat.UnitAnnealed
+
+@[expose] public section
 
 /-!
 # Scaling laws of the unit walk

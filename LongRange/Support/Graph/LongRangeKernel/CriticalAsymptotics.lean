@@ -1,4 +1,8 @@
-import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+
+@[expose] public section
 
 /-!
 # Critical logarithmic asymptotics

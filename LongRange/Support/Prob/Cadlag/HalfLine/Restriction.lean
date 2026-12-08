@@ -1,9 +1,13 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Metric
-import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
-import LongRange.Support.Prob.Cadlag.HalfLine.Separable
-import LongRange.Support.Prob.Cadlag.Basic
-import LongRange.Support.Prob.Cadlag.Metric
-import LongRange.Support.Prob.Cadlag.Measurable
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Metric
+public import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
+public import LongRange.Support.Prob.Cadlag.HalfLine.Separable
+public import LongRange.Support.Prob.Cadlag.Basic
+public import LongRange.Support.Prob.Cadlag.Metric
+public import LongRange.Support.Prob.Cadlag.Measurable
+
+@[expose] public section
 
 /-!
 # Restriction of half-line càdlàg paths

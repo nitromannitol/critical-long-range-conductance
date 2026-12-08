@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergAnnealedBounded
+module
+
+public import LongRangeHeat.KallenbergAnnealedBounded
+
+@[expose] public section
 
 /-!
 # Probability budgets for annealed paths

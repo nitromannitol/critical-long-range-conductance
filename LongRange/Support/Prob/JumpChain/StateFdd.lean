@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.StateChain
-import LongRange.Support.Analysis.KernelPowersCS
+module
+
+public import LongRange.Support.Prob.JumpChain.StateChain
+public import LongRange.Support.Analysis.KernelPowersCS
+
+@[expose] public section
 
 /-!
 # Killed finite-dimensional state laws

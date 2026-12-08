@@ -1,4 +1,8 @@
-import LongRange.Poincare.Averaging
+module
+
+public import LongRange.Poincare.Averaging
+
+@[expose] public section
 
 /-!
 # A rectangular subset of the forward slab

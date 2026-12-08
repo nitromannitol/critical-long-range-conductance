@@ -1,5 +1,9 @@
-import LongRangeHeat.WalkPointwise
-import LongRangeHeat.MeanOperator
+module
+
+public import LongRangeHeat.WalkPointwise
+public import LongRangeHeat.MeanOperator
+
+@[expose] public section
 
 /-!
 # The one-time estimate for the walk started at the origin

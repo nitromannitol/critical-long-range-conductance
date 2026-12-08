@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanShell
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanShell
+
+@[expose] public section
 
 /-! # Independent EuclideanSummability vocabulary. -/
 

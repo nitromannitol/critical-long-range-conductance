@@ -1,4 +1,8 @@
-import LongRangeHeat.SampledForcing
+module
+
+public import LongRangeHeat.SampledForcing
+
+@[expose] public section
 
 /-!
 # Lemma 3.3: Gaussian tails of the field `G`

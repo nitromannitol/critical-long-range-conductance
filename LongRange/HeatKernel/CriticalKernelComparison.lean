@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordinateUpper
-import LongRange.HeatKernel.CriticalEnergyComparison
+module
+
+public import LongRange.HeatKernel.CriticalSubordinateUpper
+public import LongRange.HeatKernel.CriticalEnergyComparison
+
+@[expose] public section
 
 /-!
 # Comparison with the subordinated lattice kernel

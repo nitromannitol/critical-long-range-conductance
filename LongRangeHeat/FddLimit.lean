@@ -1,5 +1,9 @@
-import LongRangeHeat.FddAnnealed
-import LongRangeHeat.Statements.HeatKernelBounds
+module
+
+public import LongRangeHeat.FddAnnealed
+public import LongRangeHeat.Statements.HeatKernelBounds
+
+@[expose] public section
 
 /-!
 # The limit of the annealed expectation of a product of observations

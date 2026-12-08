@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalBinomial
-import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
+module
+
+public import LongRange.HeatKernel.CriticalBinomial
+public import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
+
+@[expose] public section
 
 /-!
 # Gaussian upper bound for the averaged lattice walk

@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergOneScaleContainment
-import LongRangeHeat.KallenbergVanishingThickenings
+module
+
+public import LongRangeHeat.KallenbergOneScaleContainment
+public import LongRangeHeat.KallenbergVanishingThickenings
+
+@[expose] public section
 
 /-!
 # Multiscale compact containment

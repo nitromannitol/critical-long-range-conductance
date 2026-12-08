@@ -1,4 +1,8 @@
-import LongRange.Appendix.LatticeCount
+module
+
+public import LongRange.Appendix.LatticeCount
+
+@[expose] public section
 
 /-!
 # Finite support of admissible corrector variations

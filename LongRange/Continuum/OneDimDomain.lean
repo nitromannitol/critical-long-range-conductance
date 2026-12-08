@@ -1,4 +1,8 @@
-import LatticeProb.Analysis.Elliptic.Domain
+module
+
+public import LatticeProb.Analysis.Elliptic.Domain
+
+@[expose] public section
 
 /-!
 # One-dimensional domains are intervals

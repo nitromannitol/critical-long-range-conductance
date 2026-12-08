@@ -1,6 +1,10 @@
-import LongRange.Walk.CellAverageLp
-import LatticeProb.Walk.RiemannLattice
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
+module
+
+public import LongRange.Walk.CellAverageLp
+public import LatticeProb.Walk.RiemannLattice
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+
+@[expose] public section
 
 /-!
 # Norms and pairings of full-cell averages

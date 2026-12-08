@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpHistory
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpHistory
+
+@[expose] public section
 
 /-! # Independent JumpPosition vocabulary. -/
 

@@ -1,6 +1,10 @@
-import LongRangeAudit.AnnealedInvariance.SolutionBasic
-import LongRangeAudit.QuenchedInvariance.SolutionBridge
-import LongRangeHeat.Statements.InvariancePrincipleUnconditional
+module
+
+public import LongRangeAudit.AnnealedInvariance.SolutionBasic
+public import LongRangeAudit.QuenchedInvariance.SolutionBridge
+public import LongRangeHeat.Statements.InvariancePrincipleUnconditional
+
+@[expose] public section
 
 /-! # Transport between path-law vocabularies -/
 

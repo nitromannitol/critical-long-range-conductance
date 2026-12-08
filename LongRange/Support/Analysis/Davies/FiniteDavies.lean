@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.Twist
-import LongRange.Support.Analysis.Davies.TwistedPowerForm
+module
+
+public import LongRange.Support.Analysis.Davies.Twist
+public import LongRange.Support.Analysis.Davies.TwistedPowerForm
+
+@[expose] public section
 
 /-!
 # Power sums of a twisted finite semigroup

@@ -1,7 +1,11 @@
-import LongRange.TwoScale.FluctuationCoeff
-import LongRange.Appendix.Kappa
-import LongRange.TwoScale.KernelSums
-import LongRange.Support.Analysis.TaylorHolder
+module
+
+public import LongRange.TwoScale.FluctuationCoeff
+public import LongRange.Appendix.Kappa
+public import LongRange.TwoScale.KernelSums
+public import LongRange.Support.Analysis.TaylorHolder
+
+@[expose] public section
 
 /-!
 # Scale comparison for the smooth fluctuation

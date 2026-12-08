@@ -1,9 +1,13 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Defs
-import Mathlib.Topology.Order.LeftRight
-import Mathlib.Topology.Order.LiminfLimsup
-import Mathlib.Topology.MetricSpace.Bounded
-import Mathlib.Analysis.Real.Cardinality
-import Mathlib.Tactic
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Defs
+public import Mathlib.Topology.Order.LeftRight
+public import Mathlib.Topology.Order.LiminfLimsup
+public import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Operations on half-line càdlàg paths

@@ -1,5 +1,9 @@
-import LongRange.TwoScale.FluctuationCoeff
-import LongRange.Dirichlet.Hoeffding
+module
+
+public import LongRange.TwoScale.FluctuationCoeff
+public import LongRange.Dirichlet.Hoeffding
+
+@[expose] public section
 
 /-!
 # Fixed-scale concentration of the smooth fluctuation

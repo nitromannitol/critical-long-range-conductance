@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagDiscrepancy
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagDiscrepancy
+
+@[expose] public section
 
 /-! # Independent CadlagTriangle vocabulary. -/
 

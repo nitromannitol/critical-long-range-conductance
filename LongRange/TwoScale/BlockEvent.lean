@@ -1,6 +1,10 @@
-import LongRange.Dirichlet.Proposition
-import LongRange.TwoScale.BlockComparison
-import Mathlib.Analysis.SpecificLimits.Normed
+module
+
+public import LongRange.Dirichlet.Proposition
+public import LongRange.TwoScale.BlockComparison
+public import Mathlib.Analysis.SpecificLimits.Normed
+
+@[expose] public section
 
 /-!
 # Measurable block corrector events

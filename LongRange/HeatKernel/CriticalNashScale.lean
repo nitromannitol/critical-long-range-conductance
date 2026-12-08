@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalNashBalance
-import LongRange.HeatKernel.CriticalHoldingReal
-import LongRange.Support.Analysis.NashProfile
+module
+
+public import LongRange.HeatKernel.CriticalNashBalance
+public import LongRange.HeatKernel.CriticalHoldingReal
+public import LongRange.Support.Analysis.NashProfile
+
+@[expose] public section
 
 /-!
 # Logarithmic scale for the critical Nash estimate

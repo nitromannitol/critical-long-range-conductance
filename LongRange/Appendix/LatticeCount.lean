@@ -1,5 +1,9 @@
-import LongRange.Model.Lattice
-import LongRange.Model.Geometry
+module
+
+public import LongRange.Model.Lattice
+public import LongRange.Model.Geometry
+
+@[expose] public section
 
 /-!
 # Counting physical lattice points in bounded sets

@@ -1,7 +1,11 @@
-import LongRange.Dirichlet.ShortDifference
-import LongRange.Dirichlet.ColumnSquares
-import LongRange.Dirichlet.McDiarmid
-import LongRange.Dirichlet.Hoeffding
+module
+
+public import LongRange.Dirichlet.ShortDifference
+public import LongRange.Dirichlet.ColumnSquares
+public import LongRange.Dirichlet.McDiarmid
+public import LongRange.Dirichlet.Hoeffding
+
+@[expose] public section
 
 /-!
 # Concentration of the short-range energy

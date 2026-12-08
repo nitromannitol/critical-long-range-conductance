@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalOperatorHilbert
+module
+
+public import LongRange.HeatKernel.CriticalOperatorHilbert
+
+@[expose] public section
 
 /-!
 # Absolute summability under symmetric Markov operators

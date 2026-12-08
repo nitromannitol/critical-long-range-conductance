@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergFixedLaw
+module
+
+public import LongRangeHeat.KallenbergFixedLaw
+
+@[expose] public section
 
 /-!
 # Countable collections of oscillation partitions

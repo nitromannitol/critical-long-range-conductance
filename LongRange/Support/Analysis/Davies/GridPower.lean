@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.PowerRoots
+module
+
+public import LongRange.Support.Analysis.Davies.PowerRoots
+
+@[expose] public section
 
 /-!
 # Power levels on the Davies time grid

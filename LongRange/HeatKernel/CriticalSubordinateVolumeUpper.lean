@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordinateUpper
-import LongRange.HeatKernel.CriticalSubordinateVolume
+module
+
+public import LongRange.HeatKernel.CriticalSubordinateUpper
+public import LongRange.HeatKernel.CriticalSubordinateVolume
+
+@[expose] public section
 
 /-!
 # Subordinate kernel upper bound and lattice ball volume

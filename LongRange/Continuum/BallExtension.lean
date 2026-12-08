@@ -1,5 +1,9 @@
-import LatticeProb.External.GilbargTrudinger
-import LongRange.Support.Analysis.TaylorHolder
+module
+
+public import LatticeProb.External.GilbargTrudinger
+public import LongRange.Support.Analysis.TaylorHolder
+
+@[expose] public section
 
 /-!
 # Extension supported in a fixed Euclidean ball

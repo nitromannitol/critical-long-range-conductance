@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergHitting
+module
+
+public import LongRangeHeat.KallenbergHitting
+
+@[expose] public section
 
 /-!
 # Oscillation partitions

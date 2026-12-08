@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.JumpChain.Position
-import LongRange.Support.Prob.Cadlag.Measurable
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Piecewise
-import Mathlib.Order.Interval.Set.Monotone
+module
+
+public import LongRange.Support.Prob.JumpChain.Position
+public import LongRange.Support.Prob.Cadlag.Measurable
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Piecewise
+public import Mathlib.Order.Interval.Set.Monotone
+
+@[expose] public section
 
 /-!
 # Càdlàg realizations of regular jump histories

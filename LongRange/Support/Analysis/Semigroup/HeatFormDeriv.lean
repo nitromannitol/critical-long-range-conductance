@@ -1,6 +1,10 @@
-import LongRange.Support.Analysis.Semigroup.HeatForm
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.Calculus.Deriv.Mul
+module
+
+public import LongRange.Support.Analysis.Semigroup.HeatForm
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+
+@[expose] public section
 
 /-!
 # Right derivative of the semigroup quadratic form at zero

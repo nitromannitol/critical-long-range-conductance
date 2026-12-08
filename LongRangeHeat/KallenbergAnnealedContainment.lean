@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergCompactContainment
-import LongRangeHeat.KallenbergApplication
-import LongRangeHeat.InvariancePrinciple
+module
+
+public import LongRangeHeat.KallenbergCompactContainment
+public import LongRangeHeat.KallenbergApplication
+public import LongRangeHeat.InvariancePrinciple
+
+@[expose] public section
 
 /-!
 # Compact containment for the annealed walks

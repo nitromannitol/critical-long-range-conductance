@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.Rates
-import Mathlib.Probability.Distributions.Exponential
-import Mathlib.Probability.Kernel.IonescuTulcea.Traj
-import Mathlib.Probability.StrongLaw
+module
+
+public import LongRange.Support.Prob.JumpChain.Rates
+public import Mathlib.Probability.Distributions.Exponential
+public import Mathlib.Probability.Kernel.IonescuTulcea.Traj
+public import Mathlib.Probability.StrongLaw
+
+@[expose] public section
 
 /-!
 # Histories for the uniformized jump chain

@@ -1,6 +1,10 @@
-import LongRange.Walk.InitialLaw
-import LongRange.Walk.Compactness
-import LongRange.Support.Prob.BrownianDirichlet.LargeBallExit
+module
+
+public import LongRange.Walk.InitialLaw
+public import LongRange.Walk.Compactness
+public import LongRange.Support.Prob.BrownianDirichlet.LargeBallExit
+
+@[expose] public section
 
 /-!
 # Removal of killing

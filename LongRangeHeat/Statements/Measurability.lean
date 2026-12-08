@@ -1,5 +1,9 @@
-import LongRangeHeat.FddMarginals
-import LongRangeHeat.UnscaledLimit
+module
+
+public import LongRangeHeat.FddMarginals
+public import LongRangeHeat.UnscaledLimit
+
+@[expose] public section
 
 /-!
 # Measurability of the maps in Proposition 4.3 and Theorem 1.2

@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.DaviesBound
+module
+
+public import LongRange.Support.Analysis.Davies.DaviesBound
+
+@[expose] public section
 
 /-!
 # Davies estimate for finite jump forms

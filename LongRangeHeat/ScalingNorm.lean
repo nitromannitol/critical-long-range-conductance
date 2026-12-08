@@ -1,4 +1,8 @@
-import LongRangeHeat.LatticeSemigroup
+module
+
+public import LongRangeHeat.LatticeSemigroup
+
+@[expose] public section
 
 /-!
 # Norm inequalities for lattice scaling

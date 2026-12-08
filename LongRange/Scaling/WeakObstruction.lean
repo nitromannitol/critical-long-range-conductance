@@ -1,5 +1,9 @@
-import LongRange.Continuum.Weak
-import LongRange.Scaling.Obstruction
+module
+
+public import LongRange.Continuum.Weak
+public import LongRange.Scaling.Obstruction
+
+@[expose] public section
 
 /-!
 # The scaling obstruction for actual weak source solutions

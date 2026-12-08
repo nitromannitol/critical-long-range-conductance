@@ -1,9 +1,13 @@
-import LongRange.TwoScale.FluctuationModulus
-import LongRange.TwoScale.FluctuationFixed
-import LongRange.TwoScale.ScaleNet
-import LongRange.TwoScale.Blocks
-import LongRange.TwoScale.Scaling
-import LongRange.TwoScale.L2Part
+module
+
+public import LongRange.TwoScale.FluctuationModulus
+public import LongRange.TwoScale.FluctuationFixed
+public import LongRange.TwoScale.ScaleNet
+public import LongRange.TwoScale.Blocks
+public import LongRange.TwoScale.Scaling
+public import LongRange.TwoScale.L2Part
+
+@[expose] public section
 
 /-!
 # Finite events for the block fluctuation

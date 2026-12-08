@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalNashScale
-import LongRange.HeatKernel.CriticalOperatorL1
-import LongRange.HeatKernel.CriticalPowerEnergy
+module
+
+public import LongRange.HeatKernel.CriticalNashScale
+public import LongRange.HeatKernel.CriticalOperatorL1
+public import LongRange.HeatKernel.CriticalPowerEnergy
+
+@[expose] public section
 
 /-!
 # Nash inequality along Markov iterates

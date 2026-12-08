@@ -1,5 +1,9 @@
-import LongRangeHeat.Scaling
-import LongRangeHeat.ScalingObstruction
+module
+
+public import LongRangeHeat.Scaling
+public import LongRangeHeat.ScalingObstruction
+
+@[expose] public section
 
 /-!
 # Scaling identities for the heat equations

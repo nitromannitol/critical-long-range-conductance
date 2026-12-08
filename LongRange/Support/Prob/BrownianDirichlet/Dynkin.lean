@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.TaylorError
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.TaylorError
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+@[expose] public section
 
 /-!
 # Dynkin identity at deterministic times

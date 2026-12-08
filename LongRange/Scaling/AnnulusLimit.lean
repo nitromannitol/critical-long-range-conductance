@@ -1,5 +1,9 @@
-import LongRange.Appendix.Kappa
-import LongRange.Support.Euclidean.LatticeAnnulusRiemann
+module
+
+public import LongRange.Appendix.Kappa
+public import LongRange.Support.Euclidean.LatticeAnnulusRiemann
+
+@[expose] public section
 
 /-!
 # The normalization increment on halving the mesh

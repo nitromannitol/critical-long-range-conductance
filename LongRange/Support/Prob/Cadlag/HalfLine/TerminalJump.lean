@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
-import LongRange.Support.Prob.Cadlag.HalfLine.Separable
-import LongRange.Support.Prob.Cadlag.HalfLine.Laws
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
+public import LongRange.Support.Prob.Cadlag.HalfLine.Separable
+public import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-!
 # Averaged increments across a fixed time

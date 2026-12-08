@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Triangle
-import LongRange.Support.Prob.Cadlag.HalfLine.ZeroDistance
-import LongRange.Support.Prob.Cadlag.HalfLine.PathMaps
-import Mathlib.Topology.UniformSpace.CompactConvergence
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Triangle
+public import LongRange.Support.Prob.Cadlag.HalfLine.ZeroDistance
+public import LongRange.Support.Prob.Cadlag.HalfLine.PathMaps
+public import Mathlib.Topology.UniformSpace.CompactConvergence
+
+@[expose] public section
 
 /-!
 # The metric on half-line càdlàg paths

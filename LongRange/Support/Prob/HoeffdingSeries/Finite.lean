@@ -1,6 +1,10 @@
-import Mathlib.Probability.Moments.SubGaussian
-import Mathlib.Probability.Moments.Variance
-import Mathlib.MeasureTheory.Function.LpSpace.Complete
+module
+
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.LpSpace.Complete
+
+@[expose] public section
 
 /-!
 # Finite estimates for weighted independent bounded variables

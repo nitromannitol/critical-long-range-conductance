@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalBinomialWindow
-import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
+module
+
+public import LongRange.HeatKernel.CriticalBinomialWindow
+public import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
+
+@[expose] public section
 
 /-!
 # Gaussian lower bounds for the averaged lattice walk

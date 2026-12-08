@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergCriterion
-import LongRangeHeat.KallenbergIdentification
-import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+module
+
+public import LongRangeHeat.KallenbergCriterion
+public import LongRangeHeat.KallenbergIdentification
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+
+@[expose] public section
 
 /-!
 # Dense-time finite-dimensional distributions

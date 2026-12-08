@@ -1,7 +1,11 @@
-import LongRange.HeatKernel.UniformOffDiagonal
-import LongRange.Appendix.Kappa
-import LongRange.Support.Prob.JumpChain.TimeScale
-import LongRange.Support.Prob.JumpChain.PositionLaw
+module
+
+public import LongRange.HeatKernel.UniformOffDiagonal
+public import LongRange.Appendix.Kappa
+public import LongRange.Support.Prob.JumpChain.TimeScale
+public import LongRange.Support.Prob.JumpChain.PositionLaw
+
+@[expose] public section
 
 /-!
 # The rescaled heat kernel

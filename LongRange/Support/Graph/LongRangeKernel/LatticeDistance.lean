@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.LatticeHeat
-import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.LatticeHeat
+public import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+
+@[expose] public section
 
 /-!
 # Gaussian upper bound in graph distance

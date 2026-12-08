@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergDenseComplete
-import LongRangeHeat.KallenbergRationalFdd
+module
+
+public import LongRangeHeat.KallenbergDenseComplete
+public import LongRangeHeat.KallenbergRationalFdd
+
+@[expose] public section
 
 /-!
 # Rational-time convergence on complete state spaces

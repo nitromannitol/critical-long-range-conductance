@@ -1,6 +1,10 @@
-import LongRange.Poincare.Support
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Topology.Algebra.InfiniteSum.Group
+module
+
+public import LongRange.Poincare.Support
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Topology.Algebra.InfiniteSum.Group
+
+@[expose] public section
 
 /-!
 # Translation telescoping and weighted displacement bounds

@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordinationTail
-import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+module
+
+public import LongRange.HeatKernel.CriticalSubordinationTail
+public import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+
+@[expose] public section
 
 /-!
 # Volume-weighted tail of quadratic subordination

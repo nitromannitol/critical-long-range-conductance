@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergCompactContainment
+module
+
+public import LongRangeHeat.KallenbergCompactContainment
+
+@[expose] public section
 
 /-!
 # One-scale containment from finite observations

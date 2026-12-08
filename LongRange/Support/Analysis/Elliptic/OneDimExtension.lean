@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Elliptic.OneDim
+module
+
+public import LongRange.Support.Analysis.Elliptic.OneDim
+
+@[expose] public section
 
 /-!
 # Extension from a real interval

@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.OptionalStopping
-import LongRange.Support.Prob.BrownianDirichlet.Localization
-import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.OptionalStopping
+public import LongRange.Support.Prob.BrownianDirichlet.Localization
+public import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+
+@[expose] public section
 
 /-!
 # Localized discounted stopping for classical solutions

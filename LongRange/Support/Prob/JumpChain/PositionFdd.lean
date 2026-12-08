@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.StateFdd
-import LongRange.Support.Prob.JumpChain.ClockLaw
-import LongRange.Support.Prob.JumpChain.PoissonFdd
-import LongRange.Support.Analysis.KernelPowerBridge
+module
+
+public import LongRange.Support.Prob.JumpChain.StateFdd
+public import LongRange.Support.Prob.JumpChain.ClockLaw
+public import LongRange.Support.Prob.JumpChain.PoissonFdd
+public import LongRange.Support.Analysis.KernelPowerBridge
+
+@[expose] public section
 
 /-!
 # Finite-dimensional killed position laws

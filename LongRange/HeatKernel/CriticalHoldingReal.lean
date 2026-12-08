@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalEnergyReal
-import LongRange.HeatKernel.CriticalHolding
+module
+
+public import LongRange.HeatKernel.CriticalEnergyReal
+public import LongRange.HeatKernel.CriticalHolding
+
+@[expose] public section
 
 /-!
 # Holding comparison for real energies

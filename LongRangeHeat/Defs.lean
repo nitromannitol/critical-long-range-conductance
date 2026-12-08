@@ -1,7 +1,11 @@
-import LongRange.Model.Operator
-import LongRange.Model.Energy
-import LatticeProb.Analysis.HeatEquation.HeatKernel
-import Mathlib.Probability.Independence.Basic
+module
+
+public import LongRange.Model.Operator
+public import LongRange.Model.Energy
+public import LatticeProb.Analysis.HeatEquation.HeatKernel
+public import Mathlib.Probability.Independence.Basic
+
+@[expose] public section
 
 /-!
 # Notation of the heat-kernel version

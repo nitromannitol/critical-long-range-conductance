@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalLatticeBall
-import LongRange.HeatKernel.CriticalPowerRatio
+module
+
+public import LongRange.HeatKernel.CriticalLatticeBall
+public import LongRange.HeatKernel.CriticalPowerRatio
+
+@[expose] public section
 
 /-!
 # Lattice ball pseudo-Poincaré inequality

@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalEnergyBound
+module
+
+public import LongRange.HeatKernel.CriticalEnergyBound
+
+@[expose] public section
 
 /-!
 # Real energy of a symmetric Markov kernel

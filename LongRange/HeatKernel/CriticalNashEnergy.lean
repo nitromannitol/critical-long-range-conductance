@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalAverageL1
-import LongRange.HeatKernel.CriticalEnergyReal
+module
+
+public import LongRange.HeatKernel.CriticalAverageL1
+public import LongRange.HeatKernel.CriticalEnergyReal
+
+@[expose] public section
 
 /-!
 # Energy bound for the Nash inequality

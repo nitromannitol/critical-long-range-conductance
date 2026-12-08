@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.DaviesFinite
-import LongRange.Support.Analysis.Davies.KilledBound
+module
+
+public import LongRange.Support.Analysis.Davies.DaviesFinite
+public import LongRange.Support.Analysis.Davies.KilledBound
+
+@[expose] public section
 
 /-!
 # Davies heat kernel bound for bounded-rate chains

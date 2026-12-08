@@ -1,4 +1,8 @@
-import LongRangeAudit.AnnealedInvariance.SolutionBridge
+module
+
+public import LongRangeAudit.AnnealedInvariance.SolutionBridge
+
+@[expose] public section
 
 /-! # Annealed invariance principle -/
 

@@ -1,6 +1,10 @@
-import LongRange.TwoScale.ResidualDefs
-import LatticeProb.Analysis.Elliptic.Dirichlet
-import LongRange.Support.Analysis.TaylorHolder
+module
+
+public import LongRange.TwoScale.ResidualDefs
+public import LatticeProb.Analysis.Elliptic.Dirichlet
+public import LongRange.Support.Analysis.TaylorHolder
+
+@[expose] public section
 
 /-!
 # Lipschitz control of the exterior defect

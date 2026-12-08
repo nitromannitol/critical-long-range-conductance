@@ -1,5 +1,9 @@
-import LongRangeHeat.Defs
-import LatticeProb.Analysis.HeatEquation.HeatDuhamel
+module
+
+public import LongRangeHeat.Defs
+public import LatticeProb.Analysis.HeatEquation.HeatDuhamel
+
+@[expose] public section
 
 /-!
 # The continuum solution

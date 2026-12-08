@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.Uniformization
-import LongRange.Support.Prob.JumpChain.Generator
-import LongRange.Support.Prob.JumpChain.PoissonDerivative
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+module
+
+public import LongRange.Support.Prob.JumpChain.Uniformization
+public import LongRange.Support.Prob.JumpChain.Generator
+public import LongRange.Support.Prob.JumpChain.PoissonDerivative
+public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+
+@[expose] public section
 
 /-!
 # The generator of the uniformized transition kernel

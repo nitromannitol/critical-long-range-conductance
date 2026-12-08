@@ -1,6 +1,10 @@
-import LongRange.Support.Analysis.Davies.FiniteForm
-import LongRange.Support.External.ChenKimKumagaiWang
-import LongRange.Support.Prob.JumpChain.KilledL2
+module
+
+public import LongRange.Support.Analysis.Davies.FiniteForm
+public import LongRange.Support.External.ChenKimKumagaiWang
+public import LongRange.Support.Prob.JumpChain.KilledL2
+
+@[expose] public section
 
 /-!
 # Finite killed jump forms

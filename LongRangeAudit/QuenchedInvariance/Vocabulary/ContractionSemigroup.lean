@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagChainPathLaw
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagChainPathLaw
+
+@[expose] public section
 
 /-! # Independent ContractionSemigroup vocabulary. -/
 

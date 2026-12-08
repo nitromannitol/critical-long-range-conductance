@@ -1,9 +1,13 @@
-import LongRange.HeatKernel.UnitWalk
-import LongRange.Support.External.MuruganSaloffCoste
-import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
-import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
-import LongRange.Support.Analysis.KernelPowerBridge
-import LongRange.Support.Analysis.PoissonProfile
+module
+
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.Support.External.MuruganSaloffCoste
+public import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
+public import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
+public import LongRange.Support.Analysis.KernelPowerBridge
+public import LongRange.Support.Analysis.PoissonProfile
+
+@[expose] public section
 
 /-!
 # The unit-scale on-diagonal estimate

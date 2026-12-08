@@ -1,6 +1,10 @@
-import LongRange.Calculus.BilinForm
-import LongRange.Model.CorrectorEnergy
-import LongRange.Corrector.Support
+module
+
+public import LongRange.Calculus.BilinForm
+public import LongRange.Model.CorrectorEnergy
+public import LongRange.Corrector.Support
+
+@[expose] public section
 
 /-!
 # Convergence of the diagonal corrector energy

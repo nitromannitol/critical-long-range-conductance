@@ -1,5 +1,9 @@
-import LongRangeHeat.PathScaling
-import LongRange.HeatKernel.Rescaled
+module
+
+public import LongRangeHeat.PathScaling
+public import LongRange.HeatKernel.Rescaled
+
+@[expose] public section
 
 /-!
 # Annealed law of the unit walk

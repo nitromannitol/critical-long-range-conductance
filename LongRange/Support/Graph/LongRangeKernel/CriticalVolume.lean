@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.CriticalAsymptotics
-import LongRange.Support.Graph.LongRangeKernel.Lattice
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.CriticalAsymptotics
+public import LongRange.Support.Graph.LongRangeKernel.Lattice
+
+@[expose] public section
 
 /-!
 # Volume at the critical inverse scale

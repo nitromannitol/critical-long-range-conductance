@@ -1,5 +1,9 @@
-import LatticeProb.External.GilbargTrudinger
-import LongRange.Support.Analysis.Elliptic.Examples
+module
+
+public import LatticeProb.External.GilbargTrudinger
+public import LongRange.Support.Analysis.Elliptic.Examples
+
+@[expose] public section
 
 /-!
 # Sanity checks for the cited elliptic inputs

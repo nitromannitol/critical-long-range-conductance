@@ -1,5 +1,9 @@
-import LongRange.Poincare.Shell
-import LongRange.Poincare.Translation
+module
+
+public import LongRange.Poincare.Shell
+public import LongRange.Poincare.Translation
+
+@[expose] public section
 
 /-!
 # The single-scale estimate

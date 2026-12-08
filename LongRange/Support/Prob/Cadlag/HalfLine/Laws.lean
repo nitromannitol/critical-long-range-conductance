@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Evaluation
-import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-import Mathlib.MeasureTheory.Function.ConditionalLExpectation
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Evaluation
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.MeasureTheory.Function.ConditionalLExpectation
+
+@[expose] public section
 
 /-!
 # Laws of half-line càdlàg processes

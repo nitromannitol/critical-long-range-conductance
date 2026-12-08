@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalSubordinationBounds
-import Mathlib.Analysis.SumIntegralComparisons
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import LongRange.HeatKernel.CriticalSubordinationBounds
+public import Mathlib.Analysis.SumIntegralComparisons
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+@[expose] public section
 
 /-!
 # Tail bound for quadratic subordination

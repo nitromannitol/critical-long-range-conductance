@@ -1,5 +1,9 @@
-import LongRangeAudit.QuantitativeHomogenization.SolutionBasic
-import LongRange.TwoScale.WeakMain
+module
+
+public import LongRangeAudit.QuantitativeHomogenization.SolutionBasic
+public import LongRange.TwoScale.WeakMain
+
+@[expose] public section
 
 /-!
 # Equivalence with the production vocabulary

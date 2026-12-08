@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Normed.Algebra.Exponential
-import Mathlib.Analysis.SpecialFunctions.Exponential
-import Mathlib.Analysis.Normed.Operator.Bilinear
-import Mathlib.Tactic.Module
+module
+
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.Normed.Operator.Bilinear
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # Exponentials of bounded transition operators

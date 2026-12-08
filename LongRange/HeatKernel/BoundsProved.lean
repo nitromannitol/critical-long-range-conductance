@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.Bounds
-import LongRange.HeatKernel.UniformOffDiagonal
+module
+
+public import LongRange.HeatKernel.Bounds
+public import LongRange.HeatKernel.UniformOffDiagonal
+
+@[expose] public section
 
 /-!
 # Unit-walk heat-kernel bounds

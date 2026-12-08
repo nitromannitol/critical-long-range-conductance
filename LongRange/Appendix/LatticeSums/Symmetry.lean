@@ -1,4 +1,8 @@
-import LongRange.Model.Kernel
+module
+
+public import LongRange.Model.Kernel
+
+@[expose] public section
 
 /-!
 # Finite symmetries of the critical lattice moments

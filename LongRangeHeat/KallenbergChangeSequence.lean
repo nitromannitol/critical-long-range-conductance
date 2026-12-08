@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
-import LongRangeHeat.KallenbergLocalCauchy
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
+public import LongRangeHeat.KallenbergLocalCauchy
+
+@[expose] public section
 
 /-!
 # Compositions of time changes

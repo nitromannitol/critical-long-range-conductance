@@ -1,4 +1,8 @@
-import LongRangeHeat.UnscaledLimitProved
+module
+
+public import LongRangeHeat.UnscaledLimitProved
+
+@[expose] public section
 
 /-!
 # The unscaled annealed invariance principle

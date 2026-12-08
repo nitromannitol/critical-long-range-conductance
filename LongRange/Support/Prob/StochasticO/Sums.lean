@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.StochasticO
-import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+module
+
+public import LongRange.Support.Prob.StochasticO
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+
+@[expose] public section
 
 /-!
 # Finite sums of stretched-exponential variables

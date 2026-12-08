@@ -1,5 +1,9 @@
-import LongRangeHeat.HeatKernelBounds
-import LongRange.Statements.HeatKernelOnDiagonal
+module
+
+public import LongRangeHeat.HeatKernelBounds
+public import LongRange.Statements.HeatKernelOnDiagonal
+
+@[expose] public section
 
 /-!
 # Rescaled on-diagonal heat-kernel estimate

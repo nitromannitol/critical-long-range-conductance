@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalDiagonal
-import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
+module
+
+public import LongRange.HeatKernel.CriticalDiagonal
+public import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
+
+@[expose] public section
 
 /-!
 # Critical diagonal bound in volume form

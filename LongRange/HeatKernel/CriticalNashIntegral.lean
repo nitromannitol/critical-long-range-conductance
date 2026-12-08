@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalNashLoss
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+module
+
+public import LongRange.HeatKernel.CriticalNashLoss
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+
+@[expose] public section
 
 /-!
 # Integral comparison for Nash recurrences

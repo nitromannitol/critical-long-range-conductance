@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.BrownianDirichlet.KilledLp
-import LongRange.Support.Analysis.ContractionSemigroup
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Topology.MetricSpace.UniformConvergence
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.KilledLp
+public import LongRange.Support.Analysis.ContractionSemigroup
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Topology.MetricSpace.UniformConvergence
+
+@[expose] public section
 
 /-!
 # Strong continuity of killed Brownian evolution

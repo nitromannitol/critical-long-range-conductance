@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.JumpChain.PositionFdd
+module
+
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+
+@[expose] public section
 
 /-!
 # Killing including the initial state

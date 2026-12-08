@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
-import LongRange.Support.Graph.LongRangeKernel.Scale
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
+public import LongRange.Support.Graph.LongRangeKernel.Scale
+
+@[expose] public section
 
 /-!
 # The Murugan–Saloff-Coste on-diagonal estimate

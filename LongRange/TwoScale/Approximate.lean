@@ -1,6 +1,10 @@
-import LongRange.TwoScale.ResidualDefs
-import LongRange.Corrector.Support
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import LongRange.TwoScale.ResidualDefs
+public import LongRange.Corrector.Support
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Support and approximation of the two-scale solution

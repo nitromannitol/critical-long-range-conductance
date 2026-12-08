@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.GridEndpoint
+module
+
+public import LongRange.Support.Analysis.Davies.GridEndpoint
+
+@[expose] public section
 
 /-!
 # Exponents in the Davies iteration

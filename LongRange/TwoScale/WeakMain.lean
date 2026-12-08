@@ -1,5 +1,9 @@
-import LongRange.Continuum.Weak
-import LongRange.TwoScale.MainTheorem
+module
+
+public import LongRange.Continuum.Weak
+public import LongRange.TwoScale.MainTheorem
+
+@[expose] public section
 
 /-!
 # Quantitative homogenization for the original weak continuum solution

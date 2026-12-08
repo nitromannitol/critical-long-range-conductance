@@ -1,5 +1,9 @@
-import LongRange.Calculus.Generator
-import LongRange.Model.Energy
+module
+
+public import LongRange.Calculus.Generator
+public import LongRange.Model.Energy
+
+@[expose] public section
 
 /-!
 # Summation by parts for the nonlocal operator

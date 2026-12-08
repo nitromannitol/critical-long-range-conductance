@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalSpectralScalar
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+module
+
+public import LongRange.HeatKernel.CriticalSpectralScalar
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+
+@[expose] public section
 
 /-!
 # Spectral comparison for iterated contractions

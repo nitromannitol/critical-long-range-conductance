@@ -1,5 +1,9 @@
-import LongRangeHeat.HeatKernelOnDiagonal
-import LongRangeHeat.HeatKernelDisplacement
+module
+
+public import LongRangeHeat.HeatKernelOnDiagonal
+public import LongRangeHeat.HeatKernelDisplacement
+
+@[expose] public section
 
 /-!
 # Proposition 4.1: heat-kernel bounds

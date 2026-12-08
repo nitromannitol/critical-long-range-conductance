@@ -1,6 +1,10 @@
-import LongRangeHeat.FddChain
-import LongRangeHeat.Statements.MainTheorem
-import LongRangeHeat.Statements.StochasticO
+module
+
+public import LongRangeHeat.FddChain
+public import LongRangeHeat.Statements.MainTheorem
+public import LongRangeHeat.Statements.StochasticO
+
+@[expose] public section
 
 /-!
 # The one-step errors in expectation

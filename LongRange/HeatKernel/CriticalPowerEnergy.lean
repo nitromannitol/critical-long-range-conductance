@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalOperatorPower
+module
+
+public import LongRange.HeatKernel.CriticalOperatorPower
+
+@[expose] public section
 
 /-!
 # Energies of even Markov powers

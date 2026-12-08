@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalOperatorL2
-import Mathlib.Analysis.InnerProductSpace.l2Space
-import Mathlib.Analysis.InnerProductSpace.Adjoint
+module
+
+public import LongRange.HeatKernel.CriticalOperatorL2
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+
+@[expose] public section
 
 /-!
 # Markov operators on counting-space Hilbert space

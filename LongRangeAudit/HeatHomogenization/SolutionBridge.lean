@@ -1,5 +1,9 @@
-import LongRangeAudit.HeatHomogenization.SolutionBasic
-import LongRangeHeat.Statements.MainTheorem
+module
+
+public import LongRangeAudit.HeatHomogenization.SolutionBasic
+public import LongRangeHeat.Statements.MainTheorem
+
+@[expose] public section
 
 /-! # Transport between the heat equation vocabularies -/
 

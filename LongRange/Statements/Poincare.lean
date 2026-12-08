@@ -1,4 +1,8 @@
-import LongRange.Poincare.Inequality
+module
+
+public import LongRange.Poincare.Inequality
+
+@[expose] public section
 
 /-!
 # Poincaré inequality

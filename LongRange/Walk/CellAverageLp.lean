@@ -1,6 +1,10 @@
-import LongRange.Walk.CellAverage
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
-import LongRange.Support.Analysis.TaylorHolder
+module
+
+public import LongRange.Walk.CellAverage
+public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+public import LongRange.Support.Analysis.TaylorHolder
+
+@[expose] public section
 
 /-!
 # Cell averages on square-integrable equivalence classes

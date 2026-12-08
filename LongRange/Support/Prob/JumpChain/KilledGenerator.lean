@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.KilledL2
-import LongRange.Support.Prob.JumpChain.PoissonDerivative
-import LongRange.Support.Prob.JumpChain.Generator
-import Mathlib.Analysis.Calculus.Deriv.Slope
+module
+
+public import LongRange.Support.Prob.JumpChain.KilledL2
+public import LongRange.Support.Prob.JumpChain.PoissonDerivative
+public import LongRange.Support.Prob.JumpChain.Generator
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+
+@[expose] public section
 
 /-!
 # Generator of the finite killed jump chain

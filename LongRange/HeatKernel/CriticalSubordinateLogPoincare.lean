@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordinatePoincare
-import LongRange.HeatKernel.CriticalSubordinationLog
+module
+
+public import LongRange.HeatKernel.CriticalSubordinatePoincare
+public import LongRange.HeatKernel.CriticalSubordinationLog
+
+@[expose] public section
 
 /-!
 # Logarithmic pseudo-Poincaré bound

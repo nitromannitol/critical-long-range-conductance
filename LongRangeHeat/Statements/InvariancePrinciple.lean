@@ -1,5 +1,9 @@
-import LongRangeHeat.InvariancePrinciple
-import LongRangeHeat.Statements.Fdd
+module
+
+public import LongRangeHeat.InvariancePrinciple
+public import LongRangeHeat.Statements.Fdd
+
+@[expose] public section
 
 /-!
 # Theorem 1.2: the annealed invariance principle

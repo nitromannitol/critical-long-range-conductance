@@ -1,5 +1,9 @@
-import LongRange.Model.Path
-import LongRange.Preliminaries.PathCounting.Scaling
+module
+
+public import LongRange.Model.Path
+public import LongRange.Preliminaries.PathCounting.Scaling
+
+@[expose] public section
 
 /-!
 # Coordinate-path counting

@@ -1,4 +1,8 @@
-import LongRangeHeat.Defs
+module
+
+public import LongRangeHeat.Defs
+
+@[expose] public section
 
 /-!
 # Canonical nearest-neighbor paths and the telescoping identity

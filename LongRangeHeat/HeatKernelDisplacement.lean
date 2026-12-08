@@ -1,5 +1,9 @@
-import LongRangeHeat.HeatKernelBounds
-import LongRange.HeatKernel.Rescaled
+module
+
+public import LongRangeHeat.HeatKernelBounds
+public import LongRange.HeatKernel.Rescaled
+
+@[expose] public section
 
 /-!
 # Displacement bound for the rescaled walk

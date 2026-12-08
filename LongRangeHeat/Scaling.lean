@@ -1,6 +1,10 @@
-import LongRangeHeat.Continuum
-import LongRange.Scaling.Generator
-import LongRange.Scaling.AnnulusLimit
+module
+
+public import LongRangeHeat.Continuum
+public import LongRange.Scaling.Generator
+public import LongRange.Scaling.AnnulusLimit
+
+@[expose] public section
 
 /-!
 # Scaling of the lattice heat flow

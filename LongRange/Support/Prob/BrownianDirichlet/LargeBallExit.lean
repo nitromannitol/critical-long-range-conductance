@@ -1,6 +1,10 @@
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
-import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
-import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
+module
+
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
+public import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+public import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
+
+@[expose] public section
 
 /-!
 # Exit from large balls

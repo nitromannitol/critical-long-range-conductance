@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.ContractionSemigroup
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.ContractionSemigroup
+
+@[expose] public section
 
 /-! # Independent EthierKurtzTrotterKato vocabulary. -/
 

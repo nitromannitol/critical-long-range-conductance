@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.KernelPowersCS
-import LongRange.Support.Analysis.WeightedSquareSeries
+module
+
+public import LongRange.Support.Analysis.KernelPowersCS
+public import LongRange.Support.Analysis.WeightedSquareSeries
+
+@[expose] public section
 
 /-!
 # Symmetric kernels acting on square-summable functions

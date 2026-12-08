@@ -1,7 +1,11 @@
-import LongRange.HeatKernel.OnDiagonal
-import LongRange.HeatKernel.OffDiagonal
-import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
-import LongRange.Support.Analysis.NashProduct
+module
+
+public import LongRange.HeatKernel.OnDiagonal
+public import LongRange.HeatKernel.OffDiagonal
+public import LongRange.Support.Graph.LongRangeKernel.LatticeGaussianLower
+public import LongRange.Support.Analysis.NashProduct
+
+@[expose] public section
 
 /-!
 # Heat kernel bounds from the cited inputs

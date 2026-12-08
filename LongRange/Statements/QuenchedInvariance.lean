@@ -1,4 +1,8 @@
-import LongRange.Walk.InvariancePrinciple
+module
+
+public import LongRange.Walk.InvariancePrinciple
+
+@[expose] public section
 
 /-!
 # quenched invariance principle

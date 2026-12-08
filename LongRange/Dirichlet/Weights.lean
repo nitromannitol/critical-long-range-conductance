@@ -1,6 +1,10 @@
-import LongRange.Corrector.Cycle
-import LongRange.Preliminaries.PathCounting
-import LongRange.Appendix.Kappa
+module
+
+public import LongRange.Corrector.Cycle
+public import LongRange.Preliminaries.PathCounting
+public import LongRange.Appendix.Kappa
+
+@[expose] public section
 
 /-!
 # Deterministic weights of coordinate cycles

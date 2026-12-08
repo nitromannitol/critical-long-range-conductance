@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.UnitWalk
-import LongRange.Support.External.ChenKimKumagaiWang
-import LongRange.Appendix.LatticeSums
+module
+
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.Support.External.ChenKimKumagaiWang
+public import LongRange.Appendix.LatticeSums
+
+@[expose] public section
 
 /-!
 # Truncated rates and Euclidean tents

@@ -1,6 +1,10 @@
-import LongRange.Model.CriticalDual
-import LongRange.Poincare.Inequality
-import LongRange.TwoScale.DualPart
+module
+
+public import LongRange.Model.CriticalDual
+public import LongRange.Poincare.Inequality
+public import LongRange.TwoScale.DualPart
+
+@[expose] public section
 
 /-!
 # Well-definedness and test characterization of the critical dual norm

@@ -1,4 +1,8 @@
-import LongRangeAudit.HeatHomogenization.SolutionBridge
+module
+
+public import LongRangeAudit.HeatHomogenization.SolutionBridge
+
+@[expose] public section
 
 /-! # Quantitative homogenization of the heat equation -/
 

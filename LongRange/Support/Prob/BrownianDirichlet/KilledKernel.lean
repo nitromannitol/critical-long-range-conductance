@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
-import LatticeProb.Prob.BrownianPathLaws.BrownianWeakMarkovPath
-import LatticeProb.Prob.BrownianPathLaws.BrownianFiniteStopping
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
+public import LatticeProb.Prob.BrownianPathLaws.BrownianWeakMarkovPath
+public import LatticeProb.Prob.BrownianPathLaws.BrownianFiniteStopping
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-!
 # The killed Brownian kernel

@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.RescaledKilled
+module
+
+public import LongRange.HeatKernel.RescaledKilled
+
+@[expose] public section
 
 /-!
 # The actual full and killed position laws and their common rescaled minimum bound

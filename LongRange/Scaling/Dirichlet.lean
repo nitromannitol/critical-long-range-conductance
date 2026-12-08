@@ -1,5 +1,9 @@
-import LongRange.Scaling.Generator
-import LatticeProb.Analysis.Elliptic.Dirichlet
+module
+
+public import LongRange.Scaling.Generator
+public import LatticeProb.Analysis.Elliptic.Dirichlet
+
+@[expose] public section
 
 /-!
 # Dirichlet solutions under halving of the domain

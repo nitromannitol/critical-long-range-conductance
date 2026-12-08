@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergModulus
+module
+
+public import LongRangeHeat.KallenbergModulus
+
+@[expose] public section
 
 /-!
 # Compactness of partition points

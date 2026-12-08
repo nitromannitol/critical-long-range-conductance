@@ -1,4 +1,8 @@
-import LatticeProb.External.GilbargTrudinger
+module
+
+public import LatticeProb.External.GilbargTrudinger
+
+@[expose] public section
 
 /-!
 # Uniform Schauder bound for the homogenized solution

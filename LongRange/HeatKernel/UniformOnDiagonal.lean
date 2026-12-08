@@ -1,9 +1,13 @@
-import LongRange.HeatKernel.UnitWalk
-import LongRange.HeatKernel.CriticalDiagonal
-import LongRange.Support.External.MuruganSaloffCosteUniform
-import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
-import LongRange.Support.Analysis.KernelPowerBridge
-import LongRange.Support.Analysis.PoissonProfile
+module
+
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.HeatKernel.CriticalDiagonal
+public import LongRange.Support.External.MuruganSaloffCosteUniform
+public import LongRange.Support.Graph.LongRangeKernel.CriticalVolume
+public import LongRange.Support.Analysis.KernelPowerBridge
+public import LongRange.Support.Analysis.PoissonProfile
+
+@[expose] public section
 
 /-!
 # A field-uniform on-diagonal heat-kernel bound

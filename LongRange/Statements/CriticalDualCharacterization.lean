@@ -1,4 +1,8 @@
-import LongRange.Poincare.CriticalDual
+module
+
+public import LongRange.Poincare.CriticalDual
+
+@[expose] public section
 
 /-!
 # Well-definedness and the complete critical dual norm characterization

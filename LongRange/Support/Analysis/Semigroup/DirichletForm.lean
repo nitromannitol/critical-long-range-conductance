@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Semigroup.SymmetricKernel
-import LongRange.Support.Prob.JumpChain.Generator
+module
+
+public import LongRange.Support.Analysis.Semigroup.SymmetricKernel
+public import LongRange.Support.Prob.JumpChain.Generator
+
+@[expose] public section
 
 /-!
 # The jump generator and its Dirichlet form

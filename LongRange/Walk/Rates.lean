@@ -1,7 +1,11 @@
-import LongRange.Model.Operator
-import LongRange.Calculus.Summability
-import LongRange.Calculus.BilinForm
-import LongRange.Support.Prob.JumpChain.Rates
+module
+
+public import LongRange.Model.Operator
+public import LongRange.Calculus.Summability
+public import LongRange.Calculus.BilinForm
+public import LongRange.Support.Prob.JumpChain.Rates
+
+@[expose] public section
 
 /-!
 # Bounded rates for the rescaled walk

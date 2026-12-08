@@ -1,10 +1,14 @@
-import LongRange.Support.Prob.JumpChain.PositionFdd
-import LongRange.Support.Prob.JumpChain.Duhamel
-import LongRange.Support.Analysis.ContractionSemigroup
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.Normed.Algebra.Exponential
-import Mathlib.MeasureTheory.Function.L2Space
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+public import LongRange.Support.Prob.JumpChain.Duhamel
+public import LongRange.Support.Analysis.ContractionSemigroup
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-!
 # Killed transition matrices on finite sets

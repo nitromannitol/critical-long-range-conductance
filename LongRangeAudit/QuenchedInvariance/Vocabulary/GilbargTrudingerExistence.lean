@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.GilbargTrudinger
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.GilbargTrudinger
+
+@[expose] public section
 
 /-! # Independent GilbargTrudingerExistence vocabulary. -/
 

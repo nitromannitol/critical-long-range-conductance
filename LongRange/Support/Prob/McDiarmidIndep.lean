@@ -1,5 +1,9 @@
-import LatticeProb.Prob.McDiarmid
-import LongRange.Support.Prob.StochasticO
+module
+
+public import LatticeProb.Prob.McDiarmid
+public import LongRange.Support.Prob.StochasticO
+
+@[expose] public section
 
 /-!
 # McDiarmid's inequality for independent interval-valued variables

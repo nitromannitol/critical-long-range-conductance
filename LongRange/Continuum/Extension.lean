@@ -1,4 +1,8 @@
-import LatticeProb.External.GilbargTrudinger
+module
+
+public import LatticeProb.External.GilbargTrudinger
+
+@[expose] public section
 
 /-!
 # Compactly supported regular extension

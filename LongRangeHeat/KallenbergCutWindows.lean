@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Separable
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Separable
+
+@[expose] public section
 
 /-!
 # Cut windows for signed time changes

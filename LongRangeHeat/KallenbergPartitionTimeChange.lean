@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergPartitionCompact
-import LongRangeHeat.KallenbergTimeChange
+module
+
+public import LongRangeHeat.KallenbergPartitionCompact
+public import LongRangeHeat.KallenbergTimeChange
+
+@[expose] public section
 
 /-!
 # Time changes for oscillation partitions

@@ -1,4 +1,8 @@
-import LongRange.TwoScale.WeakMain
+module
+
+public import LongRange.TwoScale.WeakMain
+
+@[expose] public section
 
 /-!
 # Quantitative homogenization for weak source solutions

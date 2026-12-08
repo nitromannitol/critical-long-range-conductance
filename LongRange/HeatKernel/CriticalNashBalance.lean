@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalNashEnergy
-import LongRange.HeatKernel.CriticalNashRadius
+module
+
+public import LongRange.HeatKernel.CriticalNashEnergy
+public import LongRange.HeatKernel.CriticalNashRadius
+
+@[expose] public section
 
 /-!
 # Balanced critical Nash estimate

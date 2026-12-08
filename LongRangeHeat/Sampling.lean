@@ -1,4 +1,8 @@
-import LongRangeHeat.Continuum
+module
+
+public import LongRangeHeat.Continuum
+
+@[expose] public section
 
 /-!
 # Regularity of the continuum solution on the lattice

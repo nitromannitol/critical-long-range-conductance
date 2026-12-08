@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
-import Mathlib.Topology.Piecewise
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+public import Mathlib.Topology.Piecewise
+
+@[expose] public section
 
 /-!
 # Zero extensions of continuous boundary data

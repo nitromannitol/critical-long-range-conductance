@@ -1,6 +1,10 @@
-import LongRange.TwoScale.KernelSums
-import LongRange.Support.Analysis.TaylorHolder
-import LatticeProb.Analysis.Elliptic.Holder
+module
+
+public import LongRange.TwoScale.KernelSums
+public import LongRange.Support.Analysis.TaylorHolder
+public import LatticeProb.Analysis.Elliptic.Holder
+
+@[expose] public section
 
 /-!
 # The deterministic smooth error

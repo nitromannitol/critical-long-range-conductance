@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergBoundedCollection
-import LongRangeHeat.KallenbergAnnealedContainment
+module
+
+public import LongRangeHeat.KallenbergBoundedCollection
+public import LongRangeHeat.KallenbergAnnealedContainment
+
+@[expose] public section
 
 /-!
 # Totally bounded sets for the annealed walks

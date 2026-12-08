@@ -1,6 +1,10 @@
-import LongRange.Support.Analysis.Davies.Killed
-import LongRange.Support.Analysis.Semigroup.DirichletForm
-import LongRange.Support.Prob.JumpChain.KilledGenerator
+module
+
+public import LongRange.Support.Analysis.Davies.Killed
+public import LongRange.Support.Analysis.Semigroup.DirichletForm
+public import LongRange.Support.Prob.JumpChain.KilledGenerator
+
+@[expose] public section
 
 /-!
 # Energy of a killed jump form

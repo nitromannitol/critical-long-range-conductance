@@ -1,5 +1,9 @@
-import LatticeProb.External.GilbargTrudingerSobolev
-import LongRange.Support.Analysis.Elliptic.Examples
+module
+
+public import LatticeProb.External.GilbargTrudingerSobolev
+public import LongRange.Support.Analysis.Elliptic.Examples
+
+@[expose] public section
 
 /-!
 # Classical functions in the first-order Sobolev graph

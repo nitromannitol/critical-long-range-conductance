@@ -1,5 +1,9 @@
-import LongRange.Walk.Displacement
-import LongRange.HeatKernel.Bounds
+module
+
+public import LongRange.Walk.Displacement
+public import LongRange.HeatKernel.Bounds
+
+@[expose] public section
 
 /-!
 # The displacement tail of the rescaled walk

@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergChangeLimit
+module
+
+public import LongRangeHeat.KallenbergChangeLimit
+
+@[expose] public section
 
 /-!
 # Tail compositions of time changes

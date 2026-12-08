@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.Nash
-import LongRange.Support.Analysis.Davies.RescaledPower
+module
+
+public import LongRange.Support.Analysis.Davies.Nash
+public import LongRange.Support.Analysis.Davies.RescaledPower
+
+@[expose] public section
 
 /-!
 # Nash bound for rescaled power sums

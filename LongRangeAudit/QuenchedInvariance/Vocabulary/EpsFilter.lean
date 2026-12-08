@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.WalkEmbed
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.WalkEmbed
+
+@[expose] public section
 
 /-! # Independent EpsFilter vocabulary. -/
 

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.KernelSummability
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.KernelSummability
+
+@[expose] public section
 
 /-! # Independent WalkRates vocabulary. -/
 

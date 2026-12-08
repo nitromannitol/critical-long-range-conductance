@@ -1,4 +1,8 @@
-import LatticeProb.Analysis.Elliptic.OneDimODE
+module
+
+public import LatticeProb.Analysis.Elliptic.OneDimODE
+
+@[expose] public section
 
 /-!
 # One-dimensional Dirichlet estimates

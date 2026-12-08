@@ -1,4 +1,8 @@
-import LongRange.Dirichlet.Proposition
+module
+
+public import LongRange.Dirichlet.Proposition
+
+@[expose] public section
 
 /-!
 # convergence of the corrector energy

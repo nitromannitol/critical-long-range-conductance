@@ -1,7 +1,11 @@
-import LongRange.Support.External.EthierKurtzStopping
-import LongRange.Support.Prob.ChoiceUniformity
-import Mathlib.Topology.Instances.ENNReal.Lemmas
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import LongRange.Support.External.EthierKurtzStopping
+public import LongRange.Support.Prob.ChoiceUniformity
+public import Mathlib.Topology.Instances.ENNReal.Lemmas
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # The half-line stopping-increment compactness criterion

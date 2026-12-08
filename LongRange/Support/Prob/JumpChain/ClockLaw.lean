@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.JumpChain.StateChain
-import Mathlib.Probability.ProductMeasure
-import Mathlib.Probability.Independence.InfinitePi
+module
+
+public import LongRange.Support.Prob.JumpChain.StateChain
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.Probability.Independence.InfinitePi
+
+@[expose] public section
 
 /-!
 # Joint law of the exponential clocks

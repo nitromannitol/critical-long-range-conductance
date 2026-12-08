@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergContainmentOptional
-import LongRangeHeat.KallenbergMultiscaleContainment
-import LongRangeHeat.KallenbergMarginalCompact
+module
+
+public import LongRangeHeat.KallenbergContainmentOptional
+public import LongRangeHeat.KallenbergMultiscaleContainment
+public import LongRangeHeat.KallenbergMarginalCompact
+
+@[expose] public section
 
 /-!
 # Convergence on complete state spaces

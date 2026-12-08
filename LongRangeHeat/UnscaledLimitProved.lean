@@ -1,5 +1,9 @@
-import LongRangeHeat.UnscaledLimit
-import LongRangeHeat.Statements.InvariancePrincipleProved
+module
+
+public import LongRangeHeat.UnscaledLimit
+public import LongRangeHeat.Statements.InvariancePrincipleProved
+
+@[expose] public section
 
 /-!
 # Unscaled annealed convergence

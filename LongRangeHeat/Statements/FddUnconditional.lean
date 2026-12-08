@@ -1,5 +1,9 @@
-import LongRangeHeat.Statements.FddOfDavies
-import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+module
+
+public import LongRangeHeat.Statements.FddOfDavies
+public import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+
+@[expose] public section
 
 /-!
 # Proposition 4.3 without cited hypotheses

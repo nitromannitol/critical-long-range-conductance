@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergHitting
-import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+module
+
+public import LongRangeHeat.KallenbergHitting
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+
+@[expose] public section
 
 /-!
 # Probability bounds for oscillation times

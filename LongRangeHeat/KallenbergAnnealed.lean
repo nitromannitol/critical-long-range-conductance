@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergContinuity
-import LongRangeHeat.InvariancePrinciple
-import LongRangeHeat.Statements.Fdd
+module
+
+public import LongRangeHeat.KallenbergContinuity
+public import LongRangeHeat.InvariancePrinciple
+public import LongRangeHeat.Statements.Fdd
+
+@[expose] public section
 
 /-!
 # Identification of annealed limits

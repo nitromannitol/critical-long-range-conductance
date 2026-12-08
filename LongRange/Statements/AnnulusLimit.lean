@@ -1,4 +1,8 @@
-import LongRange.Scaling.AnnulusLimit
+module
+
+public import LongRange.Scaling.AnnulusLimit
+
+@[expose] public section
 
 /-!
 # The annular normalization increment

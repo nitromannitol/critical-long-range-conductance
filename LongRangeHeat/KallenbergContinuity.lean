@@ -1,7 +1,11 @@
-import LongRangeHeat.KallenbergIdentification
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
-import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import LongRangeHeat.KallenbergIdentification
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+public import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+
+@[expose] public section
 
 /-!
 # Continuity times of càdlàg laws

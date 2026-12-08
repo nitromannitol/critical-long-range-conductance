@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergOriginalPaths
+module
+
+public import LongRangeHeat.KallenbergOriginalPaths
+
+@[expose] public section
 
 /-!
 # Completeness of half-line path space

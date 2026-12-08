@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergStepApproximation
+module
+
+public import LongRangeHeat.KallenbergStepApproximation
+
+@[expose] public section
 
 /-!
 # Convergence of finite step paths

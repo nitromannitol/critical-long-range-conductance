@@ -1,4 +1,8 @@
-import LongRange.Model.Energy
+module
+
+public import LongRange.Model.Energy
+
+@[expose] public section
 
 /-!
 # The first-order corrector functional and its energy `ν(U^ε, p)`

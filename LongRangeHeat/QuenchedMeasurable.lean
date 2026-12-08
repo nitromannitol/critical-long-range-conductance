@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.ChainPathLaw
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.ChainPathLaw
+
+@[expose] public section
 
 /-!
 # Measurable dependence of jump-chain laws on the rates

@@ -1,5 +1,9 @@
-import LongRangeHeat.LatticeSemigroup
-import LongRangeHeat.MeanOperator
+module
+
+public import LongRangeHeat.LatticeSemigroup
+public import LongRangeHeat.MeanOperator
+
+@[expose] public section
 
 /-!
 # The lattice and continuum heat equations

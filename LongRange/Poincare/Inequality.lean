@@ -1,4 +1,8 @@
-import LongRange.Poincare.Assembly
+module
+
+public import LongRange.Poincare.Assembly
+
+@[expose] public section
 
 /-!
 # Poincaré inequality for the critical Euclidean kernel

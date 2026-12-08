@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.GridExponent
+module
+
+public import LongRange.Support.Analysis.Davies.GridExponent
+
+@[expose] public section
 
 /-!
 # Product iteration on a finite semigroup

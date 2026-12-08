@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalNashTime
-import LongRange.HeatKernel.CriticalOperatorPower
-import LongRange.Support.Analysis.CriticalProfile
+module
+
+public import LongRange.HeatKernel.CriticalNashTime
+public import LongRange.HeatKernel.CriticalOperatorPower
+public import LongRange.Support.Analysis.CriticalProfile
+
+@[expose] public section
 
 /-!
 # Diagonal bounds for critical Markov kernels

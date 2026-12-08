@@ -1,13 +1,17 @@
-import LongRange.Walk.ContinuumSemigroup
-import LongRange.Walk.KilledResolvent
-import LongRange.Walk.HomogenizationEvent
-import LongRange.Support.Analysis.DenseSmoothFamily
-import LongRange.Support.Analysis.Elliptic.BallDomain
-import LongRange.Support.Analysis.Elliptic.OneDimExistence
-import LongRange.Support.External.GilbargTrudingerExistence
-import Mathlib.Topology.Algebra.Indicator
-import Mathlib.Topology.MetricSpace.UniformConvergence
-import Mathlib.Topology.UniformSpace.Equicontinuity
+module
+
+public import LongRange.Walk.ContinuumSemigroup
+public import LongRange.Walk.KilledResolvent
+public import LongRange.Walk.HomogenizationEvent
+public import LongRange.Support.Analysis.DenseSmoothFamily
+public import LongRange.Support.Analysis.Elliptic.BallDomain
+public import LongRange.Support.Analysis.Elliptic.OneDimExistence
+public import LongRange.Support.External.GilbargTrudingerExistence
+public import Mathlib.Topology.Algebra.Indicator
+public import Mathlib.Topology.MetricSpace.UniformConvergence
+public import Mathlib.Topology.UniformSpace.Equicontinuity
+
+@[expose] public section
 
 /-!
 # Resolvent convergence on one almost sure event

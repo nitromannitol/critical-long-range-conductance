@@ -1,7 +1,11 @@
-import LongRange.Support.External.EthierKurtzSkorokhod
-import LongRange.Support.Prob.ProductTests
-import LongRange.Support.Topology.EpsFilter
-import Mathlib.Data.Finset.Sort
+module
+
+public import LongRange.Support.External.EthierKurtzSkorokhod
+public import LongRange.Support.Prob.ProductTests
+public import LongRange.Support.Topology.EpsFilter
+public import Mathlib.Data.Finset.Sort
+
+@[expose] public section
 
 /-!
 # Assembly of path-law convergence from positive-time product tests

@@ -1,7 +1,11 @@
-import LongRange.Support.Analysis.KernelPowersCS
-import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
-import LongRange.Support.Prob.JumpChain.Uniformization
-import LongRange.Support.Prob.JumpChain.Semigroup
+module
+
+public import LongRange.Support.Analysis.KernelPowersCS
+public import LongRange.Support.Graph.LongRangeKernel.WeightedGraph
+public import LongRange.Support.Prob.JumpChain.Uniformization
+public import LongRange.Support.Prob.JumpChain.Semigroup
+
+@[expose] public section
 
 /-!
 # Bridges between density, matrix and measure kernel powers

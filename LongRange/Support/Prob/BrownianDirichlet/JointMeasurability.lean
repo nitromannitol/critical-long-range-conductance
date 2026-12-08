@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+
+@[expose] public section
 
 /-!
 # Joint measurability of scaled exits

@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.Truncation
-import LongRange.Support.Analysis.KernelPowerBridge
+module
+
+public import LongRange.Support.Prob.JumpChain.Truncation
+public import LongRange.Support.Analysis.KernelPowerBridge
+
+@[expose] public section
 
 /-!
 # Additive comparison under removal of jump rates

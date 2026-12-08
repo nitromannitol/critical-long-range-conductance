@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
-import Mathlib.Topology.UniformSpace.UniformConvergence
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+public import Mathlib.Topology.UniformSpace.UniformConvergence
+
+@[expose] public section
 
 /-!
 # Locally uniform limits of càdlàg paths

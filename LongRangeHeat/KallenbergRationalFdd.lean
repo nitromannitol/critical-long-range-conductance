@@ -1,7 +1,11 @@
-import LongRangeHeat.KallenbergDenseFdd
-import LongRangeHeat.KallenbergAnnealedProved
-import LongRange.Support.External.ChenKimKumagaiWangNashProof
-import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+module
+
+public import LongRangeHeat.KallenbergDenseFdd
+public import LongRangeHeat.KallenbergAnnealedProved
+public import LongRange.Support.External.ChenKimKumagaiWangNashProof
+public import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+
+@[expose] public section
 
 /-!
 # The Brownian criterion at rational times

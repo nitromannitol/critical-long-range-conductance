@@ -1,5 +1,9 @@
-import LongRangeHeat.FddAlgebra
-import Mathlib.MeasureTheory.Measure.LevyConvergence
+module
+
+public import LongRangeHeat.FddAlgebra
+public import Mathlib.MeasureTheory.Measure.LevyConvergence
+
+@[expose] public section
 
 /-!
 # Weak convergence on `(ℝ^d)^k` from the integrals of products of test functions

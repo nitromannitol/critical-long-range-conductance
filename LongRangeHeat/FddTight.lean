@@ -1,6 +1,10 @@
-import LongRangeHeat.FddLimit
-import LongRangeHeat.Statements.HeatKernelBounds
-import Mathlib.MeasureTheory.Measure.TightNormed
+module
+
+public import LongRangeHeat.FddLimit
+public import LongRangeHeat.Statements.HeatKernelBounds
+public import Mathlib.MeasureTheory.Measure.TightNormed
+
+@[expose] public section
 
 /-!
 # Tightness of the finite-dimensional laws

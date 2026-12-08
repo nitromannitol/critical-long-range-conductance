@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalNashIteration
-import LongRange.HeatKernel.CriticalPowerLoss
+module
+
+public import LongRange.HeatKernel.CriticalNashIteration
+public import LongRange.HeatKernel.CriticalPowerLoss
+
+@[expose] public section
 
 /-!
 # Decreasing losses in the critical Nash recurrence

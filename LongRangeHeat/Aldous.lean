@@ -1,6 +1,10 @@
-import LongRangeHeat.Annealed
-import LongRangeHeat.Statements.HeatKernelBounds
-import LongRange.Walk.Compactness
+module
+
+public import LongRangeHeat.Annealed
+public import LongRangeHeat.Statements.HeatKernelBounds
+public import LongRange.Walk.Compactness
+
+@[expose] public section
 
 /-!
 # Aldous' criterion for the rescaled walk

@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.PowerInequality
-import LongRange.Support.Analysis.Davies.Perturbation
+module
+
+public import LongRange.Support.Analysis.Davies.PowerInequality
+public import LongRange.Support.Analysis.Davies.Perturbation
+
+@[expose] public section
 
 /-!
 # Power estimates for perturbed jump forms

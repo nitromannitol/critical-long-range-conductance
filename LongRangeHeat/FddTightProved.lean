@@ -1,5 +1,9 @@
-import LongRangeHeat.FddTight
-import LongRangeHeat.Statements.HeatKernelBoundsProved
+module
+
+public import LongRangeHeat.FddTight
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+
+@[expose] public section
 
 /-!
 # Tightness of finite-dimensional distributions

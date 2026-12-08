@@ -1,5 +1,9 @@
-import LongRange.Poincare.Summability
-import LongRange.Poincare.Mass
+module
+
+public import LongRange.Poincare.Summability
+public import LongRange.Poincare.Mass
+
+@[expose] public section
 
 /-!
 # Restricting the energy to a triadic shell

@@ -1,5 +1,9 @@
-import LongRange.Support.External.ChenKimKumagaiWang
-import LongRange.Support.Analysis.Semigroup.EnergyDecay
+module
+
+public import LongRange.Support.External.ChenKimKumagaiWang
+public import LongRange.Support.Analysis.Semigroup.EnergyDecay
+
+@[expose] public section
 
 /-!
 # Ultracontractivity implies a Nash inequality

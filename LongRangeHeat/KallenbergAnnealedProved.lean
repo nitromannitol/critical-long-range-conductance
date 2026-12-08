@@ -1,7 +1,11 @@
-import LongRangeHeat.KallenbergAnnealedFinal
-import LongRangeHeat.KallenbergApplication
-import LongRangeHeat.Statements.AldousProved
-import LongRangeHeat.Statements.FddProved
+module
+
+public import LongRangeHeat.KallenbergAnnealedFinal
+public import LongRangeHeat.KallenbergApplication
+public import LongRangeHeat.Statements.AldousProved
+public import LongRangeHeat.Statements.FddProved
+
+@[expose] public section
 
 /-!
 # Annealed invariance principle without the on-diagonal hypothesis

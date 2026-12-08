@@ -1,5 +1,9 @@
-import LongRange.Model.Corrector
-import LongRange.Corrector.Energy
+module
+
+public import LongRange.Model.Corrector
+public import LongRange.Corrector.Energy
+
+@[expose] public section
 
 /-!
 # Well-definedness of the corrector

@@ -1,8 +1,12 @@
-import LongRange.Model.CorrectorEnergy
-import LongRange.Corrector.Quadratic
-import LongRange.Calculus.Green
-import LongRange.Appendix.LatticeCount
-import LongRange.Appendix.Kappa
+module
+
+public import LongRange.Model.CorrectorEnergy
+public import LongRange.Corrector.Quadratic
+public import LongRange.Calculus.Green
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Appendix.Kappa
+
+@[expose] public section
 
 /-!
 # Solenoidal comparison for the corrector energy

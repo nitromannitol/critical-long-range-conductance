@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
-import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
+public import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+
+@[expose] public section
 
 /-!
 # Separation for the half-line Skorokhod distance

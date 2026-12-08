@@ -1,5 +1,9 @@
-import LongRangeHeat.ScalingSampling
-import LongRangeHeat.ScalingTimeNeighborhood
+module
+
+public import LongRangeHeat.ScalingSampling
+public import LongRangeHeat.ScalingTimeNeighborhood
+
+@[expose] public section
 
 /-!
 # Lower bounds for sampled heat increments

@@ -1,6 +1,10 @@
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRWOneDim
-import LongRange.Support.Walk.BinomialLower
+module
+
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRWOneDim
+public import LongRange.Support.Walk.BinomialLower
+
+@[expose] public section
 
 /-!
 # Coordinate formulas for the simple random walk

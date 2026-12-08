@@ -1,4 +1,8 @@
-import LongRangeHeat.Aldous
+module
+
+public import LongRangeHeat.Aldous
+
+@[expose] public section
 
 /-!
 # Proposition 4.2: Aldous' criterion

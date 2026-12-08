@@ -1,7 +1,11 @@
-import LongRange.TwoScale.L2Part
-import LongRange.TwoScale.DualPart
-import LongRange.TwoScale.Residual
-import LongRange.TwoScale.EnergyEstimate
+module
+
+public import LongRange.TwoScale.L2Part
+public import LongRange.TwoScale.DualPart
+public import LongRange.TwoScale.Residual
+public import LongRange.TwoScale.EnergyEstimate
+
+@[expose] public section
 
 /-!
 # The deterministic two-scale estimate

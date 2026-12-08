@@ -1,6 +1,10 @@
-import LongRange.Dirichlet.NearestNeighbour
-import LongRange.Dirichlet.Coefficients
-import LongRange.Support.Prob.StochasticO
+module
+
+public import LongRange.Dirichlet.NearestNeighbour
+public import LongRange.Dirichlet.Coefficients
+public import LongRange.Support.Prob.StochasticO
+
+@[expose] public section
 
 /-!
 # Random flux defects

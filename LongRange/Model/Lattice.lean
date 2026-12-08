@@ -1,4 +1,8 @@
-import LongRange.Model.Kernel
+module
+
+public import LongRange.Model.Kernel
+
+@[expose] public section
 
 /-!
 # Lattice sets, supports and discrete norms on `εℤ^d`

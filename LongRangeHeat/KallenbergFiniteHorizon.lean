@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergStepConvergence
+module
+
+public import LongRangeHeat.KallenbergStepConvergence
+
+@[expose] public section
 
 /-!
 # Finite-horizon approximation

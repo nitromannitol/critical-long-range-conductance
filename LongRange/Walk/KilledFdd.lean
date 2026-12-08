@@ -1,9 +1,13 @@
-import LongRange.Walk.KilledResolvent
-import LongRange.Walk.InitialLaw
-import LongRange.Walk.Multiplier
-import LongRange.Support.Prob.JumpChain.PositionFdd
-import LongRange.Support.Prob.JumpChain.KilledL2
-import LongRange.Support.Prob.JumpChain.MarkovProperty
+module
+
+public import LongRange.Walk.KilledResolvent
+public import LongRange.Walk.InitialLaw
+public import LongRange.Walk.Multiplier
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+public import LongRange.Support.Prob.JumpChain.KilledL2
+public import LongRange.Support.Prob.JumpChain.MarkovProperty
+
+@[expose] public section
 
 /-!
 # Finite killed walk observations

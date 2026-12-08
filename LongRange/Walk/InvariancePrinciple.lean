@@ -1,4 +1,8 @@
-import LongRange.Walk.FddConvergence
+module
+
+public import LongRange.Walk.FddConvergence
+
+@[expose] public section
 
 /-!
 # Quenched invariance principle

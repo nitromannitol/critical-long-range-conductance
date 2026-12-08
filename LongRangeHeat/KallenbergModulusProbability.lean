@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergModulus
-import LongRangeHeat.KallenbergOscillationCount
+module
+
+public import LongRangeHeat.KallenbergModulus
+public import LongRangeHeat.KallenbergOscillationCount
+
+@[expose] public section
 
 /-!
 # Probability of large path oscillations

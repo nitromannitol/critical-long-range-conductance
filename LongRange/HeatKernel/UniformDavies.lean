@@ -1,10 +1,14 @@
-import LongRange.HeatKernel.UniformOnDiagonal
-import LongRange.HeatKernel.Truncated
-import LongRange.HeatKernel.PropositionA
-import LongRange.Support.Analysis.NashProfile
-import LongRange.Support.Analysis.CriticalProfile
-import LongRange.Support.External.ChenKimKumagaiWang
-import LongRange.Support.Analysis.NashProduct
+module
+
+public import LongRange.HeatKernel.UniformOnDiagonal
+public import LongRange.HeatKernel.Truncated
+public import LongRange.HeatKernel.PropositionA
+public import LongRange.Support.Analysis.NashProfile
+public import LongRange.Support.Analysis.CriticalProfile
+public import LongRange.Support.External.ChenKimKumagaiWang
+public import LongRange.Support.Analysis.NashProduct
+
+@[expose] public section
 
 /-!
 # Uniform truncated Nash and Davies bounds

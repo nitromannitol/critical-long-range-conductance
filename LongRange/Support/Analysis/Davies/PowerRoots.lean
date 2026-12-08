@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.PowerBounds
-import LongRange.Support.Analysis.Davies.Iteration
+module
+
+public import LongRange.Support.Analysis.Davies.PowerBounds
+public import LongRange.Support.Analysis.Davies.Iteration
+
+@[expose] public section
 
 /-!
 # Root bounds for Davies iteration

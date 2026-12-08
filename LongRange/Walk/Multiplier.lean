@@ -1,5 +1,9 @@
-import LongRange.Walk.CellAverageLp
-import Mathlib.Topology.ContinuousMap.Bounded.Normed
+module
+
+public import LongRange.Walk.CellAverageLp
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+
+@[expose] public section
 
 /-!
 # Bounded multiplication on continuum and lattice L²

@@ -1,5 +1,9 @@
-import LongRange.Appendix.Kappa
-import LongRange.Model.Lattice
+module
+
+public import LongRange.Appendix.Kappa
+public import LongRange.Model.Lattice
+
+@[expose] public section
 
 /-!
 # Kernel sums for deterministic errors

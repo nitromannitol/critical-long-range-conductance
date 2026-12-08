@@ -1,4 +1,8 @@
-import LongRangeHeat.SampledForcing
+module
+
+public import LongRangeHeat.SampledForcing
+
+@[expose] public section
 
 /-!
 # The telescoping identity (3.2) and Proposition 3.2

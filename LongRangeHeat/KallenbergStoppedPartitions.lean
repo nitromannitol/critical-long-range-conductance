@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergCutWindows
-import LongRangeHeat.KallenbergPartitionTimeChange
+module
+
+public import LongRangeHeat.KallenbergCutWindows
+public import LongRangeHeat.KallenbergPartitionTimeChange
+
+@[expose] public section
 
 /-!
 # Stopped indices of aligned partitions

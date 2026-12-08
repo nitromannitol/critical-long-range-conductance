@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergCompleteness
-import LongRangeHeat.KallenbergAnnealedBudget
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+
+public import LongRangeHeat.KallenbergCompleteness
+public import LongRangeHeat.KallenbergAnnealedBudget
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
 
 /-!
 # Tightness of annealed paths

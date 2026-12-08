@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.GilbargTrudingerExistence
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.GilbargTrudingerExistence
+
+@[expose] public section
 
 /-! # Independent JumpRates vocabulary. -/
 

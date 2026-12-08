@@ -1,6 +1,10 @@
-import LongRange.Statements.RescaledKernel
-import LongRange.Statements.HeatKernel
-import LongRangeHeat.SecondMoment
+module
+
+public import LongRange.Statements.RescaledKernel
+public import LongRange.Statements.HeatKernel
+public import LongRangeHeat.SecondMoment
+
+@[expose] public section
 
 /-!
 # Heat-kernel bounds for the rescaled walk

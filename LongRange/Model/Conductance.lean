@@ -1,4 +1,8 @@
-import LongRange.Model.Lattice
+module
+
+public import LongRange.Model.Lattice
+
+@[expose] public section
 
 /-!
 # Random conductances indexed by unordered edges (Assumption (U))

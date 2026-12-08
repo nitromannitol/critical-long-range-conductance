@@ -1,4 +1,8 @@
-import LongRange.Support.Graph.LongRangeKernel.Scale
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.Scale
+
+@[expose] public section
 
 /-!
 # The critical quadratic jump scale

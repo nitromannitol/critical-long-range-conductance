@@ -1,4 +1,8 @@
-import LongRange.Model.Conductance
+module
+
+public import LongRange.Model.Conductance
+
+@[expose] public section
 
 /-!
 # The rescaled nonlocal operator `L^ε`

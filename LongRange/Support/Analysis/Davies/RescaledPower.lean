@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.FiniteDavies
+module
+
+public import LongRange.Support.Analysis.Davies.FiniteDavies
+
+@[expose] public section
 
 /-!
 # Rescaled twisted power sums

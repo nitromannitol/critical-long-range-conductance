@@ -1,6 +1,10 @@
-import LongRangeHeat.GaussianTails
-import LongRangeHeat.SecondMoment
-import LongRangeHeat.Sampling
+module
+
+public import LongRangeHeat.GaussianTails
+public import LongRangeHeat.SecondMoment
+public import LongRangeHeat.Sampling
+
+@[expose] public section
 
 /-!
 # The forcing field of the sampled continuum solution

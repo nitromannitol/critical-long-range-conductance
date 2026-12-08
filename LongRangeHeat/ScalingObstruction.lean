@@ -1,5 +1,9 @@
-import LongRangeHeat.ScalingLowerBound
-import LongRangeHeat.ScalingSupremum
+module
+
+public import LongRangeHeat.ScalingLowerBound
+public import LongRangeHeat.ScalingSupremum
+
+@[expose] public section
 
 /-!
 # The heat scaling obstruction

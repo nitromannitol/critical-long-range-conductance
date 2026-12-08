@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.Lattice
-import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.Lattice
+public import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+
+@[expose] public section
 
 /-!
 # Holding and two-step kernel bounds

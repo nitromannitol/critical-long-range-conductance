@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagGridControl
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagGridControl
+
+@[expose] public section
 
 /-! # Independent CadlagMeasurability vocabulary. -/
 

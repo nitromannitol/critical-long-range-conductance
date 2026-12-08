@@ -1,5 +1,9 @@
-import LongRange.Corrector.CorrectorLinearMap
-import Mathlib.LinearAlgebra.QuadraticForm.Basic
+module
+
+public import LongRange.Corrector.CorrectorLinearMap
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
+
+@[expose] public section
 
 /-!
 # Quadratic dependence of the true corrector energy on its slope

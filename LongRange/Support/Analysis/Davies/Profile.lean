@@ -1,5 +1,9 @@
-import LongRange.Support.External.ChenKimKumagaiWang
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import LongRange.Support.External.ChenKimKumagaiWang
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+
+@[expose] public section
 
 /-!
 # Comparison profiles for the Davies bound

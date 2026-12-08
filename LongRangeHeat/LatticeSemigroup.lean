@@ -1,10 +1,14 @@
-import LongRangeHeat.Defs
-import LongRangeHeat.Dirichlet
-import LongRange.Appendix.LatticeCount
-import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
-import Mathlib.Analysis.Normed.Lp.lpSpace
-import Mathlib.Analysis.SpecialFunctions.Exponential
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import LongRangeHeat.Defs
+public import LongRangeHeat.Dirichlet
+public import LongRange.Appendix.LatticeCount
+public import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-!
 # Lattice heat series

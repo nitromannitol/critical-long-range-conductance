@@ -1,5 +1,9 @@
-import LongRange.Corrector.Cycle.Path
-import LongRange.Model.Lattice
+module
+
+public import LongRange.Corrector.Cycle.Path
+public import LongRange.Model.Lattice
+
+@[expose] public section
 
 /-!
 # Oriented cycles and representatives of lattice edges

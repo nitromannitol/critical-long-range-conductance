@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalPowerLoss
+module
+
+public import LongRange.HeatKernel.CriticalPowerLoss
+
+@[expose] public section
 
 /-!
 # Comparing losses at two times

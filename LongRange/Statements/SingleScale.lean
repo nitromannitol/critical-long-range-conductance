@@ -1,4 +1,8 @@
-import LongRange.Poincare.SingleScale
+module
+
+public import LongRange.Poincare.SingleScale
+
+@[expose] public section
 
 /-!
 # single-scale estimate

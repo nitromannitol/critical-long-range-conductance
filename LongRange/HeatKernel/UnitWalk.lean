@@ -1,6 +1,10 @@
-import LongRange.Walk.Rates
-import LongRange.Support.Graph.LongRangeKernel.Lattice
-import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+module
+
+public import LongRange.Walk.Rates
+public import LongRange.Support.Graph.LongRangeKernel.Lattice
+public import LongRange.Support.Graph.LongRangeKernel.CriticalScale
+
+@[expose] public section
 
 /-!
 # The unit-scale walk and lazy uniformization

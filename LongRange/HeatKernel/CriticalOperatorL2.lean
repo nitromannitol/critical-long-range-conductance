@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalOperator
+module
+
+public import LongRange.HeatKernel.CriticalOperator
+
+@[expose] public section
 
 /-!
 # Square-summability of the Markov operator

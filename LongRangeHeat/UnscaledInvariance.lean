@@ -1,4 +1,8 @@
-import LongRangeHeat.Scaling
+module
+
+public import LongRangeHeat.Scaling
+
+@[expose] public section
 
 /-!
 # Normalization for the unscaled invariance principle

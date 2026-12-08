@@ -1,4 +1,8 @@
-import LatticeProb.Prob.CauchySchwarzTsum
+module
+
+public import LatticeProb.Prob.CauchySchwarzTsum
+
+@[expose] public section
 
 /-!
 # Diagonal control of symmetric Markov kernel powers

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagZeroDistance
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagZeroDistance
+
+@[expose] public section
 
 /-! # Independent CadlagPathMaps vocabulary. -/
 

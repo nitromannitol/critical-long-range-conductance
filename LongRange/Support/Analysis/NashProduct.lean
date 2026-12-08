@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.NashProfile
-import LongRange.Support.Analysis.CriticalProfile
+module
+
+public import LongRange.Support.Analysis.NashProfile
+public import LongRange.Support.Analysis.CriticalProfile
+
+@[expose] public section
 
 /-!
 # Product condition for the Nash profile

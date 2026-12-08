@@ -1,4 +1,8 @@
-import LongRange.Corrector.Cycle.Basic
+module
+
+public import LongRange.Corrector.Cycle.Basic
+
+@[expose] public section
 
 /-!
 # Source-oriented cycles on the integer lattice

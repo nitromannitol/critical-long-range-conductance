@@ -1,5 +1,9 @@
-import LongRange.Dirichlet.Coefficients
-import LongRange.Dirichlet.Weights
+module
+
+public import LongRange.Dirichlet.Coefficients
+public import LongRange.Dirichlet.Weights
+
+@[expose] public section
 
 /-!
 # Size bounds for flux-defect coefficients

@@ -1,7 +1,11 @@
-import LongRange.HeatKernel.Tent
-import LongRange.HeatKernel.OnDiagonal
-import LongRange.Support.Prob.JumpChain.Truncation
-import LongRange.Support.Prob.JumpChain.Duhamel
+module
+
+public import LongRange.HeatKernel.Tent
+public import LongRange.HeatKernel.OnDiagonal
+public import LongRange.Support.Prob.JumpChain.Truncation
+public import LongRange.Support.Prob.JumpChain.Duhamel
+
+@[expose] public section
 
 /-!
 # Bounds for the truncated unit walk

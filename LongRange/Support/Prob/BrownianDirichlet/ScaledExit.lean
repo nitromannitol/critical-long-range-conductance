@@ -1,4 +1,8 @@
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
+module
+
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathSpace
+
+@[expose] public section
 
 /-!
 # Exit times of spatially scaled Brownian paths

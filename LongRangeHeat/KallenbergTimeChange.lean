@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
-import Mathlib.Topology.MetricSpace.Lipschitz
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.TimeChange
+public import Mathlib.Topology.MetricSpace.Lipschitz
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # Time changes from small displacements

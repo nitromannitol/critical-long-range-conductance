@@ -1,5 +1,9 @@
-import LongRange.TwoScale.ResidualDefs
-import LongRange.Calculus.Summability
+module
+
+public import LongRange.TwoScale.ResidualDefs
+public import LongRange.Calculus.Summability
+
+@[expose] public section
 
 /-!
 # Taylor and boundary splitting of the generator

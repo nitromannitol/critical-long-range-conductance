@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalBallAverage
-import LongRange.HeatKernel.CriticalSubordinateLower
-import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+module
+
+public import LongRange.HeatKernel.CriticalBallAverage
+public import LongRange.HeatKernel.CriticalSubordinateLower
+public import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+
+@[expose] public section
 
 /-!
 # Finite lattice balls

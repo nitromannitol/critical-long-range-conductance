@@ -1,7 +1,11 @@
-import LongRange.Corrector.Definition
-import LongRange.HeatKernel.UnitWalk
-import LongRange.Support.Analysis.WeightedSquareSeries
-import LongRange.Support.Prob.OrthogonalSeries
+module
+
+public import LongRange.Corrector.Definition
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.Support.Analysis.WeightedSquareSeries
+public import LongRange.Support.Prob.OrthogonalSeries
+
+@[expose] public section
 
 /-!
 # Weighted square bounds for the corrector equation

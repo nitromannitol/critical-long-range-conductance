@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.TwistKernel
+module
+
+public import LongRange.Support.Analysis.Davies.TwistKernel
+
+@[expose] public section
 
 /-!
 # Squaring finite twisted-semigroup bounds

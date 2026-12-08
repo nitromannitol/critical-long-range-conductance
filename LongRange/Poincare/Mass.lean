@@ -1,5 +1,9 @@
-import LongRange.Poincare.Slab
-import LongRange.Model.Kernel
+module
+
+public import LongRange.Poincare.Slab
+public import LongRange.Model.Kernel
+
+@[expose] public section
 
 /-!
 # Euclidean kernel mass on the forward box

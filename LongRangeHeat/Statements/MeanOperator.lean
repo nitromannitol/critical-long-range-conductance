@@ -1,4 +1,8 @@
-import LongRangeHeat.MeanOperator
+module
+
+public import LongRangeHeat.MeanOperator
+
+@[expose] public section
 
 /-!
 # The identity (2.1) and Lemma 3.1

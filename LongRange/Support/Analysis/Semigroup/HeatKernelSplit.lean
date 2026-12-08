@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Semigroup.HeatKernel
-import LongRange.Support.Analysis.Semigroup.DirichletForm
+module
+
+public import LongRange.Support.Analysis.Semigroup.HeatKernel
+public import LongRange.Support.Analysis.Semigroup.DirichletForm
+
+@[expose] public section
 
 /-!
 # First-order splitting of the transition probabilities

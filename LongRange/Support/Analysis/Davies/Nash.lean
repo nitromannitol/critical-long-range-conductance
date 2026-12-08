@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.FiniteForm
+module
+
+public import LongRange.Support.Analysis.Davies.FiniteForm
+
+@[expose] public section
 
 /-!
 # Scaling the finite Nash inequality

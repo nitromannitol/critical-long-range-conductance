@@ -1,4 +1,8 @@
-import LongRange.Poincare.CriticalDual
+module
+
+public import LongRange.Poincare.CriticalDual
+
+@[expose] public section
 
 /-!
 # The signed critical dual norm on the complete supported-field carrier

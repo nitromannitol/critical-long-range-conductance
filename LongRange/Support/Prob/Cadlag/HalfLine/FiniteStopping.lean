@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.ConstantExtension
-import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.ConstantExtension
+public import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+
+@[expose] public section
 
 /-!
 # Raw finite stopping times and constant extension

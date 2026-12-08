@@ -1,4 +1,8 @@
-import LongRange.Walk.CellAverageLp
+module
+
+public import LongRange.Walk.CellAverageLp
+
+@[expose] public section
 
 /-!
 # Boundary cells of Euclidean balls

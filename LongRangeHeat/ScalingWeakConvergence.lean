@@ -1,6 +1,10 @@
-import LongRangeHeat.ScalingConvergence
-import Mathlib.MeasureTheory.Measure.DiracProba
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+module
+
+public import LongRangeHeat.ScalingConvergence
+public import Mathlib.MeasureTheory.Measure.DiracProba
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+
+@[expose] public section
 
 /-!
 # Weak convergence under path scalings

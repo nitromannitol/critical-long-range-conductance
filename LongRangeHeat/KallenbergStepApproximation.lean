@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergStoppedPartitions
+module
+
+public import LongRangeHeat.KallenbergStoppedPartitions
+
+@[expose] public section
 
 /-!
 # Approximation by aligned step paths

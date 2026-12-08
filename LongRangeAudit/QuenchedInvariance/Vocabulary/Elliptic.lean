@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanSummability
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanSummability
+
+@[expose] public section
 
 /-! # Independent Elliptic vocabulary. -/
 

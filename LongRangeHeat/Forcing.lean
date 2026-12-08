@@ -1,6 +1,10 @@
-import LongRangeHeat.Dirichlet
-import LongRangeHeat.CanonicalPath
-import LatticeProb.Lattice.Euclidean.Estimates
+module
+
+public import LongRangeHeat.Dirichlet
+public import LongRangeHeat.CanonicalPath
+public import LatticeProb.Lattice.Euclidean.Estimates
+
+@[expose] public section
 
 /-!
 # The random term and the vector field `G`

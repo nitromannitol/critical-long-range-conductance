@@ -1,4 +1,8 @@
-import LongRange.Calculus.Green
+module
+
+public import LongRange.Calculus.Green
+
+@[expose] public section
 
 /-!
 # Algebra and ellipticity of the discrete energy

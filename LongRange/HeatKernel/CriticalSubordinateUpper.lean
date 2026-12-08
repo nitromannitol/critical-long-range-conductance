@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalQuadraticGaussianUpper
-import LongRange.HeatKernel.CriticalSubordinationGaussianSum
+module
+
+public import LongRange.HeatKernel.CriticalQuadraticGaussianUpper
+public import LongRange.HeatKernel.CriticalSubordinationGaussianSum
+
+@[expose] public section
 
 /-!
 # Upper bound for the quadratic subordinate kernel

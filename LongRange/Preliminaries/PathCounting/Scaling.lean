@@ -1,4 +1,8 @@
-import LongRange.Preliminaries.PathCounting.Integer
+module
+
+public import LongRange.Preliminaries.PathCounting.Integer
+
+@[expose] public section
 
 /-!
 # Rescaling the coordinate-path count

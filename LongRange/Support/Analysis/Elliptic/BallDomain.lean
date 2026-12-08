@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Elliptic.Examples
-import LongRange.Support.Analysis.Elliptic.EuclideanTransport
+module
+
+public import LongRange.Support.Analysis.Elliptic.Examples
+public import LongRange.Support.Analysis.Elliptic.EuclideanTransport
+
+@[expose] public section
 
 /-!
 # Regularity of Euclidean balls in coordinates

@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergContainmentConvergence
-import LongRangeHeat.KallenbergCriterion
+module
+
+public import LongRangeHeat.KallenbergContainmentConvergence
+public import LongRangeHeat.KallenbergCriterion
+
+@[expose] public section
 
 /-!
 # Path-law convergence from compact containment and optional increments

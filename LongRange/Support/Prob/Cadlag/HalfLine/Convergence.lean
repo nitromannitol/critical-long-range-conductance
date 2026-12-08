@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.ZeroDistance
-import LongRange.Support.Prob.Cadlag.HalfLine.Triangle
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.Calculus.Deriv.Slope
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.ZeroDistance
+public import LongRange.Support.Prob.Cadlag.HalfLine.Triangle
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Convergence of half-line path evaluations and averages

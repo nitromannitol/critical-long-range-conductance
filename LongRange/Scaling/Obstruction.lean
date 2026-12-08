@@ -1,7 +1,11 @@
-import LongRange.Scaling.Dirichlet
-import LongRange.Walk.Pairing
-import LongRange.TwoScale.Approximate
-import LongRange.Support.Analysis.Elliptic.Examples
+module
+
+public import LongRange.Scaling.Dirichlet
+public import LongRange.Walk.Pairing
+public import LongRange.TwoScale.Approximate
+public import LongRange.Support.Analysis.Elliptic.Examples
+
+@[expose] public section
 
 /-!
 # Analytic ingredients of the deterministic scaling obstruction

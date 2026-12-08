@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.JumpChain.History
-import Mathlib.MeasureTheory.Measure.Comap
-import Mathlib.MeasureTheory.MeasurableSpace.MeasurablyGenerated
+module
+
+public import LongRange.Support.Prob.JumpChain.History
+public import Mathlib.MeasureTheory.Measure.Comap
+public import Mathlib.MeasureTheory.MeasurableSpace.MeasurablyGenerated
+
+@[expose] public section
 
 /-!
 # Positions on nonexplosive histories

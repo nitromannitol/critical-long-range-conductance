@@ -1,5 +1,9 @@
-import LongRangeHeat.Statements.UnscaledInvarianceOfDavies
-import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+module
+
+public import LongRangeHeat.Statements.UnscaledInvarianceOfDavies
+public import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+
+@[expose] public section
 
 /-!
 # The unscaled annealed invariance principle without cited hypotheses

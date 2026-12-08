@@ -1,7 +1,11 @@
-import Mathlib.Probability.ProductMeasure
-import Mathlib.Probability.Distributions.Exponential
-import Mathlib.Probability.Independence.InfinitePi
-import Mathlib.MeasureTheory.Group.LIntegral
+module
+
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.Probability.Distributions.Exponential
+public import Mathlib.Probability.Independence.InfinitePi
+public import Mathlib.MeasureTheory.Group.LIntegral
+
+@[expose] public section
 
 /-!
 # Residual exponential clocks

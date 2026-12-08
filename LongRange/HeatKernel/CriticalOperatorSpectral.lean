@@ -4,10 +4,14 @@ ReflectedGMS.Forms.ComplexResolvent, with the namespace renamed as in
 `CriticalComplexification` and its final tactic combinator written as `all_goals`.
 `complexify_isSelfAdjoint` follows the proof of `complexOneResolvent_isSelfAdjoint` in
 the same module, for a general self-adjoint operator. -/
-import LongRange.HeatKernel.CriticalComplexification
-import LongRange.HeatKernel.CriticalSpectralComparison
-import LongRange.HeatKernel.CriticalOperatorPositive
-import Mathlib.Analysis.InnerProductSpace.StarOrder
+module
+
+public import LongRange.HeatKernel.CriticalComplexification
+public import LongRange.HeatKernel.CriticalSpectralComparison
+public import LongRange.HeatKernel.CriticalOperatorPositive
+public import Mathlib.Analysis.InnerProductSpace.StarOrder
+
+@[expose] public section
 
 /-!
 # Spectral comparison of Markov operator powers

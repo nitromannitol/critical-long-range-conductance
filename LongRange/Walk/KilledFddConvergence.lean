@@ -1,10 +1,14 @@
-import LongRange.Walk.KilledFdd
-import LongRange.Walk.BoundaryCells
-import LongRange.Walk.Pairing
-import LongRange.Walk.ContinuumSemigroup
-import LongRange.Support.Topology.EpsFilter
-import LongRange.Support.Analysis.BackwardRecursion
-import LongRange.Support.Prob.BrownianDirichlet.KilledFdd
+module
+
+public import LongRange.Walk.KilledFdd
+public import LongRange.Walk.BoundaryCells
+public import LongRange.Walk.Pairing
+public import LongRange.Walk.ContinuumSemigroup
+public import LongRange.Support.Topology.EpsFilter
+public import LongRange.Support.Analysis.BackwardRecursion
+public import LongRange.Support.Prob.BrownianDirichlet.KilledFdd
+
+@[expose] public section
 
 /-!
 # Convergence of finite killed observations

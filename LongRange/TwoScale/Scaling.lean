@@ -1,4 +1,8 @@
-import LongRange.Corrector.Existence
+module
+
+public import LongRange.Corrector.Existence
+
+@[expose] public section
 
 /-!
 # Microscopic rescaling on cubes

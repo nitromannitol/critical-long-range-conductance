@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.MuruganSaloffCoste
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.MuruganSaloffCoste
+
+@[expose] public section
 
 /-! # Independent ChenKimKumagaiWang vocabulary. -/
 

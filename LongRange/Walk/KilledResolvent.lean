@@ -1,7 +1,11 @@
-import LongRange.Walk.CellAverageLp
-import LongRange.Walk.Rates
-import LongRange.Support.Prob.JumpChain.KilledGenerator
-import LongRange.Support.Analysis.ContractionSemigroupResolvent
+module
+
+public import LongRange.Walk.CellAverageLp
+public import LongRange.Walk.Rates
+public import LongRange.Support.Prob.JumpChain.KilledGenerator
+public import LongRange.Support.Analysis.ContractionSemigroupResolvent
+
+@[expose] public section
 
 /-!
 # The discrete killed resolvent

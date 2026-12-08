@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
-import Mathlib.MeasureTheory.Group.LIntegral
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.JointMeasurability
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathHarmonicExit
+public import Mathlib.MeasureTheory.Group.LIntegral
+
+@[expose] public section
 
 /-!
 # Lebesgue subinvariance of killed Brownian evaluation

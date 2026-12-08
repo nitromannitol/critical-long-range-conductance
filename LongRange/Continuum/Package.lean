@@ -1,9 +1,13 @@
-import LongRange.Continuum.Schauder
-import LongRange.Continuum.BallExtension
-import LongRange.Continuum.NormCompare
-import LongRange.Continuum.BoundaryLipschitz
-import LongRange.Continuum.OneDimDomain
-import LongRange.Support.Analysis.Elliptic.OneDimCutoff
+module
+
+public import LongRange.Continuum.Schauder
+public import LongRange.Continuum.BallExtension
+public import LongRange.Continuum.NormCompare
+public import LongRange.Continuum.BoundaryLipschitz
+public import LongRange.Continuum.OneDimDomain
+public import LongRange.Support.Analysis.Elliptic.OneDimCutoff
+
+@[expose] public section
 
 /-!
 # Continuum extension for the homogenization theorem

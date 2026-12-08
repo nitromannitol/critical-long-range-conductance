@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.History
-import LongRange.Support.Prob.JumpChain.Uniformization
+module
+
+public import LongRange.Support.Prob.JumpChain.History
+public import LongRange.Support.Prob.JumpChain.Uniformization
+
+@[expose] public section
 
 /-!
 # Marginals of the embedded discrete chain

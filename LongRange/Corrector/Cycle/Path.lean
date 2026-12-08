@@ -1,4 +1,8 @@
-import LongRange.Preliminaries.PathCounting.Translation
+module
+
+public import LongRange.Preliminaries.PathCounting.Translation
+
+@[expose] public section
 
 /-!
 # Distinct vertices of the canonical return path

@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+
+@[expose] public section
 
 /-!
 # Averaging bounded path increments

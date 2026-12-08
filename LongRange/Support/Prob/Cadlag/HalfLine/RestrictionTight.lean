@@ -1,9 +1,13 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionMeasurable
-import Mathlib.MeasureTheory.Function.Floor
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.Topology.MetricSpace.Polish
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.TerminalJump
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionMeasurable
+public import Mathlib.MeasureTheory.Function.Floor
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.Topology.MetricSpace.Polish
+
+@[expose] public section
 
 /-!
 # Tightness of finite-horizon restrictions

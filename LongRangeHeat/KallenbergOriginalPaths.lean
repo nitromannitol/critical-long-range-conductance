@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergTransformedPaths
-import LongRangeHeat.KallenbergChangeTail
-import LongRangeHeat.KallenbergTimeChangeContinuity
+module
+
+public import LongRangeHeat.KallenbergTransformedPaths
+public import LongRangeHeat.KallenbergChangeTail
+public import LongRangeHeat.KallenbergTimeChangeContinuity
+
+@[expose] public section
 
 /-!
 # Convergence of time-aligned paths

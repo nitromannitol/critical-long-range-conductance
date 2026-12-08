@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergChangeLimit
-import LongRangeHeat.KallenbergDiscrepancyLower
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+module
+
+public import LongRangeHeat.KallenbergChangeLimit
+public import LongRangeHeat.KallenbergDiscrepancyLower
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+
+@[expose] public section
 
 /-!
 # Time-aligned paths

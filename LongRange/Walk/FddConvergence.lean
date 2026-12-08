@@ -1,7 +1,11 @@
-import LongRange.Walk.SemigroupConvergence
-import LongRange.Walk.KilledFddConvergence
-import LongRange.Walk.KillingRemoval
-import LongRange.Support.Prob.Cadlag.HalfLine.FddAssembly
+module
+
+public import LongRange.Walk.SemigroupConvergence
+public import LongRange.Walk.KilledFddConvergence
+public import LongRange.Walk.KillingRemoval
+public import LongRange.Support.Prob.Cadlag.HalfLine.FddAssembly
+
+@[expose] public section
 
 /-!
 # Convergence of positive-time walk observations

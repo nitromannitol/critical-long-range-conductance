@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.JumpChain.Memoryless
-import LongRange.Support.Prob.JumpChain.ClockLaw
-import LongRange.Support.Prob.JumpChain.RingCount
+module
+
+public import LongRange.Support.Prob.JumpChain.Memoryless
+public import LongRange.Support.Prob.JumpChain.ClockLaw
+public import LongRange.Support.Prob.JumpChain.RingCount
+
+@[expose] public section
 
 /-!
 # Finite-dimensional clock-ring laws

@@ -1,70 +1,74 @@
-import LongRangeHeat.Defs
-import LongRangeHeat.Dirichlet
-import LongRangeHeat.Statements.Dirichlet
-import LongRangeHeat.StochasticO
-import LongRangeHeat.Statements.StochasticO
-import LongRangeHeat.CanonicalPath
-import LongRangeHeat.Forcing
-import LongRangeHeat.Statements.Forcing
-import LongRangeHeat.GaussianTails
-import LongRangeHeat.Statements.GaussianTails
-import LongRangeHeat.SampledForcing
-import LongRangeHeat.Continuum
-import LongRangeHeat.Sampling
-import LongRangeHeat.Statements.Sampling
-import LongRangeHeat.LatticeSemigroup
-import LongRangeHeat.Energy
-import LongRangeHeat.SecondMoment
-import LongRangeHeat.MeanOperator
-import LongRangeHeat.Statements.MeanOperator
-import LongRangeHeat.HeatKernelBounds
-import LongRangeHeat.Statements.HeatKernelBounds
-import LongRangeHeat.WalkSemigroup
-import LongRangeHeat.WalkMarkov
-import LongRangeHeat.Annealed
-import LongRangeHeat.QuenchedMeasurable
-import LongRangeHeat.Aldous
-import LongRangeHeat.Statements.Aldous
-import LongRangeHeat.WalkPointwise
-import LongRangeHeat.FddStep
-import LongRangeHeat.MainTheorem
-import LongRangeHeat.Statements.MainTheorem
-import LongRangeHeat.FddChain
-import LongRangeHeat.FddExpectation
-import LongRangeHeat.FddAnnealed
-import LongRangeHeat.FddLimit
-import LongRangeHeat.FddAlgebra
-import LongRangeHeat.FddWeak
-import LongRangeHeat.FddTight
-import LongRangeHeat.ScalingComparison
-import LongRangeHeat.Statements.Scaling
-import LongRangeHeat.FddMarginals
-import LongRangeHeat.FddGaussian
-import LongRangeHeat.FddGaussianChain
-import LongRangeHeat.FddBrownian
-import LongRangeHeat.Statements.Fdd
-import LongRangeHeat.InvariancePrinciple
-import LongRangeHeat.Statements.InvariancePrinciple
-import LongRangeHeat.Statements.UnscaledInvariance
-import LongRangeHeat.Statements.HeatKernelBoundsProved
-import LongRangeHeat.Statements.AldousProved
-import LongRangeHeat.Statements.FddProved
-import LongRangeHeat.Statements.InvariancePrincipleProved
-import LongRangeHeat.Statements.UnscaledInvarianceProved
-import LongRangeHeat.Statements.InvariancePrincipleKallenberg
-import LongRangeHeat.Statements.UnscaledInvarianceKallenberg
-import LongRangeHeat.Statements.HeatKernelBoundsOfDavies
-import LongRangeHeat.Statements.AldousOfDavies
-import LongRangeHeat.Statements.FddOfDavies
-import LongRangeHeat.Statements.InvariancePrincipleOfDavies
-import LongRangeHeat.Statements.UnscaledInvarianceOfDavies
-import LongRangeHeat.Statements.HeatKernelBoundsUnconditional
-import LongRangeHeat.Statements.AldousUnconditional
-import LongRangeHeat.Statements.FddUnconditional
-import LongRangeHeat.Statements.InvariancePrincipleUnconditional
-import LongRangeHeat.Statements.UnscaledInvarianceUnconditional
-import LongRangeHeat.KallenbergDenseFdd
-import LongRangeHeat.KallenbergRationalComplete
-import LongRangeHeat.KallenbergPartitionCollection
-import LongRangeHeat.Statements.HeatEquations
-import LongRangeHeat.Statements.Measurability
+module
+
+public import LongRangeHeat.Defs
+public import LongRangeHeat.Dirichlet
+public import LongRangeHeat.Statements.Dirichlet
+public import LongRangeHeat.StochasticO
+public import LongRangeHeat.Statements.StochasticO
+public import LongRangeHeat.CanonicalPath
+public import LongRangeHeat.Forcing
+public import LongRangeHeat.Statements.Forcing
+public import LongRangeHeat.GaussianTails
+public import LongRangeHeat.Statements.GaussianTails
+public import LongRangeHeat.SampledForcing
+public import LongRangeHeat.Continuum
+public import LongRangeHeat.Sampling
+public import LongRangeHeat.Statements.Sampling
+public import LongRangeHeat.LatticeSemigroup
+public import LongRangeHeat.Energy
+public import LongRangeHeat.SecondMoment
+public import LongRangeHeat.MeanOperator
+public import LongRangeHeat.Statements.MeanOperator
+public import LongRangeHeat.HeatKernelBounds
+public import LongRangeHeat.Statements.HeatKernelBounds
+public import LongRangeHeat.WalkSemigroup
+public import LongRangeHeat.WalkMarkov
+public import LongRangeHeat.Annealed
+public import LongRangeHeat.QuenchedMeasurable
+public import LongRangeHeat.Aldous
+public import LongRangeHeat.Statements.Aldous
+public import LongRangeHeat.WalkPointwise
+public import LongRangeHeat.FddStep
+public import LongRangeHeat.MainTheorem
+public import LongRangeHeat.Statements.MainTheorem
+public import LongRangeHeat.FddChain
+public import LongRangeHeat.FddExpectation
+public import LongRangeHeat.FddAnnealed
+public import LongRangeHeat.FddLimit
+public import LongRangeHeat.FddAlgebra
+public import LongRangeHeat.FddWeak
+public import LongRangeHeat.FddTight
+public import LongRangeHeat.ScalingComparison
+public import LongRangeHeat.Statements.Scaling
+public import LongRangeHeat.FddMarginals
+public import LongRangeHeat.FddGaussian
+public import LongRangeHeat.FddGaussianChain
+public import LongRangeHeat.FddBrownian
+public import LongRangeHeat.Statements.Fdd
+public import LongRangeHeat.InvariancePrinciple
+public import LongRangeHeat.Statements.InvariancePrinciple
+public import LongRangeHeat.Statements.UnscaledInvariance
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+public import LongRangeHeat.Statements.AldousProved
+public import LongRangeHeat.Statements.FddProved
+public import LongRangeHeat.Statements.InvariancePrincipleProved
+public import LongRangeHeat.Statements.UnscaledInvarianceProved
+public import LongRangeHeat.Statements.InvariancePrincipleKallenberg
+public import LongRangeHeat.Statements.UnscaledInvarianceKallenberg
+public import LongRangeHeat.Statements.HeatKernelBoundsOfDavies
+public import LongRangeHeat.Statements.AldousOfDavies
+public import LongRangeHeat.Statements.FddOfDavies
+public import LongRangeHeat.Statements.InvariancePrincipleOfDavies
+public import LongRangeHeat.Statements.UnscaledInvarianceOfDavies
+public import LongRangeHeat.Statements.HeatKernelBoundsUnconditional
+public import LongRangeHeat.Statements.AldousUnconditional
+public import LongRangeHeat.Statements.FddUnconditional
+public import LongRangeHeat.Statements.InvariancePrincipleUnconditional
+public import LongRangeHeat.Statements.UnscaledInvarianceUnconditional
+public import LongRangeHeat.KallenbergDenseFdd
+public import LongRangeHeat.KallenbergRationalComplete
+public import LongRangeHeat.KallenbergPartitionCollection
+public import LongRangeHeat.Statements.HeatEquations
+public import LongRangeHeat.Statements.Measurability
+
+@[expose] public section

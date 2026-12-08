@@ -1,6 +1,10 @@
-import LongRange.TwoScale.Blocks
-import LongRange.TwoScale.Scaling
-import LongRange.Corrector.MonotonicityLemma
+module
+
+public import LongRange.TwoScale.Blocks
+public import LongRange.TwoScale.Scaling
+public import LongRange.Corrector.MonotonicityLemma
+
+@[expose] public section
 
 /-!
 # Corrector comparison on a logarithmic block

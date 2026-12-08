@@ -1,4 +1,8 @@
-import LongRangeHeat.WalkSemigroup
+module
+
+public import LongRangeHeat.WalkSemigroup
+
+@[expose] public section
 
 /-!
 # Pointwise bounds for the walk semigroup in terms of the `ℓ²` norm

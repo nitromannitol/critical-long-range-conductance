@@ -1,5 +1,9 @@
-import LongRange.Appendix.LatticeSums.Bounds
-import LongRange.Appendix.LatticeSums.Diagonal
+module
+
+public import LongRange.Appendix.LatticeSums.Bounds
+public import LongRange.Appendix.LatticeSums.Diagonal
+
+@[expose] public section
 
 /-!
 # Euclidean lattice sums

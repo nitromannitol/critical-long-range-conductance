@@ -1,5 +1,9 @@
-import LongRange.Dirichlet.ColumnBound
-import LongRange.Dirichlet.Weights
+module
+
+public import LongRange.Dirichlet.ColumnBound
+public import LongRange.Dirichlet.Weights
+
+@[expose] public section
 
 /-!
 # Square sums of short-range columns

@@ -1,6 +1,10 @@
-import LongRangeHeat.Continuum
-import Mathlib.MeasureTheory.Integral.Pi
-import Mathlib.Probability.Distributions.Gaussian.Real
+module
+
+public import LongRangeHeat.Continuum
+public import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Distributions.Gaussian.Real
+
+@[expose] public section
 
 /-!
 # Gaussian vectors and the heat flow

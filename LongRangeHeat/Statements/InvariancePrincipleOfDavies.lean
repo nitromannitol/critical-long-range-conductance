@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergAnnealedProved
-import LongRange.Support.External.ChenKimKumagaiWangNashProof
+module
+
+public import LongRangeHeat.KallenbergAnnealedProved
+public import LongRange.Support.External.ChenKimKumagaiWangNashProof
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 with the Davies estimate as the only cited input

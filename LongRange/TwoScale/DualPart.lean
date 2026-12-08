@@ -1,8 +1,12 @@
-import LongRange.TwoScale.CorrectorPairing
-import LongRange.TwoScale.BoundaryDefect
-import LongRange.Continuum.BoundaryLipschitz
-import LongRange.Poincare.Inequality
-import LongRange.Support.Analysis.TaylorHolder
+module
+
+public import LongRange.TwoScale.CorrectorPairing
+public import LongRange.TwoScale.BoundaryDefect
+public import LongRange.Continuum.BoundaryLipschitz
+public import LongRange.Poincare.Inequality
+public import LongRange.Support.Analysis.TaylorHolder
+
+@[expose] public section
 
 /-!
 # Dual estimate for the boundary and corrector errors

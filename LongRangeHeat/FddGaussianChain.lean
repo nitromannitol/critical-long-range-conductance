@@ -1,6 +1,10 @@
-import LongRangeHeat.FddGaussian
-import LongRangeHeat.FddChain
-import LongRangeHeat.FddAlgebra
+module
+
+public import LongRangeHeat.FddGaussian
+public import LongRangeHeat.FddChain
+public import LongRangeHeat.FddAlgebra
+
+@[expose] public section
 
 /-!
 # Products of observations of a sum of independent Gaussian steps

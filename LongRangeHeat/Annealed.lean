@@ -1,6 +1,10 @@
-import LongRangeHeat.QuenchedMeasurable
-import LongRangeHeat.Defs
-import LongRange.Walk.Increments
+module
+
+public import LongRangeHeat.QuenchedMeasurable
+public import LongRangeHeat.Defs
+public import LongRange.Walk.Increments
+
+@[expose] public section
 
 /-!
 # The quenched and annealed laws of the rescaled walk

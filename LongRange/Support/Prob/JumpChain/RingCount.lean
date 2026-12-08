@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.Position
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import LongRange.Support.Prob.JumpChain.Position
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-!
 # Clock-ring probabilities

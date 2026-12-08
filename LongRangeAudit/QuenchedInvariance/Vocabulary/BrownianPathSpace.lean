@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.ContinuousMapMeasurable
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.ContinuousMapMeasurable
+
+@[expose] public section
 
 /-! # Independent BrownianPathSpace vocabulary. -/
 

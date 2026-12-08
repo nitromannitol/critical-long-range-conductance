@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.AldousHalfLine
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.AldousHalfLine
+
+@[expose] public section
 
 /-!
 # Stopping increments along vanishing time steps

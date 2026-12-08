@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.ChenKimKumagaiWang
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.ChenKimKumagaiWang
+
+@[expose] public section
 
 /-! # Independent ContinuousMapMeasurable vocabulary. -/
 

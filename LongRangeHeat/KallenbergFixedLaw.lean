@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergModulusProbability
+module
+
+public import LongRangeHeat.KallenbergModulusProbability
+
+@[expose] public section
 
 /-!
 # Oscillations under a fixed law

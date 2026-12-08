@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergStopping
+module
+
+public import LongRangeHeat.KallenbergStopping
+
+@[expose] public section
 
 /-!
 # Uniform control at optional times

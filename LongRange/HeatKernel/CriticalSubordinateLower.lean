@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalAveragedGaussianLower
-import LongRange.HeatKernel.CriticalSubordinationBounds
+module
+
+public import LongRange.HeatKernel.CriticalAveragedGaussianLower
+public import LongRange.HeatKernel.CriticalSubordinationBounds
+
+@[expose] public section
 
 /-!
 # Lower bound for quadratic-scale subordination

@@ -1,5 +1,9 @@
-import LongRange.Walk.DisplacementTail
-import LongRange.Support.Prob.JumpChain.IncrementBound
+module
+
+public import LongRange.Walk.DisplacementTail
+public import LongRange.Support.Prob.JumpChain.IncrementBound
+
+@[expose] public section
 
 /-!
 # Truncated increments of the rescaled walk

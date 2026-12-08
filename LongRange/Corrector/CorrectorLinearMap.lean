@@ -1,4 +1,8 @@
-import LongRange.Corrector.Definition
+module
+
+public import LongRange.Corrector.Definition
+
+@[expose] public section
 
 /-!
 # Linear dependence of the source corrector on its slope

@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.KernelBound
+module
+
+public import LongRange.Support.Analysis.Davies.KernelBound
+
+@[expose] public section
 
 /-!
 # Davies bounds for finite jump forms

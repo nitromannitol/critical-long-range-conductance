@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalGaussianUpper
+module
+
+public import LongRange.HeatKernel.CriticalGaussianUpper
+
+@[expose] public section
 
 /-!
 # Gaussian upper bound at quadratic times

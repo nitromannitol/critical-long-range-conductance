@@ -1,5 +1,9 @@
-import LongRangeHeat.WalkSemigroup
-import LongRange.Support.Prob.JumpChain.PositionFdd
+module
+
+public import LongRangeHeat.WalkSemigroup
+public import LongRange.Support.Prob.JumpChain.PositionFdd
+
+@[expose] public section
 
 /-!
 # Iterated expectations along a Markov chain

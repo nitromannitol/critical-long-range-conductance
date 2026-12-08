@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergAnnealedTight
-import LongRangeHeat.KallenbergContinuity
+module
+
+public import LongRangeHeat.KallenbergAnnealedTight
+public import LongRangeHeat.KallenbergContinuity
+
+@[expose] public section
 
 /-!
 # The Kallenberg–Aldous convergence criterion

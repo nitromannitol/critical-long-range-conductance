@@ -1,4 +1,8 @@
-import LongRange.Corrector.Quadratic
+module
+
+public import LongRange.Corrector.Quadratic
+
+@[expose] public section
 
 /-!
 # First variations of the corrector functional

@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.ContractionSemigroup
+module
+
+public import LongRange.Support.Analysis.ContractionSemigroup
+
+@[expose] public section
 
 /-!
 # Backward recursion under varying-space semigroup convergence

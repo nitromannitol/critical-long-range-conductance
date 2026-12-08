@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.LongRangeKernel
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.LongRangeKernel
+
+@[expose] public section
 
 /-! # Independent Conductance vocabulary. -/
 

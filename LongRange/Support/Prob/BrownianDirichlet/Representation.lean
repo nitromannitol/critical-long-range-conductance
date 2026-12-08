@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.InnerLimit
-import LongRange.Support.Prob.BrownianDirichlet.PayoffLimit
-import LongRange.Support.Analysis.Elliptic.EuclideanTransport
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.InnerLimit
+public import LongRange.Support.Prob.BrownianDirichlet.PayoffLimit
+public import LongRange.Support.Analysis.Elliptic.EuclideanTransport
+
+@[expose] public section
 
 /-!
 # Brownian representation on a Euclidean ball

@@ -1,5 +1,9 @@
-import LongRangeHeat.Statements.InvariancePrincipleOfDavies
-import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+module
+
+public import LongRangeHeat.Statements.InvariancePrincipleOfDavies
+public import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+
+@[expose] public section
 
 /-!
 # Theorem 1.2 without cited hypotheses

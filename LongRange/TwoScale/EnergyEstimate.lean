@@ -1,5 +1,9 @@
-import LongRange.Calculus.BilinForm
-import LongRange.Corrector.Support
+module
+
+public import LongRange.Calculus.BilinForm
+public import LongRange.Corrector.Support
+
+@[expose] public section
 
 /-!
 # Closing the deterministic energy estimate

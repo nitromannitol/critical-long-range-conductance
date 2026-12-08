@@ -1,4 +1,8 @@
-import LongRange.Model.Path
+module
+
+public import LongRange.Model.Path
+
+@[expose] public section
 
 /-!
 # Translation and length of coordinate paths

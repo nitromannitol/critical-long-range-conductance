@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.KilledL2Bound
-import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
-import Mathlib.Analysis.Normed.Operator.Extend
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.KilledL2Bound
+public import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+public import Mathlib.Analysis.Normed.Operator.Extend
+
+@[expose] public section
 
 /-!
 # The killed Brownian contraction on L²

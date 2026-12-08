@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalKernelComparison
-import LongRange.HeatKernel.CriticalSubordinateLogPoincare
+module
+
+public import LongRange.HeatKernel.CriticalKernelComparison
+public import LongRange.HeatKernel.CriticalSubordinateLogPoincare
+
+@[expose] public section
 
 /-!
 # Critical pseudo-Poincaré inequality

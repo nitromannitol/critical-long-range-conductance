@@ -1,5 +1,9 @@
-import LongRangeHeat.Sampling
-import LongRangeHeat.SecondMoment
+module
+
+public import LongRangeHeat.Sampling
+public import LongRangeHeat.SecondMoment
+
+@[expose] public section
 
 /-!
 # Consistency of the mean operator

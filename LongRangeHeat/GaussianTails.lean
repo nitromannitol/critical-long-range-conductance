@@ -1,8 +1,12 @@
-import LongRangeHeat.Forcing
-import LongRangeHeat.StochasticO
-import Mathlib.Probability.Moments.SubGaussian
-import Mathlib.MeasureTheory.Integral.Layercake
-import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+module
+
+public import LongRangeHeat.Forcing
+public import LongRangeHeat.StochasticO
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.MeasureTheory.Integral.Layercake
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+
+@[expose] public section
 
 /-!
 # Gaussian tails of the field `G`

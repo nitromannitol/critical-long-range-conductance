@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergCriterion
+module
+
+public import LongRangeHeat.KallenbergCriterion
+
+@[expose] public section
 
 /-!
 # Compact tightness of convergent marginal laws

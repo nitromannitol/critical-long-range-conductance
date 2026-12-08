@@ -1,9 +1,13 @@
-import LongRange.Dirichlet.LongPart
-import LongRange.Dirichlet.ShortMean
-import LongRange.Dirichlet.ShortConcentration
-import LongRange.Dirichlet.NearestNeighbour
-import LongRange.Corrector.Definition
-import LongRange.Poincare.Inequality
+module
+
+public import LongRange.Dirichlet.LongPart
+public import LongRange.Dirichlet.ShortMean
+public import LongRange.Dirichlet.ShortConcentration
+public import LongRange.Dirichlet.NearestNeighbour
+public import LongRange.Corrector.Definition
+public import LongRange.Poincare.Inequality
+
+@[expose] public section
 
 /-!
 # Corrector energy estimates

@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.Semigroup
-import LongRange.Support.Analysis.KernelPowersCS
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Analysis.SpecialFunctions.Exponential
+module
+
+public import LongRange.Support.Prob.JumpChain.Semigroup
+public import LongRange.Support.Analysis.KernelPowersCS
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+
+@[expose] public section
 
 /-!
 # Positivity comparison under truncation of jump rates

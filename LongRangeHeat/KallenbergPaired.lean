@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergOptional
-import LongRangeHeat.KallenbergAveraging
+module
+
+public import LongRangeHeat.KallenbergOptional
+public import LongRangeHeat.KallenbergAveraging
+
+@[expose] public section
 
 /-!
 # Paired stopping-time increments

@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
-import LongRange.Support.Prob.JumpChain.Path
-import LongRange.Support.Prob.JumpChain.Position
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+public import LongRange.Support.Prob.JumpChain.Path
+public import LongRange.Support.Prob.JumpChain.Position
+
+@[expose] public section
 
 /-!
 # Continuous and jump-chain paths on the half-line

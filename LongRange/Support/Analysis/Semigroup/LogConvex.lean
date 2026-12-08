@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
-import Mathlib.Topology.Instances.NNReal.Lemmas
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
+public import Mathlib.Topology.Instances.NNReal.Lemmas
+
+@[expose] public section
 
 /-!
 # Exponential lower bounds from midpoint log-convexity

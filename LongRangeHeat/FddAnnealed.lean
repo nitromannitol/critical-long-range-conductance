@@ -1,6 +1,10 @@
-import LongRangeHeat.FddExpectation
-import LongRangeHeat.Annealed
-import LongRangeHeat.WalkMarkov
+module
+
+public import LongRangeHeat.FddExpectation
+public import LongRangeHeat.Annealed
+public import LongRangeHeat.WalkMarkov
+
+@[expose] public section
 
 /-!
 # Products of observations under the quenched and annealed laws

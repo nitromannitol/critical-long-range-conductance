@@ -1,6 +1,10 @@
-import LongRange.Corrector.EulerLagrange
-import LongRange.Appendix.Kappa
-import Mathlib.LinearAlgebra.BilinearForm.Properties
+module
+
+public import LongRange.Corrector.EulerLagrange
+public import LongRange.Appendix.Kappa
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+
+@[expose] public section
 
 /-!
 # Unique attainment of the corrector variational problem

@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.GridIteration
+module
+
+public import LongRange.Support.Analysis.Davies.GridIteration
+
+@[expose] public section
 
 /-!
 # Finite twisted-semigroup bound

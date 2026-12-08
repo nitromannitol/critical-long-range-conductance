@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.GridPower
+module
+
+public import LongRange.Support.Analysis.Davies.GridPower
+
+@[expose] public section
 
 /-!
 # Endpoint estimates for Davies iteration

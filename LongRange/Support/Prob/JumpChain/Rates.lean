@@ -1,8 +1,12 @@
-import Mathlib.Probability.Kernel.Basic
-import Mathlib.MeasureTheory.Measure.Dirac.Def
-import Mathlib.MeasureTheory.Measure.Dirac.Basic
-import Mathlib.Topology.Algebra.InfiniteSum.Ring
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Probability.Kernel.Basic
+public import Mathlib.MeasureTheory.Measure.Dirac.Def
+public import Mathlib.MeasureTheory.Measure.Dirac.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Uniformization of bounded jump rates

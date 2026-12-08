@@ -1,5 +1,9 @@
-import LongRange.Dirichlet.Hoeffding
-import LongRange.Support.Analysis.Elliptic.CanonicalDirichlet
+module
+
+public import LongRange.Dirichlet.Hoeffding
+public import LongRange.Support.Analysis.Elliptic.CanonicalDirichlet
+
+@[expose] public section
 
 /-!
 # Classical continuum solutions at the mean conductance

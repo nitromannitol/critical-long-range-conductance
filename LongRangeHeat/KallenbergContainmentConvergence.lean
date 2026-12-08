@@ -1,6 +1,10 @@
-import LongRangeHeat.KallenbergContainmentTight
-import LongRangeHeat.KallenbergContinuity
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+
+public import LongRangeHeat.KallenbergContainmentTight
+public import LongRangeHeat.KallenbergContinuity
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
 
 /-!
 # Path-law convergence from compact containment

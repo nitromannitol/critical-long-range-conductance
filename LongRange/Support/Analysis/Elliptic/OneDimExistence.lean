@@ -1,7 +1,11 @@
-import LongRange.Support.Analysis.Elliptic.OneDim
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
-import Mathlib.Topology.Order.ProjIcc
+module
+
+public import LongRange.Support.Analysis.Elliptic.OneDim
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Topology.Order.ProjIcc
+
+@[expose] public section
 
 /-!
 # Existence for the one-dimensional Dirichlet problem

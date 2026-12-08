@@ -1,4 +1,8 @@
-import LongRange.Model.Energy
+module
+
+public import LongRange.Model.Energy
+
+@[expose] public section
 
 /-!
 # The literal critical negative Sobolev norm

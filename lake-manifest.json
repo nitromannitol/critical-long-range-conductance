@@ -7,10 +7,10 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "c6c44103442a75fd44f3e40f4695c0391bf953c6",
+   "rev": "25318a62873d3cef3c112a72059999ed6c55d9fc",
    "name": "«lattice-probability»",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "c6c44103442a75fd44f3e40f4695c0391bf953c6",
+   "inputRev": "25318a62873d3cef3c112a72059999ed6c55d9fc",
    "inherited": false,
    "configFile": "lakefile.lean"
   },

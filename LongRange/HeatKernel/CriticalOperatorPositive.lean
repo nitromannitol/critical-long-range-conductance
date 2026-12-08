@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalOperatorHilbert
-import Mathlib.Analysis.InnerProductSpace.Positive
+module
+
+public import LongRange.HeatKernel.CriticalOperatorHilbert
+public import Mathlib.Analysis.InnerProductSpace.Positive
+
+@[expose] public section
 
 /-!
 # Positivity of Markov operator defects

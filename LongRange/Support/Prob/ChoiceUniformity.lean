@@ -1,7 +1,11 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.Order.Monotone.Basic
-import Mathlib.Tactic.Choose
-import Mathlib.Tactic.Push
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Order.Monotone.Basic
+public import Mathlib.Tactic.Choose
+public import Mathlib.Tactic.Push
+
+@[expose] public section
 
 /-!
 # Uniform bounds from bounds along every choice sequence

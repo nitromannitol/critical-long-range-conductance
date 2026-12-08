@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.Lattice
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.Lattice
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
+
+@[expose] public section
 
 /-!
 # Polynomial volume growth of the reference lattice

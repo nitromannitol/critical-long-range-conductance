@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.BrownianDirichlet.Localization
-import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.Localization
+public import LongRange.Support.Prob.BrownianDirichlet.ScaledExit
+
+@[expose] public section
 
 /-!
 # Exit times under exhaustion by inner balls

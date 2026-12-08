@@ -1,4 +1,8 @@
-import LongRange.Calculus.Summability
+module
+
+public import LongRange.Calculus.Summability
+
+@[expose] public section
 
 /-!
 # Generator summability for bounded perturbations

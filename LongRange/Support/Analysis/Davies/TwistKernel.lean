@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Davies.TwistBound
+module
+
+public import LongRange.Support.Analysis.Davies.TwistBound
+
+@[expose] public section
 
 /-!
 # Kernels of finite twisted semigroups

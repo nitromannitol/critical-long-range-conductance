@@ -1,5 +1,9 @@
-import LongRange.Dirichlet.Young
-import LongRange.Support.Analysis.AntisymmetricPairing
+module
+
+public import LongRange.Dirichlet.Young
+public import LongRange.Support.Analysis.AntisymmetricPairing
+
+@[expose] public section
 
 /-!
 # Delta tests characterize solenoidal fields

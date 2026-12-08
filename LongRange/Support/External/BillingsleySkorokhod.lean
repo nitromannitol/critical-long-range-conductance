@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.Measurable
-import Mathlib.Topology.MetricSpace.Polish
+module
+
+public import LongRange.Support.Prob.Cadlag.Measurable
+public import Mathlib.Topology.MetricSpace.Polish
+
+@[expose] public section
 
 /-!
 # Billingsley: the finite-horizon Skorokhod space is Polish

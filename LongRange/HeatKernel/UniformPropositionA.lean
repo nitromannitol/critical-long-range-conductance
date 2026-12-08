@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.PropositionA
+module
+
+public import LongRange.HeatKernel.PropositionA
+
+@[expose] public section
 
 /-!
 # Uniform off-diagonal bounds for indexed heat kernels

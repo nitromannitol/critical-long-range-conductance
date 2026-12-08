@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagStepPaths
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagStepPaths
+
+@[expose] public section
 
 /-! # Independent CadlagGridOscillation vocabulary. -/
 

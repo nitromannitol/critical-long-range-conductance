@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.UniformOnDiagonal
+module
+
+public import LongRange.HeatKernel.UniformOnDiagonal
+
+@[expose] public section
 
 /-!
 # on-diagonal heat kernel bound

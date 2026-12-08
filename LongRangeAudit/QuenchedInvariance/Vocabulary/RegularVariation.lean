@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.WeightedGraph
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.WeightedGraph
+
+@[expose] public section
 
 /-! # Independent RegularVariation vocabulary. -/
 

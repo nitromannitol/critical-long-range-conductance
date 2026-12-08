@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalNashIntegral
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import LongRange.HeatKernel.CriticalNashIntegral
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+@[expose] public section
 
 /-!
 # Time bound for the critical Nash recurrence

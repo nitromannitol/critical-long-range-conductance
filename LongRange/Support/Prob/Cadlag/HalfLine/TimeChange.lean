@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Defs
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Defs
+
+@[expose] public section
 
 /-!
 # Logarithmic distortion of half-line time changes

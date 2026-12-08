@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.BrownianDirichlet.Dynkin
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.Dynkin
+
+@[expose] public section
 
 /-!
 # Discounted Brownian compensation

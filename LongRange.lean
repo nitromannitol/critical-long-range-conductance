@@ -1,119 +1,123 @@
-import LongRange.Model
-import LongRange.Appendix.LatticeSums
-import LongRange.Appendix.Kappa
-import LongRange.Appendix.LatticeCount
-import LongRange.Preliminaries.PathCounting
-import LongRange.Corrector.Cycle
-import LongRange.TwoScale.KernelSums
-import LongRange.Statements
-import LongRange.Calculus.BilinForm
-import LongRange.Calculus.Commutator
-import LongRange.Calculus.Generator
-import LongRange.Calculus.Green
-import LongRange.Calculus.Summability
-import LongRange.Dirichlet.Young
-import LongRange.Corrector.Energy
-import LongRange.Corrector.Summability
-import LongRange.Corrector.Measurable
-import LongRange.Dirichlet.Weights
-import LongRange.TwoScale.Blocks
-import LongRange.Poincare.Inequality
-import LongRange.Dirichlet.Field
-import LongRange.TwoScale.SmoothError
-import LongRange.Corrector.Definition
-import LongRange.Dirichlet.NearestNeighbour
-import LongRange.Dirichlet.Coefficients
-import LongRange.Dirichlet.BoundedDifference
-import LongRange.Dirichlet.McDiarmid
-import LongRange.Corrector.Monotonicity
-import LongRange.TwoScale.Scaling
-import LongRange.TwoScale.BoundaryDefect
-import LongRange.TwoScale.ResidualDefs
-import LongRange.Dirichlet.Hoeffding
-import LongRange.Dirichlet.CoefficientBounds
-import LongRange.TwoScale.EnergyEstimate
-import LongRange.Corrector.MonotonicityLemma
-import LongRange.Dirichlet.ColumnBound
-import LongRange.Dirichlet.RandomDefect
-import LongRange.Dirichlet.Energies
-import LongRange.Calculus.Linearity
-import LongRange.TwoScale.ResidualTaylor
-import LongRange.TwoScale.Approximate
-import LongRange.Dirichlet.LongPart
-import LongRange.Dirichlet.ShortMean
-import LongRange.Dirichlet.ColumnSquares
-import LongRange.TwoScale.Residual
-import LongRange.Dirichlet.ShortDifference
-import LongRange.Continuum.NormCompare
-import LongRange.Continuum.Schauder
-import LongRange.TwoScale.SmoothSplit
-import LongRange.TwoScale.ProductEstimate
-import LongRange.Dirichlet.ShortConcentration
-import LongRange.TwoScale.FluctuationCoeff
-import LongRange.TwoScale.BlockComparison
-import LongRange.Continuum.Extension
-import LongRange.TwoScale.CorrectorPairing
-import LongRange.Continuum.OneDimDomain
-import LongRange.TwoScale.FluctuationFixed
-import LongRange.Continuum.BoundaryLipschitz
-import LongRange.Dirichlet.Proposition
-import LongRange.TwoScale.L2Part
-import LongRange.TwoScale.DualPart
-import LongRange.TwoScale.MinimalScale
-import LongRange.TwoScale.BlockEvent
-import LongRange.TwoScale.Closing
-import LongRange.TwoScale.ScaleNet
-import LongRange.Continuum.BallExtension
-import LongRange.TwoScale.FluctuationModulus
-import LongRange.Continuum.Package
-import LongRange.TwoScale.BlockEstimate
-import LongRange.TwoScale.FluctuationEvent
-import LongRange.TwoScale.MainTheorem
-import LongRange.Walk.Rates
-import LongRange.HeatKernel.UnitWalk
-import LongRange.HeatKernel.OnDiagonal
-import LongRange.HeatKernel.Tent
-import LongRange.Walk.Displacement
-import LongRange.HeatKernel.PropositionA
-import LongRange.HeatKernel.Truncated
-import LongRange.HeatKernel.OffDiagonal
-import LongRange.HeatKernel.Bounds
-import LongRange.Walk.DisplacementTail
-import LongRange.Walk.Marginals
-import LongRange.Walk.Increments
-import LongRange.Walk.CellAverage
-import LongRange.Walk.CellAverageLp
-import LongRange.Walk.Compactness
-import LongRange.Walk.InitialLaw
-import LongRange.Walk.Multiplier
-import LongRange.Walk.BoundaryCells
-import LongRange.Walk.KilledResolvent
-import LongRange.Walk.HomogenizationEvent
-import LongRange.Walk.Pairing
-import LongRange.Walk.ContinuumSemigroup
-import LongRange.Walk.KilledFdd
-import LongRange.Walk.ResolventConvergence
-import LongRange.Walk.KillingRemoval
-import LongRange.Corrector.CorrectorLinearMap
-import LongRange.Corrector.EnergyQuadraticMap
-import LongRange.Corrector.EnergyLowerBound
-import LongRange.Corrector.EnergyLowerBound.Weighted
-import LongRange.Corrector.EnergyLowerBound.Counting
-import LongRange.Scaling.Generator
-import LongRange.Scaling.Dirichlet
-import LongRange.Scaling.Obstruction
-import LongRange.HeatKernel.UniformOnDiagonal
-import LongRange.HeatKernel.UniformPropositionA
-import LongRange.HeatKernel.UniformOffDiagonal
-import LongRange.HeatKernel.UniformDavies
-import LongRange.HeatKernel.Rescaled
-import LongRange.HeatKernel.RescaledKilled
-import LongRange.Model.CriticalDual
-import LongRange.Poincare.CriticalDual
-import LongRange.Dirichlet.SolenoidalEquivalence
-import LongRange.Continuum.Canonical
-import LongRange.TwoScale.CanonicalMain
-import LongRange.Scaling.AnnulusLimit
-import LongRange.Continuum.Weak
-import LongRange.TwoScale.WeakMain
-import LongRange.Scaling.WeakObstruction
+module
+
+public import LongRange.Model
+public import LongRange.Appendix.LatticeSums
+public import LongRange.Appendix.Kappa
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Preliminaries.PathCounting
+public import LongRange.Corrector.Cycle
+public import LongRange.TwoScale.KernelSums
+public import LongRange.Statements
+public import LongRange.Calculus.BilinForm
+public import LongRange.Calculus.Commutator
+public import LongRange.Calculus.Generator
+public import LongRange.Calculus.Green
+public import LongRange.Calculus.Summability
+public import LongRange.Dirichlet.Young
+public import LongRange.Corrector.Energy
+public import LongRange.Corrector.Summability
+public import LongRange.Corrector.Measurable
+public import LongRange.Dirichlet.Weights
+public import LongRange.TwoScale.Blocks
+public import LongRange.Poincare.Inequality
+public import LongRange.Dirichlet.Field
+public import LongRange.TwoScale.SmoothError
+public import LongRange.Corrector.Definition
+public import LongRange.Dirichlet.NearestNeighbour
+public import LongRange.Dirichlet.Coefficients
+public import LongRange.Dirichlet.BoundedDifference
+public import LongRange.Dirichlet.McDiarmid
+public import LongRange.Corrector.Monotonicity
+public import LongRange.TwoScale.Scaling
+public import LongRange.TwoScale.BoundaryDefect
+public import LongRange.TwoScale.ResidualDefs
+public import LongRange.Dirichlet.Hoeffding
+public import LongRange.Dirichlet.CoefficientBounds
+public import LongRange.TwoScale.EnergyEstimate
+public import LongRange.Corrector.MonotonicityLemma
+public import LongRange.Dirichlet.ColumnBound
+public import LongRange.Dirichlet.RandomDefect
+public import LongRange.Dirichlet.Energies
+public import LongRange.Calculus.Linearity
+public import LongRange.TwoScale.ResidualTaylor
+public import LongRange.TwoScale.Approximate
+public import LongRange.Dirichlet.LongPart
+public import LongRange.Dirichlet.ShortMean
+public import LongRange.Dirichlet.ColumnSquares
+public import LongRange.TwoScale.Residual
+public import LongRange.Dirichlet.ShortDifference
+public import LongRange.Continuum.NormCompare
+public import LongRange.Continuum.Schauder
+public import LongRange.TwoScale.SmoothSplit
+public import LongRange.TwoScale.ProductEstimate
+public import LongRange.Dirichlet.ShortConcentration
+public import LongRange.TwoScale.FluctuationCoeff
+public import LongRange.TwoScale.BlockComparison
+public import LongRange.Continuum.Extension
+public import LongRange.TwoScale.CorrectorPairing
+public import LongRange.Continuum.OneDimDomain
+public import LongRange.TwoScale.FluctuationFixed
+public import LongRange.Continuum.BoundaryLipschitz
+public import LongRange.Dirichlet.Proposition
+public import LongRange.TwoScale.L2Part
+public import LongRange.TwoScale.DualPart
+public import LongRange.TwoScale.MinimalScale
+public import LongRange.TwoScale.BlockEvent
+public import LongRange.TwoScale.Closing
+public import LongRange.TwoScale.ScaleNet
+public import LongRange.Continuum.BallExtension
+public import LongRange.TwoScale.FluctuationModulus
+public import LongRange.Continuum.Package
+public import LongRange.TwoScale.BlockEstimate
+public import LongRange.TwoScale.FluctuationEvent
+public import LongRange.TwoScale.MainTheorem
+public import LongRange.Walk.Rates
+public import LongRange.HeatKernel.UnitWalk
+public import LongRange.HeatKernel.OnDiagonal
+public import LongRange.HeatKernel.Tent
+public import LongRange.Walk.Displacement
+public import LongRange.HeatKernel.PropositionA
+public import LongRange.HeatKernel.Truncated
+public import LongRange.HeatKernel.OffDiagonal
+public import LongRange.HeatKernel.Bounds
+public import LongRange.Walk.DisplacementTail
+public import LongRange.Walk.Marginals
+public import LongRange.Walk.Increments
+public import LongRange.Walk.CellAverage
+public import LongRange.Walk.CellAverageLp
+public import LongRange.Walk.Compactness
+public import LongRange.Walk.InitialLaw
+public import LongRange.Walk.Multiplier
+public import LongRange.Walk.BoundaryCells
+public import LongRange.Walk.KilledResolvent
+public import LongRange.Walk.HomogenizationEvent
+public import LongRange.Walk.Pairing
+public import LongRange.Walk.ContinuumSemigroup
+public import LongRange.Walk.KilledFdd
+public import LongRange.Walk.ResolventConvergence
+public import LongRange.Walk.KillingRemoval
+public import LongRange.Corrector.CorrectorLinearMap
+public import LongRange.Corrector.EnergyQuadraticMap
+public import LongRange.Corrector.EnergyLowerBound
+public import LongRange.Corrector.EnergyLowerBound.Weighted
+public import LongRange.Corrector.EnergyLowerBound.Counting
+public import LongRange.Scaling.Generator
+public import LongRange.Scaling.Dirichlet
+public import LongRange.Scaling.Obstruction
+public import LongRange.HeatKernel.UniformOnDiagonal
+public import LongRange.HeatKernel.UniformPropositionA
+public import LongRange.HeatKernel.UniformOffDiagonal
+public import LongRange.HeatKernel.UniformDavies
+public import LongRange.HeatKernel.Rescaled
+public import LongRange.HeatKernel.RescaledKilled
+public import LongRange.Model.CriticalDual
+public import LongRange.Poincare.CriticalDual
+public import LongRange.Dirichlet.SolenoidalEquivalence
+public import LongRange.Continuum.Canonical
+public import LongRange.TwoScale.CanonicalMain
+public import LongRange.Scaling.AnnulusLimit
+public import LongRange.Continuum.Weak
+public import LongRange.TwoScale.WeakMain
+public import LongRange.Scaling.WeakObstruction
+
+@[expose] public section

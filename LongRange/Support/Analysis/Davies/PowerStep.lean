@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.NashDerivative
-import LongRange.Support.Analysis.Davies.Comparison
+module
+
+public import LongRange.Support.Analysis.Davies.NashDerivative
+public import LongRange.Support.Analysis.Davies.Comparison
+
+@[expose] public section
 
 /-!
 # Normalized power sums for the Davies iteration

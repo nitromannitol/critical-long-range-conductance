@@ -1,6 +1,10 @@
-import LongRangeHeat.FddStep
-import LongRangeHeat.WalkMarkov
-import LongRangeHeat.Forcing
+module
+
+public import LongRangeHeat.FddStep
+public import LongRangeHeat.WalkMarkov
+public import LongRangeHeat.Forcing
+
+@[expose] public section
 
 /-!
 # The backward recursion for the finite-dimensional marginals

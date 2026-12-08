@@ -6,9 +6,13 @@ renamed `LatticeProb.Graph.LongRangeKernel.ComplexSequenceSpace`; the real seque
 `ValueSpace`, imported there from `ReflectedGMS.Forms.FullNetworkForm`, is defined here as
 the same `lp` space; the local import is replaced by Mathlib imports; the module and
 declaration docstrings are shortened. Statements and proofs are unchanged. -/
-import Mathlib.Analysis.InnerProductSpace.l2Space
-import Mathlib.Analysis.Normed.Lp.lpHolder
-import Mathlib.Analysis.Complex.OperatorNorm
+module
+
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.Normed.Lp.lpHolder
+public import Mathlib.Analysis.Complex.OperatorNorm
+
+@[expose] public section
 
 /-!
 # Complexification of square-summable sequence operators

@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.HoeffdingSeries.Convergence
+module
+
+public import LongRange.Support.Prob.HoeffdingSeries.Convergence
+
+@[expose] public section
 
 /-!
 # Hoeffding bounds for the infinite sum

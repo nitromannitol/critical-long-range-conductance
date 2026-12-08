@@ -1,5 +1,9 @@
-import LatticeProb.Analysis.Elliptic.Holder
-import Mathlib.Analysis.Normed.Module.Multilinear.Curry
+module
+
+public import LatticeProb.Analysis.Elliptic.Holder
+public import Mathlib.Analysis.Normed.Module.Multilinear.Curry
+
+@[expose] public section
 
 /-!
 # Coordinate bounds for derivative operator norms

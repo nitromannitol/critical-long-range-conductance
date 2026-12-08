@@ -1,7 +1,11 @@
-import LongRangeHeat.FddGaussianChain
-import LongRangeHeat.FddMarginals
-import LongRangeHeat.FddLimit
-import LongRangeHeat.FddWeak
+module
+
+public import LongRangeHeat.FddGaussianChain
+public import LongRangeHeat.FddMarginals
+public import LongRangeHeat.FddLimit
+public import LongRangeHeat.FddWeak
+
+@[expose] public section
 
 /-!
 # The Brownian limit of the finite-dimensional marginals

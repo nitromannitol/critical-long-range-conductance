@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionMeasurable
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionMeasurable
+
+@[expose] public section
 
 /-!
 # Constant extension retaining the terminal value

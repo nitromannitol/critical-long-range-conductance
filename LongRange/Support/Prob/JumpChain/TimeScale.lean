@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.Operator
-import LongRange.Support.Prob.JumpChain.Semigroup
+module
+
+public import LongRange.Support.Prob.JumpChain.Operator
+public import LongRange.Support.Prob.JumpChain.Semigroup
+
+@[expose] public section
 
 /-!
 # Time changes from scaling jump rates

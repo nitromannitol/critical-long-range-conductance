@@ -1,6 +1,10 @@
-import LongRange.Support.Analysis.Elliptic.OneDimDomain
-import LongRange.Support.External.GilbargTrudingerExistence
-import Mathlib.Topology.Piecewise
+module
+
+public import LongRange.Support.Analysis.Elliptic.OneDimDomain
+public import LongRange.Support.External.GilbargTrudingerExistence
+public import Mathlib.Topology.Piecewise
+
+@[expose] public section
 
 /-!
 # Canonical zero-extended classical Dirichlet solutions

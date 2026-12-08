@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Davies.PowerStep
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import LongRange.Support.Analysis.Davies.PowerStep
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 /-!
 # Coordinate and level bounds for finite power sums

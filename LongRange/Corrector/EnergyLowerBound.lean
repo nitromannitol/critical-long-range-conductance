@@ -1,9 +1,13 @@
-import LongRange.Corrector.EnergyLowerBound.Weighted
-import LongRange.Corrector.Measurable
-import LongRange.Corrector.EnergyLowerBound.Counting
-import LongRange.Dirichlet.CoefficientBounds
-import LongRange.Dirichlet.Hoeffding
-import Mathlib.Probability.Moments.Variance
+module
+
+public import LongRange.Corrector.EnergyLowerBound.Weighted
+public import LongRange.Corrector.Measurable
+public import LongRange.Corrector.EnergyLowerBound.Counting
+public import LongRange.Dirichlet.CoefficientBounds
+public import LongRange.Dirichlet.Hoeffding
+public import Mathlib.Probability.Moments.Variance
+
+@[expose] public section
 
 /-!
 # The matching corrector energy lower bound

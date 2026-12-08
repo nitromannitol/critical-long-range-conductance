@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.FiniteStopping
-import LongRange.Support.Prob.Cadlag.HalfLine.AldousHalfLine
-import LongRange.Support.External.BillingsleySkorokhod
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionAsymptotic
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.FiniteStopping
+public import LongRange.Support.Prob.Cadlag.HalfLine.AldousHalfLine
+public import LongRange.Support.External.BillingsleySkorokhod
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionAsymptotic
+
+@[expose] public section
 
 /-!
 # Finite-horizon stopping-increment tightness

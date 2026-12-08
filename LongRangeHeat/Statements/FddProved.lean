@@ -1,5 +1,9 @@
-import LongRangeHeat.FddBrownian
-import LongRangeHeat.FddMarginalsProved
+module
+
+public import LongRangeHeat.FddBrownian
+public import LongRangeHeat.FddMarginalsProved
+
+@[expose] public section
 
 /-!
 # Proposition 4.3: finite-dimensional marginals

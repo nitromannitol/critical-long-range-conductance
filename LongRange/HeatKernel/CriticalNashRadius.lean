@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalNashPreparation
+module
+
+public import LongRange.HeatKernel.CriticalNashPreparation
+
+@[expose] public section
 
 /-!
 # Balancing radius for the critical Nash estimate

@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergWeakStopping
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+module
+
+public import LongRangeHeat.KallenbergWeakStopping
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+
+@[expose] public section
 
 /-!
 # Stopped values in the raw filtration

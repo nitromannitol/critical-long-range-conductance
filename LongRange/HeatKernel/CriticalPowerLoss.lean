@@ -1,6 +1,10 @@
-import LongRange.HeatKernel.CriticalPowerContraction
-import LongRange.HeatKernel.CriticalOperatorSpectral
-import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
+module
+
+public import LongRange.HeatKernel.CriticalPowerContraction
+public import LongRange.HeatKernel.CriticalOperatorSpectral
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
+
+@[expose] public section
 
 /-!
 # Decreasing losses of symmetric contractions

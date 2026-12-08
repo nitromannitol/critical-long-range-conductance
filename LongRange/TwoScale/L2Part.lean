@@ -1,6 +1,10 @@
-import LongRange.TwoScale.SmoothSplit
-import LongRange.TwoScale.SmoothError
-import LongRange.TwoScale.Approximate
+module
+
+public import LongRange.TwoScale.SmoothSplit
+public import LongRange.TwoScale.SmoothError
+public import LongRange.TwoScale.Approximate
+
+@[expose] public section
 
 /-!
 # The bounded part of the residual

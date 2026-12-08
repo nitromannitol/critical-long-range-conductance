@@ -1,6 +1,10 @@
-import LongRange.Model.Conductance
-import LongRange.Support.Prob.HoeffdingSeries.Countable
-import LongRange.Support.Prob.StochasticO
+module
+
+public import LongRange.Model.Conductance
+public import LongRange.Support.Prob.HoeffdingSeries.Countable
+public import LongRange.Support.Prob.StochasticO
+
+@[expose] public section
 
 /-!
 # Hoeffding estimates for conductances

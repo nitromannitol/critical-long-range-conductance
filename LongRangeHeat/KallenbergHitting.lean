@@ -1,4 +1,8 @@
-import LongRangeHeat.KallenbergStoppedValue
+module
+
+public import LongRangeHeat.KallenbergStoppedValue
+
+@[expose] public section
 
 /-!
 # Weakly optional oscillation times

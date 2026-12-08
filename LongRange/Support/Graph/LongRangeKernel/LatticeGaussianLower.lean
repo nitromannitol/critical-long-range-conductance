@@ -1,10 +1,14 @@
-import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
-import LongRange.Support.Walk.SRWMultinomial
-import LongRange.Support.Walk.BinomialLower
-import LatticeProb.Walk.LocalLimitTheorem.LocalCLTWindow
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
-import LatticeProb.Walk.SimpleRandomWalkKernels.RangeBox
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.LatticeDistance
+public import LongRange.Support.Walk.SRWMultinomial
+public import LongRange.Support.Walk.BinomialLower
+public import LatticeProb.Walk.LocalLimitTheorem.LocalCLTWindow
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
+public import LatticeProb.Walk.SimpleRandomWalkKernels.RangeBox
+
+@[expose] public section
 
 /-!
 # Lower bounds for the lattice heat kernel

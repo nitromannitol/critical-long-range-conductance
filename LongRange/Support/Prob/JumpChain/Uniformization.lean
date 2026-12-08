@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.Rates
-import Mathlib.Probability.Kernel.Composition.Comp
-import Mathlib.Probability.Distributions.Poisson.Basic
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+module
+
+public import LongRange.Support.Prob.JumpChain.Rates
+public import Mathlib.Probability.Kernel.Composition.Comp
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+
+@[expose] public section
 
 /-!
 # Poisson mixtures of discrete transition kernels

@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalAverageL1
-import LongRange.HeatKernel.CriticalLatticePseudoPoincare
+module
+
+public import LongRange.HeatKernel.CriticalAverageL1
+public import LongRange.HeatKernel.CriticalLatticePseudoPoincare
+
+@[expose] public section
 
 /-!
 # Absolute-sum bounds for lattice averages

@@ -1,5 +1,9 @@
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianTaylorRemainder
-import LatticeProb.Lattice.Euclidean.Lattice
+module
+
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianTaylorRemainder
+public import LatticeProb.Lattice.Euclidean.Lattice
+
+@[expose] public section
 
 /-!
 # Taylor bounds with a Hölder continuous Hessian

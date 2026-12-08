@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.HoeffdingSeries.Finite
-import Mathlib.Probability.BorelCantelli
-import Mathlib.Probability.Martingale.Convergence
+module
+
+public import LongRange.Support.Prob.HoeffdingSeries.Finite
+public import Mathlib.Probability.BorelCantelli
+public import Mathlib.Probability.Martingale.Convergence
+
+@[expose] public section
 
 /-!
 # Convergence of independent series with square-summable weights

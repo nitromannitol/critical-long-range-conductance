@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.KappaPositivity
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.KappaPositivity
+
+@[expose] public section
 
 /-! # Independent KernelSummability vocabulary. -/
 

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpUniformization
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpUniformization
+
+@[expose] public section
 
 /-! # Independent WeightedGraph vocabulary. -/
 

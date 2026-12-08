@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Semigroup.SymmetricKernel
-import LongRange.Support.Prob.JumpChain.Duhamel
+module
+
+public import LongRange.Support.Analysis.Semigroup.SymmetricKernel
+public import LongRange.Support.Prob.JumpChain.Duhamel
+
+@[expose] public section
 
 /-!
 # The transition probabilities of a bounded-rate chain as a real kernel

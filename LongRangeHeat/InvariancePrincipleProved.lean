@@ -1,5 +1,9 @@
-import LongRangeHeat.InvariancePrinciple
-import LongRangeHeat.Statements.HeatKernelBoundsProved
+module
+
+public import LongRangeHeat.InvariancePrinciple
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+
+@[expose] public section
 
 /-!
 # Annealed invariance from the heat-kernel bounds

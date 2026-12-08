@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalKernelPoincare
-import LongRange.HeatKernel.CriticalLatticeAverageL1
+module
+
+public import LongRange.HeatKernel.CriticalKernelPoincare
+public import LongRange.HeatKernel.CriticalLatticeAverageL1
+
+@[expose] public section
 
 /-!
 # Two-term estimate for the critical Nash inequality

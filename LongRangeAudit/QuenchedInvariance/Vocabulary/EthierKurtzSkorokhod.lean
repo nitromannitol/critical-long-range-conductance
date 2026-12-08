@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EthierKurtzTrotterKato
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EthierKurtzTrotterKato
+
+@[expose] public section
 
 /-! # Independent EthierKurtzSkorokhod vocabulary. -/
 

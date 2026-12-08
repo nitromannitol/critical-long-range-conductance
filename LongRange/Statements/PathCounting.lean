@@ -1,4 +1,8 @@
-import LongRange.Preliminaries.PathCounting
+module
+
+public import LongRange.Preliminaries.PathCounting
+
+@[expose] public section
 
 /-!
 # path counting

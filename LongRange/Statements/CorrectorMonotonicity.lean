@@ -1,4 +1,8 @@
-import LongRange.Corrector.MonotonicityLemma
+module
+
+public import LongRange.Corrector.MonotonicityLemma
+
+@[expose] public section
 
 /-!
 # monotonicity of the corrector energy

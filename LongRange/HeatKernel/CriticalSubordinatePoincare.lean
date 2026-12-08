@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalLatticePseudoPoincare
-import LongRange.HeatKernel.CriticalEnergyReal
+module
+
+public import LongRange.HeatKernel.CriticalLatticePseudoPoincare
+public import LongRange.HeatKernel.CriticalEnergyReal
+
+@[expose] public section
 
 /-!
 # Pseudo-Poincaré bounds for subordinated kernels

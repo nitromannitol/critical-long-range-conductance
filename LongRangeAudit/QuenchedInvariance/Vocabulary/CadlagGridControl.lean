@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagGridOscillation
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CadlagGridOscillation
+
+@[expose] public section
 
 /-! # Independent CadlagGridControl vocabulary. -/
 

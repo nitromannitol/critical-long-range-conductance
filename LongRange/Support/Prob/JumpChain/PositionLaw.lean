@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.JumpChain.RingCount
-import LongRange.Support.Prob.JumpChain.StateChain
-import LongRange.Support.Prob.JumpChain.Marginal
-import LongRange.Support.Prob.JumpChain.Semigroup
-import LongRange.Support.Prob.JumpChain.Embedded
+module
+
+public import LongRange.Support.Prob.JumpChain.RingCount
+public import LongRange.Support.Prob.JumpChain.StateChain
+public import LongRange.Support.Prob.JumpChain.Marginal
+public import LongRange.Support.Prob.JumpChain.Semigroup
+public import LongRange.Support.Prob.JumpChain.Embedded
+
+@[expose] public section
 
 /-!
 # The one-time law of the constructed chain

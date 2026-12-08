@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Metric
-import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Mathlib.Topology.Sequences
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Metric
+public import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-!
 # Borel measurability of half-line path evaluations

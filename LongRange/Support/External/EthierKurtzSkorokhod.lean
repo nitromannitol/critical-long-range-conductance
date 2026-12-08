@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Laws
+
+@[expose] public section
 
 /-!
 # Ethier–Kurtz: weak convergence and relative compactness in `D_E[0,∞)`

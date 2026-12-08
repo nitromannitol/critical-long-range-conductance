@@ -1,5 +1,9 @@
-import LongRangeHeat.Aldous
-import LongRangeHeat.Statements.HeatKernelBoundsProved
+module
+
+public import LongRangeHeat.Aldous
+public import LongRangeHeat.Statements.HeatKernelBoundsProved
+
+@[expose] public section
 
 /-!
 # Proposition 4.2: Aldous' criterion

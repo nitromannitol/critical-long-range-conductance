@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.Position
-import LongRange.Support.Prob.JumpChain.Uniformization
+module
+
+public import LongRange.Support.Prob.JumpChain.Position
+public import LongRange.Support.Prob.JumpChain.Uniformization
+
+@[expose] public section
 
 /-!
 # Clock-zero events for the constructed position process

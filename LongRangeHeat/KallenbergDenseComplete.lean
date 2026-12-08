@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergCompleteConvergence
-import LongRangeHeat.KallenbergDenseFdd
+module
+
+public import LongRangeHeat.KallenbergCompleteConvergence
+public import LongRangeHeat.KallenbergDenseFdd
+
+@[expose] public section
 
 /-!
 # Dense-time convergence on complete state spaces

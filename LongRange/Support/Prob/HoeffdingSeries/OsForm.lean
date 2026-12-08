@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.HoeffdingSeries.Tail
-import LongRange.Support.Prob.StochasticO
+module
+
+public import LongRange.Support.Prob.HoeffdingSeries.Tail
+public import LongRange.Support.Prob.StochasticO
+
+@[expose] public section
 
 /-!
 # Infinite Hoeffding inequality in stochastic O₂ notation

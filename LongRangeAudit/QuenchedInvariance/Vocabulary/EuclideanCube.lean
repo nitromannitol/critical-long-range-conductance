@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanLattice
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.EuclideanLattice
+
+@[expose] public section
 
 /-! # Independent EuclideanCube vocabulary. -/
 

@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Restriction
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Restriction
+
+@[expose] public section
 
 /-!
 # Uniform convergence at continuous paths

@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalSubordinationVolumeTail
+module
+
+public import LongRange.HeatKernel.CriticalSubordinationVolumeTail
+
+@[expose] public section
 
 /-!
 # Small-scale bounds for quadratic subordination

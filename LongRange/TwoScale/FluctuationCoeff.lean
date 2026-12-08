@@ -1,8 +1,12 @@
-import LongRange.TwoScale.ResidualDefs
-import LongRange.Dirichlet.Weights
-import LongRange.Calculus.Summability
-import LongRange.Support.Analysis.TaylorHolder
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import LongRange.TwoScale.ResidualDefs
+public import LongRange.Dirichlet.Weights
+public import LongRange.Calculus.Summability
+public import LongRange.Support.Analysis.TaylorHolder
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-!
 # Coefficients of the smooth fluctuation

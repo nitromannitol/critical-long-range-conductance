@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.KilledKernel
-import LongRange.Support.Prob.BrownianDirichlet.Subinvariance
-import Mathlib.Probability.Moments.Variance
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.KilledKernel
+public import LongRange.Support.Prob.BrownianDirichlet.Subinvariance
+public import Mathlib.Probability.Moments.Variance
+
+@[expose] public section
 
 /-!
 # Square contraction for killed Brownian evaluation

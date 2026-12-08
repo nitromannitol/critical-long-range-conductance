@@ -1,8 +1,12 @@
-import LongRangeHeat.Energy
-import LongRangeHeat.LatticeSemigroup
-import LongRangeHeat.GaussianTails
-import LongRangeHeat.SampledForcing
-import LongRangeHeat.MeanOperator
+module
+
+public import LongRangeHeat.Energy
+public import LongRangeHeat.LatticeSemigroup
+public import LongRangeHeat.GaussianTails
+public import LongRangeHeat.SampledForcing
+public import LongRangeHeat.MeanOperator
+
+@[expose] public section
 
 /-!
 # Bounds for the heat-equation homogenization estimate

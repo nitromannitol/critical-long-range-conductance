@@ -1,5 +1,9 @@
-import LongRange.Continuum.Canonical
-import LongRange.TwoScale.MainTheorem
+module
+
+public import LongRange.Continuum.Canonical
+public import LongRange.TwoScale.MainTheorem
+
+@[expose] public section
 
 /-!
 # Quantitative homogenization with a produced classical continuum solution

@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Restriction
-import LongRange.Support.Prob.Cadlag.Measurable
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Restriction
+public import LongRange.Support.Prob.Cadlag.Measurable
+
+@[expose] public section
 
 /-!
 # Borel measurability of finite restriction

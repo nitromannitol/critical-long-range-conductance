@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.Position
-import Mathlib.Probability.Independence.Process.Basic
+module
+
+public import LongRange.Support.Prob.JumpChain.Position
+public import Mathlib.Probability.Independence.Process.Basic
+
+@[expose] public section
 
 /-!
 # Finite-dimensional laws of the embedded state chain

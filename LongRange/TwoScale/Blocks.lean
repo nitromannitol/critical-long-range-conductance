@@ -1,4 +1,8 @@
-import LongRange.Appendix.Kappa
+module
+
+public import LongRange.Appendix.Kappa
+
+@[expose] public section
 
 /-!
 # Logarithmic blocks and centred enlarged cubes

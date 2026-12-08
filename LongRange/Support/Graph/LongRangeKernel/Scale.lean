@@ -1,4 +1,8 @@
-import LatticeProb.Prob.RegularVariation
+module
+
+public import LatticeProb.Prob.RegularVariation
+
+@[expose] public section
 
 /-!
 # Scale and asymptotic inverse conventions

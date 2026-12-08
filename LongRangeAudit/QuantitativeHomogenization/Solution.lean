@@ -1,4 +1,8 @@
-import LongRangeAudit.QuantitativeHomogenization.SolutionBridge
+module
+
+public import LongRangeAudit.QuantitativeHomogenization.SolutionBridge
+
+@[expose] public section
 
 /-! The full weak-source estimate, proved using the public provider and explicit equivalences. -/
 

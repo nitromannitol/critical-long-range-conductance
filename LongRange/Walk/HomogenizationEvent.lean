@@ -1,4 +1,8 @@
-import LongRange.TwoScale.MainTheorem
+module
+
+public import LongRange.TwoScale.MainTheorem
+
+@[expose] public section
 
 /-!
 # Almost sure homogenization events

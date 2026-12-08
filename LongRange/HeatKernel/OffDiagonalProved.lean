@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.UniformOffDiagonal
+module
+
+public import LongRange.HeatKernel.UniformOffDiagonal
+
+@[expose] public section
 
 /-!
 # Uniform off-diagonal heat-kernel bound

@@ -1,6 +1,10 @@
-import LongRange.Poincare.SingleScale
-import LongRange.Appendix.Kappa
-import Mathlib.Algebra.Order.Archimedean.Basic
+module
+
+public import LongRange.Poincare.SingleScale
+public import LongRange.Appendix.Kappa
+public import Mathlib.Algebra.Order.Archimedean.Basic
+
+@[expose] public section
 
 /-!
 # Summing disjoint shells and counting scales

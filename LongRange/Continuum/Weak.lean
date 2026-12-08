@@ -1,7 +1,11 @@
-import LongRange.Continuum.Canonical
-import LongRange.Continuum.Package
-import LongRange.Support.Analysis.Elliptic.ClassicalWeakGraph
-import LatticeProb.Analysis.Elliptic.WeakDirichletAlgebra
+module
+
+public import LongRange.Continuum.Canonical
+public import LongRange.Continuum.Package
+public import LongRange.Support.Analysis.Elliptic.ClassicalWeakGraph
+public import LatticeProb.Analysis.Elliptic.WeakDirichletAlgebra
+
+@[expose] public section
 
 /-!
 # Weak continuum solutions from the classical extension

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.RegularVariation
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.RegularVariation
+
+@[expose] public section
 
 /-! # Independent LongRangeScale vocabulary. -/
 

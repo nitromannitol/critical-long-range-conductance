@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.HoeffdingSeries.OsForm
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
+module
+
+public import LongRange.Support.Prob.HoeffdingSeries.OsForm
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
+
+@[expose] public section
 
 /-!
 # Hoeffding bounds for absolutely summable countable families

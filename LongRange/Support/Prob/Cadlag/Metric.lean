@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.Basic
+module
+
+public import LongRange.Support.Prob.Cadlag.Basic
+
+@[expose] public section
 
 /-!
 # Skorokhod's J1 metric

@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Discrepancy
+
+@[expose] public section
 
 /-!
 # Lower bounds for integrated discrepancy

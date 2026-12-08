@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergHitEstimate
-import LongRangeHeat.KallenbergHolder
+module
+
+public import LongRangeHeat.KallenbergHitEstimate
+public import LongRangeHeat.KallenbergHolder
+
+@[expose] public section
 
 /-!
 # Number of path oscillations

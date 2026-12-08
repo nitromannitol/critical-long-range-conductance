@@ -1,6 +1,10 @@
-import LongRange.Corrector.Cycle
-import LongRange.Appendix.LatticeCount
-import LongRange.Calculus.Green
+module
+
+public import LongRange.Corrector.Cycle
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Calculus.Green
+
+@[expose] public section
 
 /-!
 # Absolute convergence of comparison-field coefficients

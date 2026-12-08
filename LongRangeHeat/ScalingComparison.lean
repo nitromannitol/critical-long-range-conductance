@@ -1,7 +1,11 @@
-import LongRangeHeat.ScalingNorm
-import LongRangeHeat.Scaling
-import LongRangeHeat.Forcing
-import LongRangeHeat.Sampling
+module
+
+public import LongRangeHeat.ScalingNorm
+public import LongRangeHeat.Scaling
+public import LongRangeHeat.Forcing
+public import LongRangeHeat.Sampling
+
+@[expose] public section
 
 /-!
 # Comparison of heat errors under scaling

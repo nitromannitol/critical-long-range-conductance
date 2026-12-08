@@ -1,6 +1,10 @@
-import LongRangeHeat.Annealed
-import LongRange.Support.Prob.Cadlag.HalfLine.Separable
-import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+module
+
+public import LongRangeHeat.Annealed
+public import LongRange.Support.Prob.Cadlag.HalfLine.Separable
+public import LongRange.Support.Prob.Cadlag.HalfLine.RestrictionTight
+
+@[expose] public section
 
 /-!
 # Space and time changes of paths

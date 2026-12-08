@@ -1,4 +1,8 @@
-import LongRange.Support.Prob.McDiarmidIndep
+module
+
+public import LongRange.Support.Prob.McDiarmidIndep
+
+@[expose] public section
 
 /-!
 # McDiarmid inequality

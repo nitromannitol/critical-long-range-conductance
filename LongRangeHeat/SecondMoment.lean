@@ -1,5 +1,9 @@
-import LongRangeHeat.Defs
-import LongRange.Appendix.Kappa
+module
+
+public import LongRangeHeat.Defs
+public import LongRange.Appendix.Kappa
+
+@[expose] public section
 
 /-!
 # The second moment of the short jumps and the lattice sums of the kernel

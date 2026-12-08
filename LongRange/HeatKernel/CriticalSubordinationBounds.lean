@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.CriticalSubordination
+module
+
+public import LongRange.HeatKernel.CriticalSubordination
+
+@[expose] public section
 
 /-!
 # Bounds for quadratic-scale subordination

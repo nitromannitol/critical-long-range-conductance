@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.BrownianDirichlet.Representation
-import LongRange.Support.Prob.BrownianDirichlet.KilledResolvent
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.Representation
+public import LongRange.Support.Prob.BrownianDirichlet.KilledResolvent
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-!
 # Identification of the killed Brownian resolvent

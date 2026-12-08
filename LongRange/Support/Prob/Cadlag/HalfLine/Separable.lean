@@ -1,8 +1,12 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Metric
-import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
-import LongRange.Support.Prob.Cadlag.HalfLine.Evaluation
-import Mathlib.Topology.MetricSpace.Lipschitz
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Metric
+public import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
+public import LongRange.Support.Prob.Cadlag.HalfLine.Evaluation
+public import Mathlib.Topology.MetricSpace.Lipschitz
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # Grid approximation, separability, and coordinate measurability

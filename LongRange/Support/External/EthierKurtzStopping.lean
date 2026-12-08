@@ -1,4 +1,8 @@
-import LongRange.Support.External.EthierKurtzSkorokhod
+module
+
+public import LongRange.Support.External.EthierKurtzSkorokhod
+
+@[expose] public section
 
 /-!
 # Stopping-time compactness criterion of Ethier–Kurtz

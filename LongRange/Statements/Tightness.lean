@@ -1,4 +1,8 @@
-import LongRange.Walk.Tightness
+module
+
+public import LongRange.Walk.Tightness
+
+@[expose] public section
 
 /-!
 # tightness of the rescaled walks

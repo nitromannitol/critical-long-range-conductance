@@ -1,4 +1,8 @@
-import LongRange.Support.Analysis.Semigroup.HeatKernelSplit
+module
+
+public import LongRange.Support.Analysis.Semigroup.HeatKernelSplit
+
+@[expose] public section
 
 /-!
 # The quadratic form of the transition semigroup

@@ -1,5 +1,9 @@
-import LongRangeHeat.MainTheorem
-import LongRangeHeat.ScalingGaussian
+module
+
+public import LongRangeHeat.MainTheorem
+public import LongRangeHeat.ScalingGaussian
+
+@[expose] public section
 
 /-!
 # Nonvanishing of the heat-flow derivative

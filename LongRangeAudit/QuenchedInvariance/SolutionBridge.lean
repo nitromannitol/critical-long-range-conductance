@@ -1,5 +1,9 @@
-import LongRangeAudit.QuenchedInvariance.SolutionBasic
-import LongRange.Walk.InvariancePrinciple
+module
+
+public import LongRangeAudit.QuenchedInvariance.SolutionBasic
+public import LongRange.Walk.InvariancePrinciple
+
+@[expose] public section
 
 /-! # Identification of the independent QIP vocabulary with the proved providers. -/
 

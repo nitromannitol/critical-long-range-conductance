@@ -1,6 +1,10 @@
-import LongRange.Calculus.Summability
-import LongRange.Model.Corrector
-import LongRange.Corrector.Support
+module
+
+public import LongRange.Calculus.Summability
+public import LongRange.Model.Corrector
+public import LongRange.Corrector.Support
+
+@[expose] public section
 
 /-!
 # Linearity of the rescaled generator

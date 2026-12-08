@@ -1,4 +1,8 @@
-import LongRange.Corrector.EnergyLowerBound
+module
+
+public import LongRange.Corrector.EnergyLowerBound
+
+@[expose] public section
 
 /-!
 # Positive source-edge variance gives the matching expected corrector energy lower bound.

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.Conductance
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.Conductance
+
+@[expose] public section
 
 /-! # Independent KappaPositivity vocabulary. -/
 

@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.InitialLaw
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.InitialLaw
+
+@[expose] public section
 
 /-! # Independent WalkEmbed vocabulary. -/
 

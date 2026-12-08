@@ -1,6 +1,10 @@
-import LongRange.Support.Prob.Cadlag.Metric
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-import Mathlib.Topology.MetricSpace.HausdorffDistance
+module
+
+public import LongRange.Support.Prob.Cadlag.Metric
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+
+@[expose] public section
 
 /-!
 # The Borel measurable space of càdlàg paths

@@ -1,5 +1,9 @@
-import LongRange.Poincare.Support
-import LongRange.Calculus.BilinForm
+module
+
+public import LongRange.Poincare.Support
+public import LongRange.Calculus.BilinForm
+
+@[expose] public section
 
 /-!
 # Summability of the critical energy

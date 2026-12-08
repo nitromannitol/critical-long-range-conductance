@@ -1,10 +1,14 @@
-import LongRangeHeat.Defs
-import LongRange.Walk.Rates
-import LongRange.Support.Prob.JumpChain.Operator
-import LongRange.Support.Prob.JumpChain.OperatorExponential
-import LongRange.Support.Prob.JumpChain.Duhamel
-import LongRange.Support.Prob.JumpChain.Semigroup
-import LongRange.Support.Analysis.KernelPowerBridge
+module
+
+public import LongRangeHeat.Defs
+public import LongRange.Walk.Rates
+public import LongRange.Support.Prob.JumpChain.Operator
+public import LongRange.Support.Prob.JumpChain.OperatorExponential
+public import LongRange.Support.Prob.JumpChain.Duhamel
+public import LongRange.Support.Prob.JumpChain.Semigroup
+public import LongRange.Support.Analysis.KernelPowerBridge
+
+@[expose] public section
 
 /-!
 # The transition kernel of the walk: symmetry and the Chapman–Kolmogorov identity

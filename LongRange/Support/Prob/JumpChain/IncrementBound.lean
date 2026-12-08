@@ -1,5 +1,9 @@
-import LongRange.Support.Prob.JumpChain.MarkovProperty
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+module
+
+public import LongRange.Support.Prob.JumpChain.MarkovProperty
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+
+@[expose] public section
 
 /-!
 # Bounded increments from displacement tails

@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.BrownianDirichlet.LocalizedStopping
-import LongRange.Support.Prob.BrownianDirichlet.Exhaustion
-import LongRange.Support.Prob.BrownianDirichlet.Extensions
-import Mathlib.Topology.TietzeExtension
+module
+
+public import LongRange.Support.Prob.BrownianDirichlet.LocalizedStopping
+public import LongRange.Support.Prob.BrownianDirichlet.Exhaustion
+public import LongRange.Support.Prob.BrownianDirichlet.Extensions
+public import Mathlib.Topology.TietzeExtension
+
+@[expose] public section
 
 /-!
 # Discounted stopping on the outer ball

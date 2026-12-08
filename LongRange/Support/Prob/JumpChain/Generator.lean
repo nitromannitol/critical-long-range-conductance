@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.JumpChain.Rates
-import Mathlib.Analysis.Normed.Group.InfiniteSum
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
+module
+
+public import LongRange.Support.Prob.JumpChain.Rates
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # The bounded-rate generator and the discrete transition operator

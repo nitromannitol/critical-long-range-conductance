@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Normed.Operator.Basic
-import Mathlib.Topology.Instances.NNReal.Lemmas
+module
+
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Topology.Instances.NNReal.Lemmas
+
+@[expose] public section
 
 /-!
 # Strongly continuous contraction semigroups and varying-space approximation

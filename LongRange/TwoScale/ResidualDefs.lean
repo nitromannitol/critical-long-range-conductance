@@ -1,6 +1,10 @@
-import LongRange.TwoScale.SmoothError
-import LongRange.TwoScale.BoundaryDefect
-import LongRange.Model.Corrector
+module
+
+public import LongRange.TwoScale.SmoothError
+public import LongRange.TwoScale.BoundaryDefect
+public import LongRange.Model.Corrector
+
+@[expose] public section
 
 /-!
 # The objects of the two-scale expansion (main proof, Steps 1–2)

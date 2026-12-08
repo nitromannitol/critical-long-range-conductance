@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergFiniteHorizon
-import LongRangeHeat.KallenbergCompactContainment
+module
+
+public import LongRangeHeat.KallenbergFiniteHorizon
+public import LongRangeHeat.KallenbergCompactContainment
+
+@[expose] public section
 
 /-!
 # Totally bounded sets of paths

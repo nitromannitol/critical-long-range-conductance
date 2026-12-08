@@ -1,5 +1,9 @@
-import LongRangeHeat.UnscaledLimit
-import LongRangeHeat.Statements.InvariancePrincipleKallenberg
+module
+
+public import LongRangeHeat.UnscaledLimit
+public import LongRangeHeat.Statements.InvariancePrincipleKallenberg
+
+@[expose] public section
 
 /-!
 # The unscaled annealed invariance principle through the Kallenberg–Aldous criterion

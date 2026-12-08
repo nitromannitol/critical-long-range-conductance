@@ -1,5 +1,9 @@
-import LongRangeHeat.Continuum
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import LongRangeHeat.Continuum
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-!
 # Large-time Gaussian bound

@@ -1,7 +1,11 @@
-import LongRangeHeat.Statements.InvariancePrinciple
-import LongRangeHeat.ScaledUnitLaw
-import LongRangeHeat.ScalingWeakConvergence
-import LongRangeHeat.NormalizationScaling
+module
+
+public import LongRangeHeat.Statements.InvariancePrinciple
+public import LongRangeHeat.ScaledUnitLaw
+public import LongRangeHeat.ScalingWeakConvergence
+public import LongRangeHeat.NormalizationScaling
+
+@[expose] public section
 
 /-!
 # The unscaled annealed limit

@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordination
-import Mathlib.NumberTheory.Harmonic.Bounds
+module
+
+public import LongRange.HeatKernel.CriticalSubordination
+public import Mathlib.NumberTheory.Harmonic.Bounds
+
+@[expose] public section
 
 /-!
 # Logarithmic mass of the quadratic subordination

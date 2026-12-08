@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalPowerEnergy
-import Mathlib.Algebra.Order.Chebyshev
+module
+
+public import LongRange.HeatKernel.CriticalPowerEnergy
+public import Mathlib.Algebra.Order.Chebyshev
+
+@[expose] public section
 
 /-!
 # Averaging over finite sets

@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergCadlagLimit
-import LongRangeHeat.KallenbergFiniteHorizon
+module
+
+public import LongRangeHeat.KallenbergCadlagLimit
+public import LongRangeHeat.KallenbergFiniteHorizon
+
+@[expose] public section
 
 /-!
 # Uniform convergence and the half-line Skorokhod metric

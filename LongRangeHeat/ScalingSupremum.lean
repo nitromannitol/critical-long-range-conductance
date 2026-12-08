@@ -1,5 +1,9 @@
-import LongRangeHeat.ScalingComparison
-import LongRangeHeat.MainTheorem
+module
+
+public import LongRangeHeat.ScalingComparison
+public import LongRangeHeat.MainTheorem
+
+@[expose] public section
 
 /-!
 # Supremum bounds for scaled heat errors

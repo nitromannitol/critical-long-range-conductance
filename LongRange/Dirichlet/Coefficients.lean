@@ -1,4 +1,8 @@
-import LongRange.Dirichlet.Field
+module
+
+public import LongRange.Dirichlet.Field
+
+@[expose] public section
 
 /-!
 # Coefficients of the flux defect

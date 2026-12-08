@@ -1,7 +1,11 @@
-import LongRange.Support.Prob.Cadlag.HalfLine.Paths
-import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
-import LongRange.Support.Prob.Cadlag.HalfLine.Metric
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+module
+
+public import LongRange.Support.Prob.Cadlag.HalfLine.Paths
+public import LongRange.Support.Prob.Cadlag.HalfLine.Convergence
+public import LongRange.Support.Prob.Cadlag.HalfLine.Metric
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Continuity under time changes

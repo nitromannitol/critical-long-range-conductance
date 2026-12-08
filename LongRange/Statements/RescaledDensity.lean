@@ -1,4 +1,8 @@
-import LongRange.HeatKernel.RescaledKilled
+module
+
+public import LongRange.HeatKernel.RescaledKilled
+
+@[expose] public section
 
 /-!
 # The full physical-volume density of the actual rescaled walk

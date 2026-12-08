@@ -1,5 +1,9 @@
-import LongRangeHeat.KallenbergAnnealed
-import LongRangeHeat.KallenbergCriterion
+module
+
+public import LongRangeHeat.KallenbergAnnealed
+public import LongRangeHeat.KallenbergCriterion
+
+@[expose] public section
 
 /-!
 # Annealed invariance principle

@@ -1,5 +1,9 @@
-import LatticeProb.Prob.BrownianPathLaws.BrownianPredictableTaylor
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+module
+
+public import LatticeProb.Prob.BrownianPathLaws.BrownianPredictableTaylor
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+
+@[expose] public section
 
 /-!
 # Predictable Brownian Hessian trace

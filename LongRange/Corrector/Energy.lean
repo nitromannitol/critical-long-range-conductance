@@ -1,4 +1,8 @@
-import LongRange.Corrector.Existence
+module
+
+public import LongRange.Corrector.Existence
+
+@[expose] public section
 
 /-!
 # The value of the corrector variational problem at an attained minimum

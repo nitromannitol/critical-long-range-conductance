@@ -1,5 +1,9 @@
-import LongRangeHeat.Statements.HeatKernelBoundsOfDavies
-import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+module
+
+public import LongRangeHeat.Statements.HeatKernelBoundsOfDavies
+public import LongRange.Support.External.ChenKimKumagaiWangDaviesProof
+
+@[expose] public section
 
 /-!
 # Proposition 4.1 without cited hypotheses

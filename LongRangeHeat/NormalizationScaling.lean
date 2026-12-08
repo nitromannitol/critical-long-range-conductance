@@ -1,4 +1,8 @@
-import LongRangeHeat.UnscaledInvariance
+module
+
+public import LongRangeHeat.UnscaledInvariance
+
+@[expose] public section
 
 /-!
 # Scaling coefficients for the unscaled walk

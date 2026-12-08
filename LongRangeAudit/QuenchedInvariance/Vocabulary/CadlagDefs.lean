@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpPosition
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.JumpPosition
+
+@[expose] public section
 
 /-! # Independent CadlagDefs vocabulary. -/
 

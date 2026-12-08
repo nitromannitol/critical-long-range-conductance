@@ -1,7 +1,11 @@
-import LongRange.Support.Analysis.Elliptic.OneDimExtension
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.Calculus.Deriv.Support
-import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+module
+
+public import LongRange.Support.Analysis.Elliptic.OneDimExtension
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.Calculus.Deriv.Support
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+
+@[expose] public section
 
 /-!
 # Smooth cutoffs for one-dimensional extensions

@@ -1,5 +1,9 @@
-import LongRange.Support.Graph.LongRangeKernel.Lattice
-import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+module
+
+public import LongRange.Support.Graph.LongRangeKernel.Lattice
+public import LatticeProb.Walk.SimpleRandomWalkKernels.SRW
+
+@[expose] public section
 
 /-!
 # Heat density of the reference lattice

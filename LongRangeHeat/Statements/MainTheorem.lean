@@ -1,4 +1,8 @@
-import LongRangeHeat.MainTheorem
+module
+
+public import LongRangeHeat.MainTheorem
+
+@[expose] public section
 
 /-!
 # Quantitative homogenization of the heat equation

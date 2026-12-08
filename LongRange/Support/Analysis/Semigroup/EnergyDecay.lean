@@ -1,5 +1,9 @@
-import LongRange.Support.Analysis.Semigroup.HeatForm
-import LongRange.Support.Analysis.Semigroup.LogConvex
+module
+
+public import LongRange.Support.Analysis.Semigroup.HeatForm
+public import LongRange.Support.Analysis.Semigroup.LogConvex
+
+@[expose] public section
 
 /-!
 # Exponential lower bound for the semigroup quadratic form

@@ -1,6 +1,10 @@
-import LongRange.TwoScale.KernelSums
-import LongRange.Appendix.LatticeCount
-import LongRange.Model.Energy
+module
+
+public import LongRange.TwoScale.KernelSums
+public import LongRange.Appendix.LatticeCount
+public import LongRange.Model.Energy
+
+@[expose] public section
 
 /-!
 # Boundary defect of the zero extension

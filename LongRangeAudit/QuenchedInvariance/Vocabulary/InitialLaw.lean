@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.CellAverage
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.CellAverage
+
+@[expose] public section
 
 /-! # Independent InitialLaw vocabulary. -/
 

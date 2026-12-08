@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.Topology.Order.LiminfLimsup
-import Mathlib.Topology.Order.LeftRight
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.ContinuousMap.Compact
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.Topology.Order.LiminfLimsup
+public import Mathlib.Topology.Order.LeftRight
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Càdlàg paths on a compact time interval

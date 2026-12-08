@@ -1,7 +1,11 @@
-import LongRange.Walk.Increments
-import LongRange.Walk.Marginals
-import LongRange.Support.Prob.Cadlag.HalfLine.ChainPathLaw
-import LongRange.Support.External.EthierKurtzSkorokhod
+module
+
+public import LongRange.Walk.Increments
+public import LongRange.Walk.Marginals
+public import LongRange.Support.Prob.Cadlag.HalfLine.ChainPathLaw
+public import LongRange.Support.External.EthierKurtzSkorokhod
+
+@[expose] public section
 
 /-!
 # Relative compactness of rescaled walk laws

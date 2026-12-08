@@ -1,5 +1,9 @@
-import LongRangeHeat.PathConvergence
-import LongRangeHeat.PathScaling
+module
+
+public import LongRangeHeat.PathConvergence
+public import LongRangeHeat.PathScaling
+
+@[expose] public section
 
 /-!
 # Convergence under space and time scaling

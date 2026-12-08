@@ -1,4 +1,8 @@
-import LongRangeHeat.Dirichlet
+module
+
+public import LongRangeHeat.Dirichlet
+
+@[expose] public section
 
 /-!
 # Lemma 2.1: properties of the Dirichlet form

@@ -1,5 +1,9 @@
-import LongRange.HeatKernel.CriticalSubordinateProfile
-import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+module
+
+public import LongRange.HeatKernel.CriticalSubordinateProfile
+public import LongRange.Support.Graph.LongRangeKernel.LatticeVolume
+
+@[expose] public section
 
 /-!
 # Subordinate kernel and lattice ball volume

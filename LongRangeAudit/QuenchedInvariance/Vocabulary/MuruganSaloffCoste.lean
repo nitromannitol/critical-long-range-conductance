@@ -1,4 +1,8 @@
-import LongRangeAudit.QuenchedInvariance.Vocabulary.LongRangeScale
+module
+
+public import LongRangeAudit.QuenchedInvariance.Vocabulary.LongRangeScale
+
+@[expose] public section
 
 /-! # Independent MuruganSaloffCoste vocabulary. -/
 

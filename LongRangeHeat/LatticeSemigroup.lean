@@ -359,15 +359,15 @@ theorem latticeHeat_bounded_on_interval {d : ℕ} (hd : 1 ≤ d) {ε lam : ℝ}
       (Real.exp_le_exp.mpr (mul_le_mul_of_nonneg_right (by simpa [abs_of_nonneg ht.1] using ht.2) hK))
       (norm_nonneg _)
 
-private theorem memℓp_of_memL2 {d : ℕ} {f : Site d → ℝ} (hf : MemL2 f) : Memℓp f 2 := by
+theorem memℓp_of_memL2 {d : ℕ} {f : Site d → ℝ} (hf : MemL2 f) : Memℓp f 2 := by
   apply memℓp_gen
   simpa [MemL2, Real.norm_eq_abs, Real.rpow_two] using hf
 
-private theorem memL2_of_memℓp {d : ℕ} {f : Site d → ℝ} (hf : Memℓp f 2) : MemL2 f := by
+theorem memL2_of_memℓp {d : ℕ} {f : Site d → ℝ} (hf : Memℓp f 2) : MemL2 f := by
   have h := hf.summable (by norm_num)
   simpa [MemL2, Real.norm_eq_abs, Real.rpow_two] using h
 
-private theorem lp_norm_sq_eq {d : ℕ} (f : lp (fun _ : Site d => ℝ) 2) :
+theorem lp_norm_sq_eq {d : ℕ} (f : lp (fun _ : Site d => ℝ) 2) :
     ‖f‖ ^ 2 = ∑' q, f q ^ 2 := by
   have h := lp.norm_rpow_eq_tsum (p := (2 : ENNReal)) (by norm_num) f
   simpa [Real.norm_eq_abs, Real.rpow_two] using h

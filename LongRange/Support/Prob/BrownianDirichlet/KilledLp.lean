@@ -25,7 +25,7 @@ noncomputable section
 variable {d : ℕ}
 
 /-- Bounded Borel functions, used only as the domain of the dense extension. -/
-private def boundedBorel : Submodule ℝ (Euc d → ℝ) where
+def boundedBorel : Submodule ℝ (Euc d → ℝ) where
   carrier := {b | Measurable b ∧ ∃ C : ℝ, 0 ≤ C ∧ ∀ y, |b y| ≤ C}
   zero_mem' := ⟨measurable_const, 0, le_rfl, fun _ ↦ by simp⟩
   add_mem' := by
@@ -41,21 +41,21 @@ private def boundedBorel : Submodule ℝ (Euc d → ℝ) where
 variable (B : Set (Euc d)) [IsFiniteMeasure (volume.restrict B)]
 
 /-- Bounded Borel functions belong to L² on a finite-volume domain. -/
-private lemma boundedBorel_memLp (b : boundedBorel (d := d)) :
+lemma boundedBorel_memLp (b : boundedBorel (d := d)) :
     MemLp (b : Euc d → ℝ) 2 (volume.restrict B) := by
   obtain ⟨C, _, hbC⟩ := b.property.2
   exact MemLp.of_bound b.property.1.aestronglyMeasurable C
     (Filter.Eventually.of_forall fun y ↦ (Real.norm_eq_abs _).trans_le (hbC y))
 
 /-- The quotient map from bounded Borel functions into L². -/
-private def boundedBorelToLp : boundedBorel (d := d) →ₗ[ℝ]
+def boundedBorelToLp : boundedBorel (d := d) →ₗ[ℝ]
     Lp ℝ 2 (volume.restrict B) where
   toFun b := (boundedBorel_memLp B b).toLp b
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
 /-- Simple functions witness density of the bounded Borel quotient map. -/
-private lemma boundedBorelToLp_dense : DenseRange (boundedBorelToLp B) := by
+lemma boundedBorelToLp_dense : DenseRange (boundedBorelToLp B) := by
   apply (Lp.simpleFunc.denseRange (E := ℝ) (μ := volume.restrict B)
     (by norm_num : (2 : ℝ≥0∞) ≠ ∞)).mono
   rintro _ ⟨f, rfl⟩
@@ -70,7 +70,7 @@ variable {B} (hB : IsOpen B) (σ : ℝ) {μ : Measure (BrownianPath d)}
   (hμ : IsStandardBrownianLaw μ) (t : ℝ≥0)
 
 /-- The killed kernel on bounded Borel functions, with values in L². -/
-private def killedBorel : boundedBorel (d := d) →ₗ[ℝ]
+def killedBorel : boundedBorel (d := d) →ₗ[ℝ]
     Lp ℝ 2 (volume.restrict B) where
   toFun b := (memLp_killed hB σ hμ t b.property.1
     b.property.2.choose_spec.1 b.property.2.choose_spec.2).toLp (killed B σ μ t b)
@@ -88,7 +88,7 @@ private def killedBorel : boundedBorel (d := d) →ₗ[ℝ]
     exact Filter.Eventually.of_forall (killed_smul_data B σ μ t a b)
 
 /-- The norm bound needed for the dense linear extension. -/
-private lemma killedBorel_norm (b : boundedBorel (d := d)) :
+lemma killedBorel_norm (b : boundedBorel (d := d)) :
     ‖killedBorel hB σ hμ t b‖ ≤ 1 * ‖boundedBorelToLp B b‖ := by
   rw [one_mul]
   change ‖(memLp_killed hB σ hμ t b.property.1

@@ -6,17 +6,29 @@ project:
   authors:
   - Ahmed Bou-Rabee
   - Paul Dario
+  responsible_maintainers:
+  - Ahmed Bou-Rabee
   license: Apache-2.0
   github: https://github.com/nitromannitol/critical-long-range-conductance
+classification:
+  arxiv:
+  - math.PR
+  msc2020:
+  - 60K37
+  - 35B27
+  - 35K05
+  - 60F17
 sources:
-- id: arXiv:2604.21143v1
+- title: Quantitative homogenization for the critical long-range random conductance model
+  id: arXiv:2604.21143v1
   type: paper
   relationship: formalizes
   location: paper/critical-long-range-rw.tex
   sha256: 1fec0f85e16b4cfddfa9cd26884efd0b00241bf1520c7790eadf47cd4a5a1627
   corrected_companion: paper/critical-long-range-rw-revised.tex
   license: TODO(author)
-- id: arXiv:2604.21143v2
+- title: Quantitative homogenization for the critical long-range random conductance model
+  id: arXiv:2604.21143v2
   type: paper
   relationship: formalizes
   location: paper/critical-long-range-rw-v2.tex
@@ -206,3 +218,14 @@ publication:
   paper_license: TODO(author)
   release_verification: 'passed locally: clean standalone build, all 26 public export axiom checks, all
     three independent comparator targets, source correspondence and exact dependency pins'
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude (Anthropic)
+    - GPT (OpenAI)
+    framework: AI-assisted Lean development under the direction of the authors.
+    prompting_notes: The Lean code was written with AI assistance, using models from Anthropic (Claude)
+      and OpenAI (GPT), under the direction of the authors. Every proof is checked by the Lean kernel.
+review:
+  status: unreviewed

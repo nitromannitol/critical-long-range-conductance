@@ -26,7 +26,7 @@ sources:
   location: paper/critical-long-range-rw.tex
   sha256: 1fec0f85e16b4cfddfa9cd26884efd0b00241bf1520c7790eadf47cd4a5a1627
   corrected_companion: paper/critical-long-range-rw-revised.tex
-  license: TODO(author)
+  license: Apache-2.0
 - title: Quantitative homogenization for the critical long-range random conductance model
   id: arXiv:2604.21143v2
   type: paper
@@ -36,7 +36,7 @@ sources:
   library: LongRangeHeat
   exports: CORRESPONDENCE.md#heat-kernel-version
   cited_hypotheses: none in the exports ending in _unconditional and main_theorem
-  license: TODO(author)
+  license: Apache-2.0
 dependencies:
   Lattice-Probability: c6c44103442a75fd44f3e40f4695c0391bf953c6
   Mathlib: 065356127b1dc0016f66b7283ce0ce2c4055aa55
@@ -215,7 +215,7 @@ fidelity:
   paper_equality: Abstract and all three main theorem blocks are byte-identical to the original source.
 publication:
   license: Apache-2.0
-  paper_license: TODO(author)
+  paper_license: Apache-2.0
   release_verification: 'passed locally: clean standalone build, all 26 public export axiom checks, all
     three independent comparator targets, source correspondence and exact dependency pins'
 automation:

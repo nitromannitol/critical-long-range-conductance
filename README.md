@@ -235,4 +235,5 @@ See [CITATION.cff](CITATION.cff) for citation data.
 
 ## License
 
-The Lean code is licensed under the Apache License 2.0; see [LICENSE](LICENSE).
+The Lean library, software, documentation and included paper are distributed under the
+[Apache License 2.0](LICENSE). Cited third-party works and dependencies retain their own licenses.

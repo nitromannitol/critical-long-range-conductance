@@ -72,7 +72,7 @@ private instance finiteVolumeBall (R : ℝ) :
   isFiniteMeasure_restrict.mpr Metric.isBounded_ball.measure_lt_top.ne
 
 /-- Isometric conjugation preserves contraction and continuity of semigroup orbits. -/
-private def conjugateSemigroup {H K : Type*}
+def conjugateSemigroup {H K : Type*}
     [NormedAddCommGroup H] [NormedSpace ℝ H] [CompleteSpace H]
     [NormedAddCommGroup K] [NormedSpace ℝ K] [CompleteSpace K]
     (e : H ≃ₗᵢ[ℝ] K) (T : StronglyContinuousContractionSemigroup H) :

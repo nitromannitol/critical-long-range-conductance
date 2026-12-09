@@ -6,6 +6,7 @@ public import Mathlib.MeasureTheory.Function.Floor
 public import Mathlib.MeasureTheory.Measure.Portmanteau
 public import Mathlib.MeasureTheory.Measure.Prokhorov
 public import Mathlib.Topology.MetricSpace.Polish
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 
 @[expose] public section
 

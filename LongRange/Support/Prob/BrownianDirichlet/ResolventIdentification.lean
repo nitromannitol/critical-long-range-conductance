@@ -23,7 +23,7 @@ open MeasureTheory Set
 noncomputable section
 
 /-- Euclidean balls have finite restricted Lebesgue measure. -/
-private instance finiteVolumeBall {d : ℕ} (c : Euc d) (R : ℝ) :
+instance finiteVolumeBall {d : ℕ} (c : Euc d) (R : ℝ) :
     IsFiniteMeasure (volume.restrict (Metric.ball c R)) :=
   isFiniteMeasure_restrict.mpr Metric.isBounded_ball.measure_lt_top.ne
 

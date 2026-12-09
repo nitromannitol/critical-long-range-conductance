@@ -82,10 +82,10 @@ theorem IsCadlag.stop (hx : IsCadlag x) (u : Time) :
     · obtain ⟨a, ha⟩ := hx.2 t ht
       refine ⟨a, ha.congr' ?_⟩
       filter_upwards [self_mem_nhdsWithin] with s hs
-      rw [min_eq_left (hs.le.trans htu)]
+      rw [min_eq_left (α := Time) (hs.le.trans htu)]
     · refine ⟨x u, tendsto_const_nhds.congr' ?_⟩
       filter_upwards [mem_inf_of_left (Ioi_mem_nhds (lt_of_not_ge htu))] with s hs
-      rw [min_eq_right hs.le]
+      rw [min_eq_right (α := Time) hs.le]
 
 /-- Stop a bundled half-line path at a fixed time. -/
 def D.stop (x : D E) (u : Time) : D E := ⟨fun t => x.1 (min t u), x.2.stop u⟩

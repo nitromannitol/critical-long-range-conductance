@@ -109,7 +109,7 @@ theorem full_cellAverage_toLp_eq {ε : ℝ} (hε : 0 < ε)
   · rw [Set.indicator_of_notMem hy, hzero y hy]
 
 /-- Marks in a finite coordinate schedule are Borel measurable in Euclidean space. -/
-private theorem measurable_observation_marks (k : ℕ) (δ : Fin k → ℝ≥0)
+theorem measurable_observation_marks (k : ℕ) (δ : Fin k → ℝ≥0)
     (φ : Fin k → ((Fin d → ℝ) →ᵇ ℝ)) :
     ∀ a ∈ List.ofFn (fun i => (δ i,
       fun x : EuclideanSpace ℝ (Fin d) => φ i (EuclideanSpace.equiv (Fin d) ℝ x))),
@@ -119,7 +119,7 @@ private theorem measurable_observation_marks (k : ℕ) (δ : Fin k → ℝ≥0)
   exact ((φ i).continuous.comp (EuclideanSpace.equiv (Fin d) ℝ).continuous).measurable
 
 /-- The uniform norms bound every mark in the finite Euclidean schedule. -/
-private theorem bounded_observation_marks (k : ℕ) (δ : Fin k → ℝ≥0)
+theorem bounded_observation_marks (k : ℕ) (δ : Fin k → ℝ≥0)
     (φ : Fin k → ((Fin d → ℝ) →ᵇ ℝ)) :
     ∀ a ∈ List.ofFn (fun i => (δ i,
       fun x : EuclideanSpace ℝ (Fin d) => φ i (EuclideanSpace.equiv (Fin d) ℝ x))),

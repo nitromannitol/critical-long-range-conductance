@@ -114,7 +114,7 @@ theorem measurable_quenchedLaw (hd : 1 ≤ d) {ε : ℝ} (hε : 0 < ε) {lam : �
       rw [quenchedLaw_apply hd hε hlam (a ω) (ha ω) x hmf]
       congr 1
       ext h
-      simp only [Set.mem_preimage, Set.mem_iInter, Set.mem_ofPred_eq]
+      simp only [(Set.mem_preimage), (Set.mem_iInter), Set.mem_ofPred_eq]
       refine forall₂_congr fun u hu => ?_
       rw [← hAf u hu]
       rfl

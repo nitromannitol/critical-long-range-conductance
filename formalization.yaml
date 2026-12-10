@@ -53,7 +53,12 @@ status:
     49 of LongRangeHeat.Statements): only propext, Classical.choice and Quot.sound'
   comparator: 'four pairs (LongRangeAudit/): quantitative homogenization and both quenched invariance
     principle formulations of the April version, and the heat-equation homogenization and annealed
-    invariance principle of the heat-kernel version; dependency comparison, NanoDa and Lean kernel replay'
+    invariance principle of the heat-kernel version; dependency comparison, NanoDa and Lean kernel replay.
+    Only the HeatHomogenization and QuantitativeHomogenization pairs are submitted to the Palomar
+    registry. The AnnealedInvariance and QuenchedInvariance pairs are not: the registry compiles a
+    Challenge as one file with Mathlib alone and limits it to 1,000 lines, and the vocabulary these
+    two statements need measures about 5,500 and 7,600 lines as single files (over 2,500 even when
+    reduced to what the statements use). Both pairs pass the comparator in this repository.'
   ci: 'Build and export axiom audit: main pushes, pull requests and manual dispatch. Independent
     comparators: manual dispatch. Current hosted results are linked from README badges.'
   allowed_kernel_axioms:

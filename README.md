@@ -170,7 +170,12 @@ abstract and the statements of the main theorems, and lists its changes at its s
   [`LongRangeAudit/`](LongRangeAudit/) restate Theorems 1.1 and 1.2 of each version.
   [leanprover/comparator](https://github.com/leanprover/comparator) compares the dependency closures,
   checks the axioms, and replays the proofs in the Lean kernel and the independent nanoda kernel. See
-  [`LongRangeAudit/README.md`](LongRangeAudit/README.md).
+  [`LongRangeAudit/README.md`](LongRangeAudit/README.md). Only the HeatHomogenization and
+  QuantitativeHomogenization pairs are submitted to the Palomar
+  registry. The AnnealedInvariance and QuenchedInvariance pairs are not: the registry compiles a
+  Challenge as one file with Mathlib alone and limits it to 1,000 lines, and the vocabulary these two
+  statements need measures about 5,500 and 7,600 lines as single files (over 2,500 even when reduced
+  to what the statements use). Both pairs pass the comparator in this repository.
 - **Continuous integration.** The build workflow ([`build.yml`](.github/workflows/build.yml), the
   **CI** badge) builds both libraries on every push to `main` and every pull request, rejects
   warnings and runs the axiom check. The comparator workflow
